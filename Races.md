@@ -1,6 +1,8 @@
-This is a complete list of races within the setting of **Crimson Renegades**. If a race is not listed here, you can assume either that it is a derivative race or that it does not naturally exist.
+This is a list of the common and uncommon sentient races that populate the world of Crimson Renegades. These are the beings you're most likely to encounter across cities, battlefields, or trade routes—intelligent, self-aware species that shape the course of civilization through culture, conflict, and innovation.
 
-As with everything, this list can be expanded upon discussion.
+While some are widespread and integrated into nearly every society, others are rarer, found only in specific regions or under unique circumstances. If a race isn’t listed here, it’s likely a derivative, an artificial construct, or not naturally sentient. 
+
+As always, this list may expand through discussion, lore development, or future discoveries within the setting.
 
 # Common Races
 ## Human
@@ -89,14 +91,4 @@ Because of this focus, Thiren can potentially master their powers twice as fast,
 ![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/crimson.png)
 
 
-## Android
-### Mais
-### Menos
-### Nulo  
-
-# Supernatural Races
-## Creature
-### Monster
-### Mythos  
-## Primordial  
-## Abnormality  
+## Android 

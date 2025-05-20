@@ -154,7 +154,6 @@ Because Chroma is inherently corrupted, beings attuned to mystic energies—like
 - Certain rare substances or techniques are capable of disrupting or nullifying the effects of Chroma. Crimsons are particularly vulnerable to these methods.
 
 - Crimsons are often viewed with fear, suspicion, or outright hostility by the general population, who see their unnatural abilities as a threat. 
-
 </details>
 
 <summary>⬆️ Awakening</summary>
@@ -175,9 +174,6 @@ This change helps them quickly learn to control their newfound powers, as their 
 However, it is a gradual process, one that can be achieved either through sheer talent, creativity, or good old fashioned hard work.
 
 </details>
-
-<details>
-
 
 ## Android 
 

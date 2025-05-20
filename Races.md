@@ -93,4 +93,4 @@ Because of this focus, Thiren can potentially master their powers twice as fast,
 
 ## Android 
 
-![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/androide.png)
+![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/android.png)

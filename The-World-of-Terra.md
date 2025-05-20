@@ -15,6 +15,7 @@ However, the untamed wilds of Eurelia remain perilous. Dire Wolves, known for th
 
 ## Nations
 - Aura
+
 The nation of **Aura** is a small but strong nation in the dead middle of **Eurelia**. It is an important place for it was where the first Eurelian community of nomads built their homes, generations long ago. From there, they spread out, creating new towns and villages that later became the many nations of Eurelia.
 
 Even though Aura is not big, being the main reason why people branched out so fast, it has always been important due to sitting at the center of the continent, making it a busy place for trade, travel, and meeting people from different lands. Its history is rich, and its people take great pride in their country.

@@ -139,21 +139,23 @@ Because Chroma is inherently corrupted, beings attuned to mystic energies—like
 <details>
 <summary>💀 Limitations and Drawbacks </summary>
 
-- The crimson-glowing eyes can't be hidden except by the Crimson’s own powers, such as invisibility or transformation (e.g., while invisibility can mask the glow for people who cannot see invisible, if somehow they can, the invisibility won't mask the glow if seen through).
+- Crimson-glowing eyes are **always visible**, unless masked by their own powers (e.g., invisibility or transformation), though some can still detect the glow.
 
-- The basic, untrained use of Chroma causes physical exhaustion and fatigue, preventing constant use without some rest between. As a Crimson grows stronger, this limitation slowly fades away to experience.
+- Basic use of Chroma causes exhaustion, limiting continuous use; this effect lessens with experience and mastery.
 
-- Crimsons are not limited in growth when compared to humans, and can train themselves all the way up to Enhanced. However, the farther they go with their training, the more maintenance they may require to upkeep their new heights of power, namely, food.
+- Crimsons can train beyond human limits up to Enhanced levels but need more maintenance—especially increased food intake—to sustain their forms.
 
-- Prolonged and tactless use of Chroma can cause corruption, leading to physical or mental degradation like hair loss, disfigurement, or terminal insanity.
+- Overusing Chroma recklessly and with no mastery leads to physical and mental corruption, such as hair loss, disfigurement, or insanity.
 
-- Emotional imbalance can make powers unstable and uncontrollable, posing danger to everyone, including themselves. If a Crimson loses their sense of self, they can mutate into a particular, semi-sentient creature known as an “Abnormality”.
+- Emotional instability makes their powers unstable and dangerous; losing their sense of self causes 'Mental Corrosion', which can eventually cause a full-body mutation into semi-sentient “Abnormalities”.
 
-- While Crimsons can access a wide range of powers, they can only truly master one primary ability. Other abilities may remain weak or unstable unless they dedicate more time and energy to their development.
+- Crimsons can access many powers but truly master only one primary ability without dedicated focus on others.
 
 - Certain rare substances or techniques are capable of disrupting or nullifying the effects of Chroma. Crimsons are particularly vulnerable to these methods.
 
-- Crimsons are often viewed with fear, suspicion, or outright hostility by the general population, who see their unnatural abilities as a threat. 
+- Crimsons are often feared, distrusted, or hated due to their unnatural abilities.
+
+- While Crimsons can be Augmented, they cannot use Chroma powers while Augmented. Doing so immediately puts them into Cyberpsychosis and amps their Mental Corrosion.
 </details>
 
 <details>

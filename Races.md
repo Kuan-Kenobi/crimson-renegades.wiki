@@ -4,6 +4,9 @@ As with everything, this list can be expanded upon discussion.
 
 # Common Races
 ## Human
+
+![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/human.png)
+
 Humans form the majority of the population, leading lives marked by adaptability, creativity, and resilience. 
 
 Despite their lack of inherent superpowers, humans possess an unparalleled capacity for learning, innovation, and collaboration. Their contributions to art, science, and technology reflect a rich cultural heritage and a deep curiosity about the world. Their resourcefulness often enables them to overcome challenges and create opportunities where none seem to exist. 

@@ -5,4 +5,7 @@ What unites them is not origin or form, but the perception that they stand apart
 Whether they walk among society or dwell in isolation, Creatures embody the unknown and the untamed, a reminder that the world of Crimson Renegades is far stranger than it seems.
 
 ### Monster
-### Mythos  
+Monsters are feral, non-sentient creatures driven by instinct or corrupted purpose. Though they may have once had intelligent origins, most are now wild and dangerous, often acting as threats to both nature and civilization. They are unpredictable, untamable, and typically hostile—remnants of a world that refuses to be tamed.
+
+### Mythos
+Mythos are sentient, mana-dependent beings rooted in ancient folklore and magical heritage—such as vampires, kitsune, and similar legendary races. Once prevalent across the world, they now teeter on the edge of extinction as mana dwindles and modernity rises.

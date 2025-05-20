@@ -131,14 +131,26 @@ Crimsons often find themselves at the heart of conflict, either as revolutionari
 <details>
 <summary>💀 Limitations and Drawbacks </summary>
 
-- eyes glow when using powers
+- Powers reflect the user's psyche—instability can cause erratic or destructive effects.
+
+- Crimsons glow or emit energy when using powers, making stealth difficult. (Only exception being if the power is self-buffing stealth-based.)
+
+- The more powerful the ability, the more it consumes the user's Chroma. Chroma is strictly tied to their life force.
+
+- Prolonged use can cause loss of control, ego distortion, or even full corruption. (I.E, mutation into an Abnormality)
 
 </details>
 
 <details>
 <summary>⬆️ Manifestation</summary>
 
-Crimson powers evolve differently for each person. Training improves control, mastery and stamina, but the real strength is unlocked through trauma, revelation, or high-stakes conflict. As their powers develop, the burden increases: both on their body and their psyche. Some even lose control, becoming consumed by the very force they once commanded.
+Crimsons evolve through a mix of training and life-altering experience. Physically, they grow much faster than humans—gaining muscle and stamina up to five to ten times quicker and recovering from injuries three to five times faster. However, their accelerated growth comes at a cost: Crimsons burn through calories at an extreme rate. If they fail to eat enough, their enhanced physiology rapidly regresses to human baseline.
+
+Their powers, fueled by a corrupted energy called Chroma, can be refined through training—but only in terms of precision, control, and efficiency. To unlock entirely new abilities, a Crimson must endure something catastrophic: emotional devastation, identity collapse, or near-death awakening. These moments force a surge in Chroma, expanding their supernatural potential in unpredictable ways.
+
+This growth comes at a cost. If a Crimson can't mentally recover from these traumas, the Chroma begins to corrupt them from within—fracturing their mind, distorting their aura, and slowly pushing them toward a final, irreversible state. Those who break beyond repair eventually transform into Abnormalities: immortal, monstrous echoes of what they once were, forever trapped in the form of their own suffering.
+
+The stronger a Crimson becomes, the more notable their Chroma becomes—distorting their aura, and making their presence feel unnatural to the spiritually sensitive, and Mythos in particular.
 
 </details>
 

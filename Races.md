@@ -132,7 +132,7 @@ They possess exceptional resilience—healing faster, growing stronger, and trai
 
 Crimsons are hard to identify at a glance, as their appearance usually mirrors their base race. However, when using their powers, their eyes glow crimson—an unexplained phenomenon tied to their will shaping reality itself.
 
-Their abilities often evolve around a central theme, like gaining heat sense after awakening fire powers, though this isn’t guaranteed. 
+Their abilities often evolve around a central theme, like angry people often awakening fire powers, though this isn’t guaranteed. 
 
 Because Chroma is inherently corrupted, beings attuned to mystic energies—like Mythos, Awakened Humans or Archon-blessed individuals—can often sense a Crimson’s unnatural presence as they use their powers.
 

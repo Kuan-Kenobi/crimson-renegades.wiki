@@ -13,12 +13,22 @@ Monsters are feral, non-sentient creatures driven by instinct or corrupted purpo
 #### List of Known Monsters
 <details>
 <summary>👾 Slime</summary>
+
 ![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/slime.png)
-Slimes are amorphous, gelatinous beings capable of reshaping their bodies at will. Their flexible form grants them high adaptability, allowing them to squeeze through tight spaces, absorb impacts, and regenerate damaged tissue rapidly. Slimes are also resistant to physical harm and can engulf or suffocate opponents.
 
-However, their lack of a solid structure makes them vulnerable to extreme temperatures and certain chemical attacks that can dissolve or harden them. They often struggle with fine motor skills and complex tasks requiring precision. 
+Slime
 
-Additionally, their slow movement speed can be a disadvantage in combat or fast-paced situations.
+Slimes are gelatinous, amorphous creatures with bodies that absorb damage and regenerate rapidly. Their fluid form allows them to engulf enemies and adapt to battlefield conditions, making them tough opponents despite limited speed and precision.
+
+Strengths:
+- Exceptional damage absorption and rapid regeneration
+- Ability to engulf and immobilize foes
+- Flexible form allows squeezing through tight spaces and reforming after injury
+
+Drawbacks:
+- Highly vulnerable to elemental attacks (fire, ice, acid)
+- Mentally and physically slow and imprecise, limiting offensive capabilities
+- Susceptible to immobilization or shattering by freezing or hardening effects
 
 Slimes are often found in Rivervale
 </details>
@@ -35,24 +45,57 @@ Mythos are sentient, mana-dependent beings rooted in ancient folklore and magica
 
 <details>
 <summary>👾 Vampire</summary>
-![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/vampire.png)
-Vampires are undead beings known for their immortality, heightened senses, and supernatural strength and speed. They possess regenerative abilities, making them difficult to kill, and often have powers like mind control, shape-shifting, or enhanced charisma. Their nocturnal nature allows them to thrive in darkness.
 
-However, vampires are vulnerable to sunlight, which can weaken or destroy them. They typically require blood to sustain themselves, creating a dependency that can be exploited. Their aversion to certain symbols or materials (like holy water or silver) and weaknesses to stakes or decapitation make them vulnerable despite their powers.
+![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/vampire.png)
+
+Vampire
+
+Vampires are undead beings with enhanced physical abilities and supernatural powers fueled by their need for blood. They are agile and strong combatants, often using speed and mind manipulation to dominate foes, especially under the cover of darkness.
+
+Strengths:
+- Supernatural strength, speed, and regeneration
+- Ability to manipulate minds and charm opponents
+- Enhanced senses and night vision for superior awareness
+
+Critical Drawbacks:
+- Severe weakness to sunlight, which weakens or harms them
+- Dependence on blood to maintain their powers and vitality
+- Vulnerability to silver, holy symbols, and traditional anti-vampire weapons
 </details>
 
 <details>
 <summary>👾 Kitsune</summary>
-![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/kitsune.png)
-Kitsune are fox-like shapeshifters known for their intelligence, agility, and magical abilities. They can transform between human and fox forms, often possessing multiple tails that signify their age and power. Kitsune excel in illusion, charm, and elemental magic, particularly fire or lightning.
 
-Their cunning and adaptability make them skilled tricksters and formidable opponents. However, their magic requires focus and energy, limiting prolonged use. Kitsune are vulnerable when caught off-guard or when their true form is revealed, and overconfidence can lead to mistakes.
+![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/kitsune.png)
+
+Kitsune are fox-like shapeshifters gifted with agility and powerful magic, often using illusions and elemental attacks in combat. Their cunning and adaptability make them unpredictable foes who can control the battlefield through trickery and speed.
+
+Strengths:
+- Mastery of illusion and elemental magic (fire, lightning)
+- Exceptional agility and reflexes for hit-and-run tactics
+- Ability to shapeshift, enhancing stealth and deception
+
+Drawbacks:
+- Chronically afraid of dogs
+- Magic use requires focus and energy, limiting prolonged battles
+- Vulnerable when their true form is exposed or caught off guard
+- Overconfidence can lead to reckless decisions in combat
 </details>
 
 <details>
 <summary>👾 Werewolf</summary>
-![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/werewolf.png)
-Werewolves are humans with the ability to transform into powerful wolf-like beasts, often triggered by the full moon or strong emotions. In their transformed state, they possess enhanced strength, speed, senses, and healing abilities, making them formidable hunters and fighters.
 
-However, werewolves struggle to control their primal instincts, which can lead to uncontrollable rage and danger to allies. They are vulnerable to silver weapons and suffer from intense pain or weakening when exposed to silver. Additionally, involuntary transformations can disrupt their lives and relationships.
+![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/werewolf.png)
+
+Werewolves are fierce shapeshifters who transform into powerful wolf-like beasts, gaining immense physical prowess and heightened senses. They excel in close combat, using their natural weapons and primal instincts to overwhelm opponents.
+
+Strengths:
+- Tremendous strength, speed, and durability in transformed state
+- Accelerated healing and regeneration during and after combat
+- Sharp senses (smell, hearing, night vision) for tracking and awareness
+
+Drawbacks:
+- Vulnerable to silver weapons, which can cause severe injury
+- Prone to losing control during transformations, risking friendly fire
+- Involuntary or poorly timed transformations can disrupt strategy and daily life
 </details>

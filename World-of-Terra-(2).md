@@ -78,9 +78,11 @@ Belarzilians themselves are products of raw human evolution—physically dominan
 
 ## The Empire of Balstia
 
-A harsh, authoritarian state where power rules and survival is hard-won. The elite live in luxury while the masses toil in bleak, smoke-filled industrial cities.
+The Empire is a brutal authoritarian regime where power is absolute and survival demands unwavering obedience. The elite live in fortified luxury while the masses toil in polluted industrial wastelands, watched by a vast network of enforcers and secret police. Expansion is constant, fueled by a relentless military machine of mechanized legions and crushing firepower. Patriotism is forged through fear, with the Empire blaming rival nations for its people's suffering to justify its brutal hierarchy.
 
-Dissent is crushed, expansion is aggressive, and military dominance is absolute. Yet underground resistance movements persist in secret.
+In secret, Balstia wields Magitech—a forbidden blend of arcane lore and advanced engineering—thanks to a fragile alliance with ancient dragons who rule the mountains above. These majestic beings advise the Empire’s leaders, shaping both innovation and strategy while awaiting the prophesied return of the Archon, the vanished Emperor whom all Balstians revere. 
+
+This hidden power gives Balstia a terrifying edge, even as resistance movements smolder in the shadows, defying the Empire’s grip.
 
 ---
 

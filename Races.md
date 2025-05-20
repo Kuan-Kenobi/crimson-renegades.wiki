@@ -10,16 +10,13 @@ Despite their lack of inherent superpowers, humans possess an unparalleled capac
 
 Humans are frequently at the forefront of most motion in the world’s motion, where they themselves are the heroes or villains of their own little stories.
 
-<details>
-<summary>👤 Characteristics</summary>
+**Characteristics**
 
 Humans are highly adaptable and thrive in diverse environments, easily integrating into any civilization. Lacking inherent supernatural powers, they rely on technology and tactical thinking to overcome most challenges.
 
 Humans are widespread and influential, often forming the backbone of many civilizations. Their versatility allows them to take on roles such as rulers, scholars, warriors, or merchants, though their status can vary depending on the region and dominant species.
 
 While technological advancements have pushed humanity forward, they have also led to a decline in the practice of Awakening. Some isolated sects and warrior orders still preserve these traditions, but they are rare and often seen as outdated.
-
-</details>
 
 <details>
 <summary>💀 Limitations and Drawbacks </summary>

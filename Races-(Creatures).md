@@ -16,8 +16,6 @@ Monsters are feral, non-sentient creatures driven by instinct or corrupted purpo
 
 ![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/slime.png)
 
-Slime
-
 Slimes are gelatinous, amorphous creatures with bodies that absorb damage and regenerate rapidly. Their fluid form allows them to engulf enemies and adapt to battlefield conditions, making them tough opponents despite limited speed and precision.
 
 Strengths:
@@ -33,7 +31,23 @@ Drawbacks:
 Slimes are often found in Rivervale
 </details>
 
+<details>
+<summary>👾 Ether Corrupted</summary>
 
+![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/slime.png)
+Ether Corrupted are soulless constructs animated by unstable Ether energy. Created or warped by mysterious forces, they lack consciousness or true will, acting as relentless, unpredictable agents of destruction. Their bodies constantly shift and pulse with raw Ether, making them both resilient and dangerous.
+
+Strengths:
+- Immune to emotional or psychological attacks due to lack of soul
+- Bodies constantly regenerate and adapt through Ether energy
+- Can manipulate their form and surroundings with volatile Ether powers
+- Extremely radioactive
+
+Drawbacks:
+- The Core, when attacked by Chroma or Mana, shatters immediately, instantly killing them
+- Unstable Ether energy can cause sudden malfunctions or breakdowns
+- Highly vulnerable to Mana, and somewhat vulnerable to Chroma
+</details>
 
 ### Mythos
 

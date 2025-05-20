@@ -1,14 +1,11 @@
-# Welcome to Eurelia
-
 > "Hey you, you're finally awake — and in [Rivervale](https://www.notion.so/The-City-of-Rivervale-199506bf95b2805fb184ede7cb0eed67?pvs=21) of all places?"
-
 Welcome to [**Eurelia**](https://www.notion.so/Eurelia-199506bf95b280fdaff8d4b3752e45bd?pvs=21)!
 
 If you feel lost, here's a quick rundown of the setting:
 
 ## The City of Rivervale
 
-You stand in [**Rivervale**](https://www.notion.so/The-City-of-Rivervale-199506bf95b2805fb184ede7cb0eed67?pvs=21), a city divided into three distinct areas:
+The main area where things will happen is in [**Rivervale**](https://www.notion.so/The-City-of-Rivervale-199506bf95b2805fb184ede7cb0eed67?pvs=21), a city divided into three distinct areas:
 
 ### Uptown
 Sleek skyscrapers and luxury living — Uptown is home to the city’s elite. Prosperity, business, and high fashion define the skyline.

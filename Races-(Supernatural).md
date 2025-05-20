@@ -4,7 +4,7 @@ This category encompasses the Primordials, Abnormalities, and other god-like or 
 
 ![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/primordial.png)
 
-Primordials are ancient, often divine-level beings tied to creation, destruction, or fundamental aspects of existence.
+Primordials are ancient, often divine-level beings tied to creation, destruction, or fundamental aspects of existence. :D
   
 ## Abnormality
 

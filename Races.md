@@ -85,10 +85,12 @@ Because of this focus, Thiren can potentially master their powers twice as fast,
 
 ![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/augmented.png) 
 
-# Rare Races
+# Uncommon Races
 ## Crimson  
 
 ![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/crimson.png)
 
 
 ## Android 
+
+![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/android.png)

@@ -10,7 +10,7 @@ Despite their lack of inherent superpowers, humans possess an unparalleled capac
 
 Humans are frequently at the forefront of most motion in the world’s motion, where they themselves are the heroes or villains of their own little stories.
 
-## Awakening
+Awakening
 
 Humans have a latent ability to access supernatural powers by tapping into their vitality or spiritual energy, known as Ki and Chakra respectively. This potential, while significant, is becoming harder to unlock as humanity becomes more reliant on technology. **Awakening** demands discipline, balance, and a deep connection to one's inner self, often achieved through spiritual or physical practices.
 
@@ -20,7 +20,7 @@ While this practice is slowly becoming antiquated over time, certain nations—s
 
 It is said that once every thousand years, one human among billions from each nation is born with the innate ability to awaken their powers from birth. Those are known as “Aces”.
 
-## Characteristics
+Characteristics
 
 Humans are highly adaptable and thrive in diverse environments, easily integrating into any civilization. Lacking inherent supernatural powers, they rely on technology and tactical thinking to overcome most challenges.
 
@@ -28,7 +28,7 @@ Humans are widespread and influential, often forming the backbone of many civili
 
 While technological advancements have pushed humanity forward, they have also led to a decline in the practice of Awakening. Some isolated sects and warrior orders still preserve these traditions, but they are rare and often seen as outdated.
 
-## Limitations  
+Limitations  
 ## Thiren  
 ## Augmented  
 

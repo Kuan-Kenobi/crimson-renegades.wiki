@@ -4,11 +4,13 @@ The planet's geography includes mountains, deserts, forests, and icy regions, ea
 
 What remains the same across all versions of Terra is the constant competition for power. Nations and factions fight for control, influence, and survival.
 
-- Eurelia
-- Ameria
-- Ruskov
-- Kochina
-- Belarzil
-- Balstia
-- Horitsu
-- Antarctica
+There are a couple of nations that severely differ from each other, currently being:
+
+### Eurelia
+### Ameria
+### Ruskov
+### Kochina
+### Belarzil
+### Balstia
+### Horitsu
+### Antarctica

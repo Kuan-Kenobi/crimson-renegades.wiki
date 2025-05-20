@@ -2,7 +2,7 @@ This category encompasses the Primordials, Abnormalities, and other god-like or 
 
 ## Primordial
 
-![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/primordial.png)
+![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/.png)
 
 Primordials are ancient, often divine-level beings tied to creation, destruction, or fundamental aspects of existence. :D
   

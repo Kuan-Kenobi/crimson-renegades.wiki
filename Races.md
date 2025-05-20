@@ -21,6 +21,7 @@ While technological advancements have pushed humanity forward, they have also le
 
 </details>
 
+<details>
 <summary>💀 Limitations and Drawbacks </summary>
 
 - Humans cannot exceed Peak physical or mental capabilities. However, a human at their peak is still formidable—far above a trained individual, but not capable of superhuman feats like punching through metal.
@@ -30,15 +31,15 @@ While technological advancements have pushed humanity forward, they have also le
 </details>
 
 <details>
-<summary>🔍 Awakening</summary>
+<summary>⬆️ Awakening</summary>
 
 Humans have a latent ability to access supernatural powers by tapping into their vitality or spiritual energy, known as Ki and Chakra respectively. This potential, while significant, is becoming harder to unlock as humanity becomes more reliant on technology. **Awakening** demands discipline, balance, and a deep connection to one's inner self, often achieved through spiritual or physical practices.
 
-In the present day, unlocking latent powers ****requires a **minimum of 40 years** dedicated entirely to mastering martial arts or ninjutsu to have any chance of tapping into this long-forgotten potential. Masters of the art who can do very minimal displays of supernatural tend to flourish at their sixties, and at their nineties, they can properly produce auras or launch beams of energy.
+In the present day, unlocking latent powers requires a **minimum of 40 years** dedicated entirely to mastering martial arts or ninjutsu to have any chance of tapping into this long-forgotten potential. Masters of the art who can do very minimal displays of supernatural tend to flourish at their sixties, and at their 60s, they can properly produce auras or launch beams of energy.
 
 While this practice is slowly becoming antiquated over time, certain nations—such as Belarzil, Kochina, and Horitsu—still firmly hold onto these traditions, despite the rise of gunpowder and modern technology.
 
-It is said that once every thousand years, one human among billions from each nation is born with the innate ability to awaken their powers from birth. Those are known as “Aces”.
+It is said that once every thousand years, one human among billions from each nation is born with the innate ability to awaken their powers from birth. Those are known as __“Aces”__.
 
 </details>
  

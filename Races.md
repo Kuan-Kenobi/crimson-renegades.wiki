@@ -12,17 +12,17 @@ Humans are frequently at the forefront of most motion in the world’s motion, w
 
 **Characteristics**
 
-Humans are highly adaptable and thrive in diverse environments, easily integrating into any civilization. Lacking inherent supernatural powers, they rely on technology and tactical thinking to overcome most challenges.
+Humans are adaptable and thrive in diverse environments, easily blending into any civilization. Without innate supernatural powers, they rely on technology and strategy, often underestimated for their normalcy. 
 
-Humans are widespread and influential, often forming the backbone of many civilizations. Their versatility allows them to take on roles such as rulers, scholars, warriors, or merchants, though their status can vary depending on the region and dominant species.
-
-While technological advancements have pushed humanity forward, they have also led to a decline in the practice of Awakening. Some isolated sects and warrior orders still preserve these traditions, but they are rare and often seen as outdated.
+They typically learn faster intellectually but train physically slower than other races. Their high resistance to Cyberpsychosis makes it easier for them to evolve into Augmented beings.
 
 <details>
 <summary>💀 Limitations and Drawbacks </summary>
 
 - Humans cannot exceed Peak physical or mental capabilities. However, a human at their peak is still formidable—far above a trained individual, but not capable of superhuman feats like punching through metal.
+
 - The increasing reliance on technology has led to a gradual decline in spiritual practices, making Awakening rarer over time. Only the most disciplined individuals can still unlock this potential.
+
 - Humans have standard lifespans and require external means such as medical advancements or cybernetic augmentations to extend their longevity or enhance their capabilities.
 
 </details>

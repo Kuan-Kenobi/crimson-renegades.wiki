@@ -156,6 +156,7 @@ Because Chroma is inherently corrupted, beings attuned to mystic energies—like
 - Crimsons are often viewed with fear, suspicion, or outright hostility by the general population, who see their unnatural abilities as a threat. 
 </details>
 
+<details>
 <summary>⬆️ Awakening</summary>
 
 Awakening your crimson powers is deeply personal and tied to who you are. For example, someone with fire powers might awaken through emotional events like passion or destruction, while others might discover their abilities during moments of danger or stress. These powers are linked to the individual’s spirit, desires, and struggles. 

@@ -13,7 +13,7 @@ Governance in Eurelia is managed by a coalition of visionary leaders who priorit
 
 However, the untamed wilds of Eurelia remain perilous. Dire Wolves, known for their cunning and pack coordination, haunt the dense, mist-shrouded forests. Forest Lords—ancient, sentient guardians of the woods—and Wildshaper Beasts, creatures capable of transforming into natural elements, fiercely protect their realms. Despite these dangers, Eurelia’s commitment to balance and harmony ensures that progress does not come at the expense of nature.
 
-## Nations
+### Nations
 - Aura
 
 The nation of **Aura** is a small but strong nation in the dead middle of **Eurelia**. It is an important place for it was where the first Eurelian community of nomads built their homes, generations long ago. From there, they spread out, creating new towns and villages that later became the many nations of Eurelia.
@@ -30,10 +30,10 @@ Aura’s central mega city is **Rivervale**, which serves as both capital for Au
 - Grekos
 - Nordica
 
-### Ameria
-### Ruskov
-### Kochina
-### Belarzil
-### Balstia
-### Horitsu
-### Antarctica
+# Ameria
+# Ruskov
+# Kochina
+# Belarzil
+# Balstia
+# Horitsu
+# Antarctica

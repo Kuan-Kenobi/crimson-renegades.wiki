@@ -120,39 +120,64 @@ While Augmented cannot Awaken in the traditional sense, some rare individuals ha
 # Uncommon Races
 ## Crimson  
 
+Crimsons are mysterious beings who blur the line between human and something beyond. Beings such as them once were called "sorcerers" in the era of magic, now they wield a corrupted supernatural energy called Chroma, a far cry from what should be true magical energy, bending reality through sheer will. Such deeds marked by glowing crimson eyes when using their powers. 
+
+Each Crimson has a unique primary ability, which further forks into other abilities or becomes more powerful and refined as they experience life's trials.
+
+They possess exceptional resilience—healing faster, growing stronger, and training more rapidly than others, especially after near-death experiences. But harnessing Chroma requires strict discipline, as its corruptive nature risks madness or self-destruction.
+
 ![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/crimson.png)
 
 **Characteristics**
 
-Crimsons are rare entities born with metaphysical traits—manifestations of their emotions, willpower, or trauma. These signature abilities are deeply personal, varying wildly in form and intensity.
+Crimsons are hard to identify at a glance, as their appearance usually mirrors their base race. However, when using their powers, their eyes glow crimson—an unexplained phenomenon tied to their will shaping reality itself.
 
-Crimsons often find themselves at the heart of conflict, either as revolutionaries or monsters. Their strength is not learned or given—it's awakened. Each time they overcome fear, loss, or rage, they grow. But with each step, the power becomes harder to control.
+Their abilities often evolve around a central theme, like gaining heat sense after awakening fire powers, though this isn’t guaranteed. 
+
+Because Chroma is inherently corrupted, beings attuned to mystic energies—like Mythos, Awakened Humans or Archon-blessed individuals—can often sense a Crimson’s unnatural presence as they use their powers.
 
 <details>
 <summary>💀 Limitations and Drawbacks </summary>
 
-- Powers reflect the user's psyche—instability can cause erratic or destructive effects.
+- The crimson-glowing eyes can't be hidden except by the Crimson’s own powers, such as invisibility or transformation (e.g., while invisibility can mask the glow for people who cannot see invisible, if somehow they can, the invisibility won't mask the glow if seen through).
 
-- Crimsons glow or emit energy when using powers, making stealth difficult. (Only exception being if the power is self-buffing stealth-based.)
+- The basic, untrained use of Chroma causes physical exhaustion and fatigue, preventing constant use without some rest between. As a Crimson grows stronger, this limitation slowly fades away to experience.
 
-- The more powerful the ability, the more it consumes the user's Chroma. Chroma is strictly tied to their life force.
+- Crimsons are not limited in growth when compared to humans, and can train themselves all the way up to Enhanced. However, the farther they go with their training, the more maintenance they may require to upkeep their new heights of power, namely, food.
 
-- Prolonged use can cause loss of control, ego distortion, or even full corruption. (I.E, mutation into an Abnormality)
+- Prolonged and tactless use of Chroma can cause corruption, leading to physical or mental degradation like hair loss, disfigurement, or terminal insanity.
+
+- Emotional imbalance can make powers unstable and uncontrollable, posing danger to everyone, including themselves. If a Crimson loses their sense of self, they can mutate into a particular, semi-sentient creature known as an “Abnormality”.
+
+- While Crimsons can access a wide range of powers, they can only truly master one primary ability. Other abilities may remain weak or unstable unless they dedicate more time and energy to their development.
+
+- Certain rare substances or techniques are capable of disrupting or nullifying the effects of Chroma. Crimsons are particularly vulnerable to these methods.
+
+- Crimsons are often viewed with fear, suspicion, or outright hostility by the general population, who see their unnatural abilities as a threat. 
+
+</details>
+
+<summary>⬆️ Awakening</summary>
+
+Awakening your crimson powers is deeply personal and tied to who you are. For example, someone with fire powers might awaken through emotional events like passion or destruction, while others might discover their abilities during moments of danger or stress. These powers are linked to the individual’s spirit, desires, and struggles. 
+
+The process varies—some awaken quickly, others slowly—often involving confronting personal truths. Whether tied to elements, time, or emotion, the powers reflect the core of who you are and can be as transformative as they are dangerous.
 
 </details>
 
 <details>
-<summary>⬆️ Manifestation</summary>
+<summary>⬆️ Development</summary>
 
-Crimsons evolve through a mix of training and life-altering experience. Physically, they grow much faster than humans—gaining muscle and stamina up to five to ten times quicker and recovering from injuries three to five times faster. However, their accelerated growth comes at a cost: Crimsons burn through calories at an extreme rate. If they fail to eat enough, their enhanced physiology rapidly regresses to human baseline.
+Developing your crimson powers after awakening them is relatively easier, as the mutation into a Crimson significantly alters the person’s body, namely, their capability of fast recovery in exchange of increased sustenance requirement. The transformation makes them highly adaptable to violence, enhancing their physical endurance and ability to withstand damage. 
 
-Their powers, fueled by a corrupted energy called Chroma, can be refined through training—but only in terms of precision, control, and efficiency. To unlock entirely new abilities, a Crimson must endure something catastrophic: emotional devastation, identity collapse, or near-death awakening. These moments force a surge in Chroma, expanding their supernatural potential in unpredictable ways.
+This change helps them quickly learn to control their newfound powers, as their body becomes more resilient and capable of handling the strain that comes with such intense abilities. 
 
-This growth comes at a cost. If a Crimson can't mentally recover from these traumas, the Chroma begins to corrupt them from within—fracturing their mind, distorting their aura, and slowly pushing them toward a final, irreversible state. Those who break beyond repair eventually transform into Abnormalities: immortal, monstrous echoes of what they once were, forever trapped in the form of their own suffering.
-
-The stronger a Crimson becomes, the more notable their Chroma becomes—distorting their aura, and making their presence feel unnatural to the spiritually sensitive, and Mythos in particular.
+However, it is a gradual process, one that can be achieved either through sheer talent, creativity, or good old fashioned hard work.
 
 </details>
+
+<details>
+
 
 ## Android 
 

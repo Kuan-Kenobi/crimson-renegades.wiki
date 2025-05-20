@@ -21,14 +21,14 @@ The nation of **Aura** is a small but strong nation in the dead middle of **Eure
 Even though Aura is not big, being the main reason why people branched out so fast, it has always been important due to sitting at the center of the continent, making it a busy place for trade, travel, and meeting people from different lands. Its history is rich, and its people take great pride in their country.
 
 Aura’s central mega city is **Rivervale**, which serves as both capital for Aura and of **Eurelia** as a whole.
-- Gran Britanna
-- Polaska
-- Paria
-- Alemania
-- Itaria
-- Espanya
-- Grekos
-- Nordica
+#### Gran Britanna
+#### Polaska
+#### Paria
+#### Alemania
+#### Itaria
+#### Espanya
+#### Grekos
+#### Nordica
 
 # Ameria
 # Ruskov

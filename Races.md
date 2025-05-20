@@ -120,13 +120,13 @@ While Augmented cannot Awaken in the traditional sense, some rare individuals ha
 # Uncommon Races
 ## Crimson  
 
+![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/crimson.png)
+
 Crimsons are mysterious beings who blur the line between human and something beyond. Beings such as them once were called "sorcerers" in the era of magic, now they wield a corrupted supernatural energy called Chroma, a far cry from what should be true magical energy, bending reality through sheer will. Such deeds marked by glowing crimson eyes when using their powers. 
 
 Each Crimson has a unique primary ability, which further forks into other abilities or becomes more powerful and refined as they experience life's trials.
 
 They possess exceptional resilience—healing faster, growing stronger, and training more rapidly than others, especially after near-death experiences. But harnessing Chroma requires strict discipline, as its corruptive nature risks madness or self-destruction.
-
-![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/crimson.png)
 
 **Characteristics**
 

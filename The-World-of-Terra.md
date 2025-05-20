@@ -40,7 +40,7 @@ Sun-soaked **Espanya** pulses with life, celebrated for its exuberant culture an
 ### Grekos  
 **Grekos**, cradle of democracy and philosophy, boasts mountainous landscapes and sunlit islands. Its people cherish intellectual pursuit, debate, and the arts, continuing a legacy that shaped Eurelia’s culture. Festivals celebrate philosophy and athletics, while fishing and olive farming blend tradition with sustainability.
 
-### Nordica  
+### Nordica
 The northern federation of **Nordica** merges progressive ideals with Viking heritage. Known for resilience amid harsh winters, Nordicans value community, honor, and endurance. They embrace social reforms and environmental care. Winter festivals feature storytelling, music, and feasts honoring past and future. Nordica leads in sustainable energy and egalitarian governance, balancing tradition with modernity.
 ---
 # Ameria

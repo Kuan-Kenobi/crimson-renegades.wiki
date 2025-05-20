@@ -16,15 +16,15 @@ Though magic has vanished, Eurelia adapted rapidly, becoming a leader in post-ma
 
 ### Key Nations:
 
-- **Aura** – Cultural and political heart of Eurelia; capital: Rivervale.
-- **Gran Britanna** – A monarchy rich in tradition, wit, and chivalry.
-- **Polaska** – A resilient nation with vibrant folklore and fusion cuisine.
-- **Paria** – Center of art and gourmet culture; origin of Red Magic.
-- **Alemania** – Tech leader shaped by industry and a turbulent past.
-- **Itaria** – Renaissance cradle known for style, cuisine, and passion.
-- **Espanya** – Joyful, warm, festival-rich culture that celebrates life.
-- **Grekos** – Legacy of philosophy and democracy; sunlit isles and mountains.
-- **Nordica** – Fusion of Viking endurance and eco-progressive ideals.
+- **Aura** – Located at Eurelia’s center, Aura is small but historically pivotal—the cradle from which the continent’s earliest communities spread. Its strategic position makes it a bustling crossroads for trade and culture. Aura’s history runs deep, and its people take pride in their heritage. Its capital, Rivervale, stands as the largest city in Eurelia and serves as the continent’s political and cultural hub.
+- **Gran Britanna** – A proud union under one crown, Gran Britanna balances rich tradition with steady modernization. Its people are known for dry wit and sarcasm, and a strong culture of knighthood roleplay keeps chivalric ideals alive through tournaments and reenactments. Tea is a cultural cornerstone, a ritual for social bonding amid the country’s signature cloudy skies.
+- **Polaska** – Polaska bridges Eastern and Western Eurelia with a resilient spirit forged through centuries of hardship. The nation cherishes vibrant folk music, dance, and festivals that celebrate its heritage. Its cuisine blends flavors from multiple traditions, offering hearty and comforting dishes. Cities mix medieval charm with modern innovation, reflecting a community that values unity, perseverance, and warmth.
+- **Paria** – Paria is a hub of art, culture, and gourmet cuisine. Its capital, Lumière, is famed for stunning architecture and vibrant café life. Parian society values sophistication, intellectual exchange, and culinary excellence. Beneath its elegance lies a revolutionary spirit fueling social progress and freedom of expression. Paria is also the lost origin of Red Magic, whose fencing style endures, enhanced by technology.
+- **Alemania** – Once a colony of Balstia in Eurelia, Alemania is now the nation's leader in engineering and technological innovation. Known for meticulous planning and industrial precision, its cities are models of order and efficiency. Beyond urban centers, traditional villages uphold a rich beer-brewing culture. Alemania’s history is marked by darker chapters involving war crimes, but the nation strives to reconcile with its past while pushing forward technologically.
+- **Itaria** – Itaria, birthplace of the Renaissance, blends history and passion. Ancient ruins and cathedrals stand alongside fashion districts and lively piazzas. Known for its fiery spirit, Itaria treasures beauty in cuisine, art, and daily life. Famous for inventing pizza, its diverse regional dishes attract visitors from all over Eurelia.
+- **Espanya** – Sun-soaked Espanya pulses with life, celebrated for its exuberant culture and rich traditions. The nation’s warm climate fosters outdoor festivals, colorful parades, and an unyielding passion for dance and music—flamenco rhythms echo through its streets. Espanyans cherish the ritual of the afternoon siesta, balancing work with leisure in a way that defines their laid-back yet spirited lifestyle.
+- **Grekos** – Grekos, cradle of democracy and philosophy, boasts mountainous landscapes and sunlit islands. Its people cherish intellectual pursuit, debate, and the arts, continuing a legacy that shaped Eurelia’s culture. Festivals celebrate philosophy and athletics, while fishing and olive farming blend tradition with sustainability.
+- **Nordica** – The northern federation of Nordica merges progressive ideals with Viking heritage. Known for resilience amid harsh winters, Nordicans value community, honor, and endurance. They embrace social reforms and environmental care. Winter festivals feature storytelling, music, and feasts honoring past and future. Nordica leads in sustainable energy and egalitarian governance, balancing tradition with modernity.
 
 ---
 

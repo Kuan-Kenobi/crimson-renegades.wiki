@@ -28,6 +28,10 @@ Drawbacks:
 - Mentally and physically slow and imprecise, limiting offensive capabilities
 - Susceptible to immobilization or shattering by freezing or hardening effects
 
+> This is a generalistic perception of them, but slimes are highly adaptable to the environment where they are conceived from.
+> For example, "City" Slimes are critically weak to dehydration and starvation, while being resistant to acid.
+> "Frost" Slimes, being born under harsh conditions, are the opposite. This goes on and so on.
+
 Slimes are often found in Rivervale
 </details>
 

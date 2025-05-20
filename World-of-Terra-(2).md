@@ -6,13 +6,13 @@ Its geography spans mountains, deserts, forests, and icy realms—each offering 
 
 ---
 
-# Major Continents & Nations
+# Major Continents
 
 ## Eurelia
 
-A beacon of innovation and cultural fusion, Eurelia is a continent where ancient tradition meets cutting-edge advancement. Governed by a progressive coalition, it emphasizes sustainability, education, and scientific achievement.
+A hub of cultural fusion and scientific development, Eurelia balances its historical roots with forward-thinking governance. Led by a progressive coalition, it spearheads global innovation in clean energy, infrastructure, and environmental policy. Urban centers are smartly integrated with nature, featuring advanced transportation systems, modular architecture, and eco-resilient city planning.
 
-Cities mix medieval charm with futuristic infrastructure. Nature is respected and protected—wild creatures like Dire Wolves, Forest Lords, and Wildshaper Beasts roam its untamed lands.
+Though magic has vanished, Eurelia adapted rapidly, becoming a leader in post-magical science. Its primary strength lies in sustainable energy technology—developing scalable geothermal, wind, and chemical fusion systems that power entire regions with minimal waste. Its influence is soft but far-reaching, sustained by education, diplomacy, and ecological credibility.
 
 ### Key Nations:
 
@@ -30,37 +30,37 @@ Cities mix medieval charm with futuristic infrastructure. Nature is respected an
 
 ## Ameria
 
-A land defined by rugged individualism and the pursuit of liberty. Guns symbolize independence; burgers, its laid-back spirit. Personal freedom is paramount, and entrepreneurialism thrives.
+Defined by freedom and proud decentralization, Ameria runs on three symbols: rails, guns, and burgers. Trains connect vast territories in spiderweb-like routes, acting as lifelines for commerce, culture, and arms transport. Civilian firearm ownership is deeply tied to national identity, upheld as both cultural right and defense philosophy. Meanwhile, the fast food economy thrives as a social equalizer, uniting a fractured populace with cholesterol-rich comfort.
 
-Though the nation champions free will, it struggles with social inequality and ongoing debates about rights versus responsibility.
+Ameria dominates the global consumer economy, driven by free enterprise, digital entrepreneurship, and mass entertainment. Its cities are either ultra-modern tech havens or nostalgic rural towns with bulletproof diners and chrome rail stations. Infrastructure is inconsistent but dynamic. The nation moves fast, thinks faster, and shoots first—metaphorically and sometimes literally.
 
 ---
 
 ## Ruskov
 
-In this icy, collectivist society, unity and order ensure survival. The government enforces discipline and resource sharing, with citizens raised to value obedience, duty, and social cohesion.
+An icy, militarized land shaped by endurance and control, Ruskov functions as a machine state. The central government operates through a hierarchy of command and obedience, enforcing cohesion in a world that would otherwise splinter under its own climate and pressure. The culture glorifies sacrifice and the communal good, often at the expense of individuality.
 
-While authoritarian in structure, Ruskov’s people accept it as necessary for stability in a harsh land.
+Ruskov excels in logistics, rail networks, and heavy industry, with an emphasis on autonomy from foreign influence. Underground reactors and fortified cities stretch across the tundra, supported by immense labor collectives. It is not innovative, but it is unbreakable—designed to survive siege, winter, and collapse alike.
 
 ---
 
 ## Kochina
 
-A land of spiritual discipline and martial honor, where ancient temples and mystic beasts watch over the land. Mastery of Chi and martial arts are paths to enlightenment.
+A structured, disciplined civilization with ancient roots, Kochina has transitioned from dynastic tradition to a modern technocratic state. Guided by a ruling council and a symbolic emperor, it emphasizes social harmony, regulated growth, and industrial might. While reverence for history remains strong, the state enforces ideological unity and top-down planning.
 
-Ruled by a wise council under a symbolic emperor, Kochina protects its traditions while cautiously embracing modernity.
+Kochina is a leader in civil engineering and industrial mass production, often deploying urbanization projects at national scale. Though technologically advanced in some areas, the government controls the flow of information and innovation. Surveillance systems and social stratification keep dissent minimal, as the state pushes toward controlled modernization with global economic ambitions. Among its people, a select group of martial artists—founders of the Liu Association—practice Chi, an "impossible" fusion of Ki and Chakra. This disciplined art is not widespread but sets them a step apart from Horitsu's views on a human soul's essence.
 
 ---
 
 ## Belarzil
 
-A wild and ancient jungle continent where coastal cities support trade and agriculture, while the interior remains dominated by tribes and sacred Behemoths—massive creatures vital to ecological balance.
+A primal and mysterious continent, Belarzil refuses modern electricity and industrialization outright. Instead, it returns to monke. Drawing power from the organic remains of its colossal beasts. Tribes harvest organs, hide, and bio-reactive fluids from slain creatures—creating crude, semi-functional technologies powered by unknown biological processes. These tools, often unstable and poorly understood, represent a form of proto-tech tied directly to the land.
 
-Tribal knowledge of "Behemoth Slaying" ensures harmony with the land, making Belarzil one of Terra’s most dangerous and mysterious regions.
+Belarzilians themselves are products of raw human evolution—physically dominant, instinctively lethal, and deeply attuned to the wilderness. The art of "Behemoth Slaying" is more than tradition; it is science, engineering, and spiritual connection rolled into one. The fall of magic changed nothing for them—they had never needed it.
 
 ---
 
-## Balstia (The Empire)
+## The Empire of Balstia
 
 A harsh, authoritarian state where power rules and survival is hard-won. The elite live in luxury while the masses toil in bleak, smoke-filled industrial cities.
 
@@ -70,14 +70,14 @@ Dissent is crushed, expansion is aggressive, and military dominance is absolute.
 
 ## Horitsu
 
-A spiritual archipelago steeped in tradition and shrouded in myth. Shrines, swordsmen, and spirits like Kappa and Yurei maintain balance between realms.
+A spiritual archipelago cloaked in ritual and isolation, Horitsu is ruled by the matriarchal stewards of tradition. The nation’s heart lies in its Kensei—warrior-monks trained in an esoteric fusion of swordsmanship, meditation, and spiritualist discipline. Their arts, while grounded in physical mastery, allow them to channel energies such as Ki or Chakra, granting them heightened perception, and seemingly impossible feats of reflex and willpower.
 
-Home to the Kensei warriors, Horitsu is tranquil yet vigilant, preserving sacred customs in a fast-changing world.
+Horitsu views technology with suspicion, favoring personal refinement over mechanical advancement. Its few cities are serene, minimalistic, and slow to change. But beneath this tranquility lies latent force—the Kensei are guardians of the spiritual and the metaphysical, trained not to conquer the world, but to protect the veil between what is seen and unseen.
 
 ---
 
 ## Antarctica
 
-A frozen frontier of mystery, danger, and ancient power. Populated by beasts like Ice Crawlers and Frozen Wraiths, its icy terrain hides relics and rumored military secrets.
+Antarctica remains a frozen crypt—inhospitable and mostly lifeless. No civilization exists here; only temporary research teams and unacknowledged expeditions dare venture into the glacial hellscape. Massive predators, rogue weather patterns, and unexplained seismic activity dissuade permanent presence.
 
-Only the boldest dare uncover what lies beneath the eternal snow.
+Some say there are things buried beneath the ice—machines, relics, or worse. But no proof has ever returned. And those who go too far seldom do.

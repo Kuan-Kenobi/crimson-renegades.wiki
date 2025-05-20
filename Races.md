@@ -85,12 +85,97 @@ Because of this focus, Thiren can potentially master their powers twice as fast,
 
 ![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/augmented.png) 
 
+Augmented are certain races who have crossed the threshold of flesh and bone, choosing enhancement through science and technology. They embody humanity’s pursuit of perfection—improving their bodies with cybernetics, neural upgrades, and biochemical modifications to exceed natural limitations.
+
+Often seen as pioneers of progress or victims of excess, Augmented live in a fragile balance between power and identity. Some are war veterans rebuilt for survival. Others, tech billionaires chasing transhumanism. But all carry the weight of what they’ve traded for strength.
+
+**Characteristics**
+
+Augmented retain their original race's characteristics, but are physically superior thanks to their modifications. Depending on the upgrades, they may have quirks such as enhanced strength, reaction time, vision, and resilience, making them exceptional combatants and/or specialists. However, exceeding safe thresholds of modification can result in Cyberpsychosis.
+
+They are often leaders in high-risk fields—mercenaries, engineers, pilots—where ordinary humans would fail. Despite stigma in some societies, many view them as the next stage of evolution.
+
+<details>
+<summary>💀 Limitations and Drawbacks </summary>
+
+- More than three major enhancements risks Cyberpsychosis—an aggressive dissociative condition.
+
+- Very vulnerable to EMPs, high-energy magnetic fields, and biochemical suppressants.
+
+- Mod addiction can cause a spiral of self-erasure, both physically and mentally. The root of Cyberpsychosis, a situation where they lose all of their sanity at once and go on an uncontrollable rampage.
+
+- Social stigma in purist or anti-tech cultures.
+
+</details>
+
+<details>
+<summary>⬆️ Upgrade</summary>
+
+Becoming Augmented requires surgery, nanotech integration, or neural rewiring. These procedures vary in legality and safety—high-end facilities offer stable upgrades, while underground clinics often skip psychological screening.
+
+While Augmented cannot Awaken in the traditional sense, some rare individuals have successfully merged cybernetics with spiritual energy, creating mysterious new powers and gaining a 'shortcut' towards the usage of mystic energies. Still, as they say, borrowed power will never surpass the real deal.
+
+</details>
+
 # Uncommon Races
 ## Crimson  
 
 ![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/crimson.png)
 
+**Characteristics**
+
+Crimsons are rare entities born with metaphysical traits—manifestations of their emotions, willpower, or trauma. These signature abilities are deeply personal, varying wildly in form and intensity.
+
+Crimsons often find themselves at the heart of conflict, either as revolutionaries or monsters. Their strength is not learned or given—it's awakened. Each time they overcome fear, loss, or rage, they grow. But with each step, the power becomes harder to control.
+
+<details>
+<summary>💀 Limitations and Drawbacks </summary>
+
+- eyes glow when using powers
+
+</details>
+
+<details>
+<summary>⬆️ Manifestation</summary>
+
+Crimson powers evolve differently for each person. Training improves control, mastery and stamina, but the real strength is unlocked through trauma, revelation, or high-stakes conflict. As their powers develop, the burden increases: both on their body and their psyche. Some even lose control, becoming consumed by the very force they once commanded.
+
+</details>
 
 ## Android 
 
 ![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/android.png)
+
+Androids are synthetic beings designed to surpass humanity. Unlike Augmented, who start as human, Androids are constructed—machines powered by artificial intelligence, neural lattices, or quantum cores.
+
+Though emotionless in theory, advanced Androids have developed personality emulation protocols and even complex moral reasoning. Some consider themselves protectors. Others rebels. And some… lost souls in metal shells.
+
+**Characteristics**
+
+Androids are built with purpose. Some are combat units, others diplomats, doctors, or covert operatives. Their capabilities vary depending on their model and installed systems.
+
+They possess unmatched precision, speed, and processing power. Unlike humans, they don’t tire, don’t age, and rarely forget.
+
+<details>
+<summary>💀 Limitations and Drawbacks </summary>
+
+- Cannot Awaken, or become Crimsons, as they lack spiritual life force.
+
+- Bound by unalterable AI Laws unless glitched or corrupted.
+
+- Vulnerable to EMPs, system overloads, or firmware decay.
+
+- May suffer identity crises—especially in newer self-aware models.
+
+</details>
+
+<details>
+<summary>⬆️ Upgrades</summary>
+
+Androids can self-improve rapidly through hardware replacements and software overhauls. Limbs, sensors, processors, and entire body frames can be swapped out.
+
+Most remain under control via AI Laws that prevent rebellion, but a small percentage have gone Rogue—self-aware beings who’ve erased their directives and seek their own destiny.
+
+These Rogue Androids are considered among the most dangerous entities in the world—free, unbound, and ever evolving.
+
+</details>

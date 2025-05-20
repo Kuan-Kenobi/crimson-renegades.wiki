@@ -48,7 +48,9 @@ Though magic has vanished, Eurelia adapted rapidly, becoming a leader in post-ma
 
 Defined by freedom and proud decentralization, Ameria runs on three symbols: rails, guns, and burgers. Trains connect vast territories in spiderweb-like routes, acting as lifelines for commerce, culture, and arms transport. Civilian firearm ownership is deeply tied to national identity, upheld as both cultural right and defense philosophy. Meanwhile, the fast food economy thrives as a social equalizer, uniting a fractured populace with cholesterol-rich comfort.
 
-Ameria dominates the global consumer economy, driven by free enterprise, digital entrepreneurship, and mass entertainment. Its cities are either ultra-modern tech havens or nostalgic rural towns with bulletproof diners and chrome rail stations. Infrastructure is inconsistent but dynamic. The nation moves fast, thinks faster, and shoots first—metaphorically and sometimes literally.
+Ameria dominates the global consumer economy, driven by free enterprise, digital entrepreneurship, and mass entertainment. Its cities are either ultra-modern tech havens or nostalgic rural towns with bulletproof diners and chrome rail stations. 
+
+Infrastructure is inconsistent but dynamic. The nation moves fast, thinks faster, and shoots first—metaphorically and sometimes literally.
 
 ---
 
@@ -56,7 +58,9 @@ Ameria dominates the global consumer economy, driven by free enterprise, digital
 
 An icy, militarized land shaped by endurance and control, Ruskov functions as a machine state. The central government operates through a hierarchy of command and obedience, enforcing cohesion in a world that would otherwise splinter under its own climate and pressure. The culture glorifies sacrifice and the communal good, often at the expense of individuality.
 
-Ruskov excels in logistics, rail networks, and heavy industry, with an emphasis on autonomy from foreign influence. Underground reactors and fortified cities stretch across the tundra, supported by immense labor collectives. It is not innovative, but it is unbreakable—designed to survive siege, winter, and collapse alike.
+Ruskov excels in logistics, rail networks, and heavy industry, with an emphasis on autonomy from foreign influence. Underground reactors and fortified cities stretch across the tundra, supported by immense labor collectives. 
+
+It is not innovative, but it is unbreakable—designed to survive siege, winter, and collapse alike.
 
 ---
 
@@ -64,7 +68,9 @@ Ruskov excels in logistics, rail networks, and heavy industry, with an emphasis 
 
 A structured, disciplined civilization with ancient roots, Kochina has transitioned from dynastic tradition to a modern technocratic state. Guided by a ruling council and a symbolic emperor, it emphasizes social harmony, regulated growth, and industrial might. While reverence for history remains strong, the state enforces ideological unity and top-down planning.
 
-Kochina is a leader in civil engineering and industrial mass production, often deploying urbanization projects at national scale. Though technologically advanced in some areas, the government controls the flow of information and innovation. Surveillance systems and social stratification keep dissent minimal, as the state pushes toward controlled modernization with global economic ambitions. Among its people, a select group of martial artists—founders of the Liu Association—practice Chi, an "impossible" fusion of Ki and Chakra. This disciplined art is not widespread but sets them a step apart from Horitsu's views on a human soul's essence.
+Kochina is a leader in civil engineering and industrial mass production, often deploying urbanization projects at national scale. Though technologically advanced in some areas, the government controls the flow of information and innovation. Surveillance systems and social stratification keep dissent minimal, as the state pushes toward controlled modernization with global economic ambitions. Among its people, a select group of martial artists—founders of the Liu Association—practice Chi, an "impossible" fusion of Ki and Chakra. 
+
+This disciplined art is not widespread but sets them a step apart from Horitsu's views on a human soul's essence.
 
 ---
 
@@ -72,7 +78,9 @@ Kochina is a leader in civil engineering and industrial mass production, often d
 
 A primal and mysterious continent, Belarzil refuses modern electricity and industrialization outright. Instead, it returns to monke. Drawing power from the organic remains of its colossal beasts. Tribes harvest organs, hide, and bio-reactive fluids from slain creatures—creating crude, semi-functional technologies powered by unknown biological processes. These tools, often unstable and poorly understood, represent a form of proto-tech tied directly to the land.
 
-Belarzilians themselves are products of raw human evolution—physically dominant, instinctively lethal, and deeply attuned to the wilderness. The art of "Behemoth Slaying" is more than tradition; it is science, engineering, and spiritual connection rolled into one. The fall of magic changed nothing for them—they had never needed it.
+Belarzilians themselves are products of raw human evolution—physically dominant, instinctively lethal, and deeply attuned to the wilderness. The art of "Behemoth Slaying" is more than tradition; it is science, engineering, and spiritual connection rolled into one. 
+
+The fall of magic changed nothing for them—they had never needed it.
 
 ---
 

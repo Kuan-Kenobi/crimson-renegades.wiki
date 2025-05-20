@@ -10,8 +10,24 @@ Despite their lack of inherent superpowers, humans possess an unparalleled capac
 
 Humans are frequently at the forefront of most motion in the world’s motion, where they themselves are the heroes or villains of their own little stories.
 
-### Human
-Humans form the majority of the population, leading lives marked by adaptability, creativity, and resilience.
+<details>
+<summary>👤 Characteristics</summary>
+
+Humans are highly adaptable and thrive in diverse environments, easily integrating into any civilization. Lacking inherent supernatural powers, they rely on technology and tactical thinking to overcome most challenges.
+
+Humans are widespread and influential, often forming the backbone of many civilizations. Their versatility allows them to take on roles such as rulers, scholars, warriors, or merchants, though their status can vary depending on the region and dominant species.
+
+While technological advancements have pushed humanity forward, they have also led to a decline in the practice of Awakening. Some isolated sects and warrior orders still preserve these traditions, but they are rare and often seen as outdated.
+
+</details>
+
+<summary>💀 Limitations and Drawbacks </summary>
+
+- Humans cannot exceed Peak physical or mental capabilities. However, a human at their peak is still formidable—far above a trained individual, but not capable of superhuman feats like punching through metal.
+- The increasing reliance on technology has led to a gradual decline in spiritual practices, making Awakening rarer over time. Only the most disciplined individuals can still unlock this potential.
+- Humans have standard lifespans and require external means such as medical advancements or cybernetic augmentations to extend their longevity or enhance their capabilities.
+
+</details>
 
 <details>
 <summary>🔍 Awakening</summary>
@@ -25,23 +41,7 @@ While this practice is slowly becoming antiquated over time, certain nations—s
 It is said that once every thousand years, one human among billions from each nation is born with the innate ability to awaken their powers from birth. Those are known as “Aces”.
 
 </details>
-
-<details>
-<summary>🔍 Characteristics</summary>
-
-Humans are highly adaptable and thrive in diverse environments, easily integrating into any civilization. Lacking inherent supernatural powers, they rely on technology and tactical thinking to overcome most challenges.
-
-Humans are widespread and influential, often forming the backbone of many civilizations. Their versatility allows them to take on roles such as rulers, scholars, warriors, or merchants, though their status can vary depending on the region and dominant species.
-
-While technological advancements have pushed humanity forward, they have also led to a decline in the practice of Awakening. Some isolated sects and warrior orders still preserve these traditions, but they are rare and often seen as outdated.
-
-</details>
-
-
-
-
-
-Limitations  
+ 
 ## Thiren  
 ## Augmented  
 

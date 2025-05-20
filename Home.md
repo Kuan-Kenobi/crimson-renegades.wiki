@@ -30,4 +30,4 @@ This is a modern city. Magic? Mystery? Sure — but nothing out of the ordinary.
 
 ---
 
-## What will your life be like within it?
+> What will your life be like within it?

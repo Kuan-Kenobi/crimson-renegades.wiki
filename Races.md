@@ -39,6 +39,9 @@ Though this tradition is fading, nations like Belarzil, Kochina, and Horitsu sti
 </details>
  
 ## Thiren  
+
+![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/thiren.png)
+
 **Thirens** are animal-human hybrids with traits like tails, fur, or animal ears. They carry the remnants of their Creature ancestry. Unlike beastkin "monsters", whose instincts overpowered reason and left them as savage adversaries, Thirens balanced intellect with survival, allowing them to coexist with humanity—though not without hardship.
 
 With countless species reflecting the vast diversity of the animal kingdom, Thirens are the most varied race in existence. From feline agility to lupine endurance, avian perception to reptilian resilience, their natural traits set them apart in both ability and appearance.

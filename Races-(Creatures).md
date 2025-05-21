@@ -53,6 +53,24 @@ Drawbacks:
 - Highly vulnerable to Mana, and somewhat vulnerable to Chroma
 </details>
 
+<summary>👾 Ghost</summary>
+
+![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/wendigo.png)
+
+Wendigos are terrifying, emaciated monsters born from cursed hunger and ancient dark magic. Dwelling in desolate, frozen places, they are predators driven by insatiable craving—often for human flesh. With a gaunt, skeletal form and eerie speed, they stalk their prey silently and strike with savage precision.
+
+Strengths:
+- Supernatural agility and stealth, ideal for ambushes and stalking
+- Cannibalistic regeneration—heals rapidly when feeding on flesh
+- Fear aura that can paralyze or demoralize weaker foes
+- Resistant to cold and thrives in harsh, wintry environments
+
+Drawbacks:
+- Constant hunger drives unstable behavior and poor decision-making
+- Fire and blessed weapons can bypass natural defenses
+- Prolonged starvation leads to weakening of body and mind
+</details>
+
 ### Mythos
 
 ![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/mythos.png)

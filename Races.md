@@ -42,6 +42,7 @@ Training methods vary:
 - Academic or practical study sharpens intellect.
 - Cybernetic augmentation expands potential at the cost of natural limits.
 - Spiritual discipline through meditation, martial practice, or cultural rites can unlock Awakening in dedicated individuals.
+- Tough luck, otherwise! Humans can't really grow beyond what Humans can do. (Peak Human Form)
 
 Though slower physically, humans often excel in strategy, innovation, and cohesion—making them dangerous when united under a cause or idea.
 </details>
@@ -79,7 +80,8 @@ Growth paths include:
 
 - Intensive physical conditioning tailored to their beast traits.
 - Combat hunting or survival trials that refine their natural gifts.
-- Spiritual fusion practices to harmonize body and energy, enabling Awakening.
+- Spiritual fusion practices to harmonize body and energy, enabling Awakening faster than Humans. (But being taught by Humans stunts that, so it's a win-lose.)
+- They can also grow up to Enhanced in a **single** attribute, based on your sub-species type.
 
 Their training is accelerated by their instincts, but many lack access to proper mystic traditions. Thiren who bridge this gap often become elite warriors, mixing feral strength with refined technique.
 </details>
@@ -121,6 +123,7 @@ Paths to growth include:
 - High-tier cybernetic implants for physical boosts.
 - Neural enhancements for reflexes, hacking, or predictive combat.
 - Black market mods that ignore safety protocols for raw power gains.
+- Over time, they can 'Overclock' themselves, eventually being capable of handling Augments that go up to Supernatural.
 
 Without discipline, over-upgrading leads to Cyberpsychosis. Those who manage balance become hyper-capable superhumans. Some rare Augmented even experiment with spiritual integration, seeking to blend science with mystic force—though success is scarce and unstable.
 </details>
@@ -164,8 +167,9 @@ Once Manifested, Crimsons evolve rapidly—growing stronger after battles, emoti
 Power surges are common but unstable. Mastery requires:
 
 - Mental discipline to resist corruption.
-- Combat repetition to refine ability control.
+- Combat repetition to refine ability control. Near-death events.
 - Self-awareness to shape their evolving powers without losing identity.
+- Crimsons can train up to Supernatural-tier, but to retain Supernatural attributes they require more food intake.
 
 Crimsons who grow without restraint risk mutation or madness. Those who harness their strength with purpose can reshape the battlefield—and reality itself.
 </details>
@@ -206,6 +210,7 @@ Growth paths include:
 - Component swaps (e.g., limbs, sensors, processors).
 - AI logic upgrades for faster decision-making or moral expansion.
 - Directive reprogramming for those seeking autonomy or freedom.
+- Androids can augment themselves infinitely, but more Augments increases energy drain on their Void Cores. Once that's dry, it's night-night.
 
 Rogue Androids—those who break from original directives—develop unpredictably, mimicking human creativity or emotion. These self-directed upgrades make them formidable, but also prone to existential drift or systemic breakdowns.
 </details>

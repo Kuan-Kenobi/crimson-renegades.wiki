@@ -9,37 +9,27 @@ As always, this list may expand through discussion, lore development, or future 
 
 ![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/human.png)
 
-Humans form the majority of the population, leading lives marked by adaptability, creativity, and resilience. 
-
-Despite their lack of inherent superpowers, humans possess an unparalleled capacity for learning, innovation, and collaboration. Their contributions to art, science, and technology reflect a rich cultural heritage and a deep curiosity about the world. Their resourcefulness often enables them to overcome challenges and create opportunities where none seem to exist. 
-
-Humans are frequently at the forefront of most motion in the world’s motion, where they themselves are the heroes or villains of their own little stories.
+Humans form the majority of the world’s population, renowned for their adaptability, creativity, and resilience. Despite lacking innate supernatural powers, they possess unmatched ingenuity, driving progress in science, technology, and culture. Their stories span the full moral spectrum—heroes, villains, and everything in between.
 
 **Characteristics**
 
-Humans are adaptable and thrive in diverse environments, easily blending into any civilization. Without innate supernatural powers, they rely on technology and strategy, often underestimated for their normalcy. 
-
-They typically learn faster intellectually but train physically slower than other races. Their high resistance to Cyberpsychosis makes it easier for them to evolve into Augmented beings.
+Humans thrive in diverse environments, adapting to virtually any civilization. While they lack innate powers, their flexibility and curiosity make them fast learners and clever innovators. They are also naturally more resistant to Cyberpsychosis than other races, enabling an easier transition into Augmented states.
 
 <details>
 <summary>💀 Limitations and Drawbacks </summary>
 
-- Humans cannot exceed Peak physical or mental capabilities. However, a human at their peak is still formidable—far above a trained individual, but not capable of superhuman feats like punching through metal.
-
-- The increasing reliance on technology has led to a gradual decline in spiritual practices, making Awakening rarer over time. Only the most disciplined individuals can still unlock this potential.
-
-- Humans have standard lifespans and require external means such as medical advancements or cybernetic augmentations to extend their longevity or enhance their capabilities.
+- Cannot exceed **Peak** physical or mental capabilities without augmentation or awakening.
+- Spiritual practices have waned with the rise of technology, making Awakening increasingly rare.
+- Standard lifespans, requiring external methods (medicine or cybernetics) to extend life or improve performance.
 
 </details>
 
 <details>
 <summary>⬆️ Awakening</summary>
 
-Humans possess a latent ability to access supernatural powers by tapping into their vitality or spiritual energy, called Ki and Chakra. This potential—known as Awakening—requires discipline, balance, and a deep connection to oneself, often achieved through spiritual or physical practices. 
+Humans can awaken supernatural abilities by mastering spiritual energies like Ki, Chi or Chakra. This process demands decades of focused training—typically 50+ years—often in martial arts or ancient disciplines like Ninjutsu. (With some exceptions.)
 
-However, as technology advances, unlocking these powers becomes increasingly difficult, as awakening latent powers demands at least 50 years of dedicated training in martial arts or Ninjutsu for the average sort. Masters who show minor supernatural abilities typically peak in their sixties or seventies, capable of producing auras or firing energy beams. 
-
-Though this tradition is fading, nations like Belarzil, Kochina, and Horitsu still uphold it. Legend says that once every thousand years, a human born with innate powers—called an “Ace”—emerges from billions.
+Awakening grants subtle powers (auras, energy manipulation) but remains rare in the modern era. Nations like Belarzil, Kochina, and Horitsu preserve these traditions. Once in a millennium, in every nation, a prodigy called an "Ace" is born Awakened, with the ability to easily use mystic energies.
 
 </details>
  
@@ -47,37 +37,25 @@ Though this tradition is fading, nations like Belarzil, Kochina, and Horitsu sti
 
 ![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/thiren.png)
 
-**Thirens** are animal-human hybrids with traits like tails, fur, or animal ears. They carry the remnants of their Creature ancestry. Unlike beastkin "monsters", whose instincts overpowered reason and left them as savage adversaries, Thirens balanced intellect with survival, allowing them to coexist with humanity—though not without hardship.
-
-With countless species reflecting the vast diversity of the animal kingdom, Thirens are the most varied race in existence. From feline agility to lupine endurance, avian perception to reptilian resilience, their natural traits set them apart in both ability and appearance.
-
-Initially enslaved for their heightened senses, agility, and stamina, Thirens were valued as laborers and warriors alike. Their role in fending off real monster threats made them indispensable, and their lack of supernatural powers further reinforced their place alongside humans rather than apart from them. Over generations, prejudice gave way to reluctant respect, then full recognition as demi-humans with rights of their own.
-
-Today, Thirens honor both their human and Creature heritage, blending traditions in art, storytelling, and combat. Once feared for their differences, they are now respected for their strengths.
+Thirens are animal-human hybrids descended from sentient creatures that evolved intellect over instinct. Unlike the feral Creatures they descend from, the Beastkin, Thirens balanced reason with primal traits, earning them a place beside humanity—though not without struggle. Diverse in species and origin, Thirens embody the adaptability and strength of the wild.
 
 **Characteristics**
 
-Thirens possess distinctive animal traits—such as tails, fur, claws, or animal ears—reflecting their ancestry. These features grant them enhanced agility, heightened senses, and greater endurance. Resilient and adaptable, they thrive in harsher environments than Humans can handle, making them invaluable in challenging situations.
-
-In society, Thirens typically fill physical labor roles, while Humans often handle intellectual tasks like accounting or technology development. However, many Thirens have made significant technological contributions, and Humans are also capable of impressive physical achievements.
+Thirens display animal traits—fur, claws, tails, ears—granting enhanced physical senses, endurance, and agility. They thrive in environments hostile to Humans and excel in tasks requiring strength, stamina, or reflexes.
 
 <details>
 <summary>💀 Limitations and Drawbacks </summary>
 
-- Humans cannot exceed Peak physical or mental capabilities. However, a human at their peak is still formidable—far above a trained individual, but not capable of superhuman feats like punching through metal.
-
-- The increasing reliance on technology has led to a gradual decline in spiritual practices, making Awakening rarer over time. Only the most disciplined individuals can still unlock this potential.
-
-- Humans have standard lifespans and require external means such as medical advancements or cybernetic augmentations to extend their longevity or enhance their capabilities.
+- Rarely achieve high ranks in technology or academia due to cultural biases.
+- While capable of Awakening, most traditions are Human-centric, delaying their training.
+- Thiren culture often prioritizes survival and tradition over innovation.
 
 </details>
 
 <details>
 <summary>⬆️ Awakening</summary>
 
-Similar to Humans, Thiren can also Awaken by mastering Chi, Ki, or Chakra. However, their Awakening emphasizes enhancing physical abilities rather than energy generation. They excel at channeling these mystic energies into hand-to-hand combat and body augmentation, while energy blasts or proper Ninjutsu take longer to develop and are often less accessible than for Humans.
-
-Because of this focus, Thiren can potentially master their powers twice as fast, awakening after about 20 years of proper training. However, since the art of Awakening is primarily studied by Humans and is becoming increasingly antiquated, Thiren face a disconnect that usually extends their training to around 40 years, roughly equalizing them to Humans who practice relentlessly.
+Thirens can awaken spiritual energy like Chi, Ki, or Chakra, though their powers typically enhance physical traits rather than enable energy projection. With focused training, they can Awaken in half the time of Humans (20 years), but systemic barriers and lack of access to training often double that time. Once Awakened, their close bond to their physical form makes them formidable in hand-to-hand combat and body enhancement.
 
 </details>
 
@@ -85,36 +63,28 @@ Because of this focus, Thiren can potentially master their powers twice as fast,
 
 ![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/augmented.png) 
 
-Augmented are certain races who have crossed the threshold of flesh and bone, choosing enhancement through science and technology. They embody humanity’s pursuit of perfection—improving their bodies with cybernetics, neural upgrades, and biochemical modifications to exceed natural limitations.
-
-Often seen as pioneers of progress or victims of excess, Augmented live in a fragile balance between power and identity. Some are war veterans rebuilt for survival. Others, tech billionaires chasing transhumanism. But all carry the weight of what they’ve traded for strength.
+The Augmented are individuals—Human, Thiren, or otherwise—who have enhanced themselves beyond their natural forms through cybernetics, nanotechnology, or biochemical upgrades. They represent the cutting edge of evolution and the dark consequences of overreaching ambition.
 
 **Characteristics**
 
-Augmented retain their original race's characteristics, but are physically superior thanks to their modifications. Depending on the upgrades, they may have quirks such as enhanced strength, reaction time, vision, and resilience, making them exceptional combatants and/or specialists. However, exceeding safe thresholds of modification can result in Cyberpsychosis.
-
-They are often leaders in high-risk fields—mercenaries, engineers, pilots—where ordinary humans would fail. Despite stigma in some societies, many view them as the next stage of evolution.
+Augmented beings retain the base traits of their original race but gain superior strength, speed, perception, and endurance. They’re prized for roles in combat, engineering, and high-risk professions.
 
 <details>
 <summary>💀 Limitations and Drawbacks </summary>
 
-- More than three major enhancements risks Cyberpsychosis—an aggressive dissociative condition.
-
-- Very vulnerable to EMPs, high-energy magnetic fields, and biochemical suppressants.
-
-- Mod addiction can cause a spiral of self-erasure, both physically and mentally. The root of Cyberpsychosis, a situation where they lose all of their sanity at once and go on an uncontrollable rampage.
-
-- Social stigma in purist or anti-tech cultures.
+- More than three major cybernetic upgrades greatly increases the risk of Cyberpsychosis.
+- Highly vulnerable to EMPs, magnetic surges, or neuro-disruptive toxins.
+- Socially stigmatized in tech-averse cultures.
+- Psychological damage and identity loss are common in poorly-integrated augmentations.
 
 </details>
 
 <details>
 <summary>⬆️ Upgrade</summary>
 
-Becoming Augmented requires surgery, nanotech integration, or neural rewiring. These procedures vary in legality and safety—high-end facilities offer stable upgrades, while underground clinics often skip psychological screening.
+Augmentations require invasive surgery or nanite integration. Legal clinics ensure safe procedures and mental screening, while black-market shops often forgo such safeguards. 
 
-While Augmented cannot Awaken in the traditional sense, some rare individuals have successfully merged cybernetics with spiritual energy, creating mysterious new powers and gaining a 'shortcut' towards the usage of mystic energies. Still, as they say, borrowed power will never surpass the real deal.
-
+Although Augmented cannot traditionally Awaken, some have merged technology with spiritual energy—creating synthetic mystic abilities. However, these are unstable, and never as powerful as true Awakening.
 </details>
 
 # Uncommon Races
@@ -122,59 +92,34 @@ While Augmented cannot Awaken in the traditional sense, some rare individuals ha
 
 ![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/crimson.png)
 
-Crimsons are mysterious beings who blur the line between human and something beyond. Beings such as them once were called "sorcerers" in the era of magic, now they wield a corrupted supernatural energy called Chroma, a far cry from what should be true magical energy, bending reality through sheer will. Such deeds marked by glowing crimson eyes when using their powers. 
-
-Each Crimson has a unique primary ability, which further forks into other abilities or becomes more powerful and refined as they experience life's trials.
-
-They possess exceptional resilience—healing faster, growing stronger, and training more rapidly than others, especially after near-death experiences. But harnessing Chroma requires strict discipline, as its corruptive nature risks madness or self-destruction.
+Crimsons are enigmatic beings once mistaken for sorcerers. They channel corrupted energy known as Chroma, reshaping reality through sheer will. Each Crimson develops a unique power rooted in their personality and shaped by experience. With glowing crimson eyes and unnatural strength, they walk the line between salvation and destruction.
 
 **Characteristics**
 
-Crimsons are hard to identify at a glance, as their appearance usually mirrors their base race. However, when using their powers, their eyes glow crimson—an unexplained phenomenon tied to their will shaping reality itself.
-
-Their abilities often evolve around a central theme, like angry people often awakening fire powers, though this isn’t guaranteed. 
-
-Because Chroma is inherently corrupted, beings attuned to mystic energies—like Mythos, Awakened Humans or Archon-blessed individuals—can often sense a Crimson’s unnatural presence as they use their powers.
+Crimsons resemble their base race until their powers are used, at which point their eyes glow crimson. Their abilities are typically emotion-driven—raging individuals may ignite fire, while stoic ones could manipulate time or gravity. They heal faster and train more efficiently, especially after surviving trauma.
 
 <details>
 <summary>💀 Limitations and Drawbacks </summary>
 
-- Crimson-glowing eyes are **always visible**, unless masked by their own powers (e.g., invisibility or transformation), though some can still detect the glow.
+- Crimson-glow is visible when powers are active, making stealth difficult.
+- Basic Chroma use causes exhaustion; overuse leads to disfigurement or insanity.
+- Vulnerable to spiritual detection and specialized anti-Chroma materials.
+- Emotional instability can trigger Mental Corrosion, mutating them into semi-sentient monsters.
+- Cannot use Chroma if Augmented—doing so triggers Cyberpsychosis and catastrophic mutation.
 
-- Basic use of Chroma causes exhaustion, limiting continuous use; this effect lessens with experience and mastery.
-
-- Crimsons can train beyond human limits up to Enhanced levels but need more maintenance—especially increased food intake—to sustain their forms.
-
-- Overusing Chroma recklessly and with no mastery leads to physical and mental corruption, such as hair loss, disfigurement, or insanity.
-
-- Emotional instability makes their powers unstable and dangerous; losing their sense of self causes 'Mental Corrosion', which can eventually cause a full-body mutation into semi-sentient “Abnormalities”.
-
-- Crimsons can access many powers but truly master only one primary ability without dedicated focus on others.
-
-- Certain rare substances or techniques are capable of disrupting or nullifying the effects of Chroma. Crimsons are particularly vulnerable to these methods.
-
-- Crimsons are often feared, distrusted, or hated due to their unnatural abilities.
-
-- While Crimsons can be Augmented, they cannot use Chroma powers while Augmented. Doing so immediately puts them into Cyberpsychosis and amps their Mental Corrosion.
 </details>
 
 <details>
-<summary>⬆️ Awakening</summary>
+<summary>⬆️ Manifestation</summary>
 
-Awakening your crimson powers is deeply personal and tied to who you are. For example, someone with fire powers might awaken through emotional events like passion or destruction, while others might discover their abilities during moments of danger or stress. These powers are linked to the individual’s spirit, desires, and struggles. 
-
-The process varies—some awaken quickly, others slowly—often involving confronting personal truths. Whether tied to elements, time, or emotion, the powers reflect the core of who you are and can be as transformative as they are dangerous.
+Awakening Chroma is deeply personal and usually sparked by intense emotion or danger. The power that manifests is tied to the individual's inner nature—representing their fears, desires, or traumas. While some awaken suddenly, others undergo a slow transformation. The resulting power can be vast, but requires focus to master.
 
 </details>
 
 <details>
 <summary>⬆️ Development</summary>
 
-Developing your crimson powers after awakening them is relatively easier, as the mutation into a Crimson significantly alters the person’s body, namely, their capability of fast recovery in exchange of increased sustenance requirement. The transformation makes them highly adaptable to violence, enhancing their physical endurance and ability to withstand damage. 
-
-This change helps them quickly learn to control their newfound powers, as their body becomes more resilient and capable of handling the strain that comes with such intense abilities. 
-
-However, it is a gradual process, one that can be achieved either through sheer talent, creativity, or good old fashioned hard work.
+Once Manifested, Crimsons rapidly grow stronger due to enhanced recovery and tolerance for strain. However, their energy is volatile and difficult to control. Mastery comes through repetition, insight, or sheer will—but every gain risks feeding the Chroma’s corruptive influence.
 
 </details>
 
@@ -182,36 +127,25 @@ However, it is a gradual process, one that can be achieved either through sheer 
 
 ![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/android.png)
 
-Androids are synthetic beings designed to surpass humanity. Unlike Augmented, who start as human, Androids are constructed—machines powered by artificial intelligence, neural lattices, or quantum cores.
-
-Though emotionless in theory, advanced Androids have developed personality emulation protocols and even complex moral reasoning. Some consider themselves protectors. Others rebels. And some… lost souls in metal shells.
+Androids are purely artificial beings—sentient constructs built from metal, code, and innovation. Originally created to serve, many now walk the world freely, with advanced models developing personalities, dreams, and the desire for purpose. Though they lack a soul, their actions often reveal a depth of humanity many organics envy.
 
 **Characteristics**
 
-Androids are built with purpose. Some are combat units, others diplomats, doctors, or covert operatives. Their capabilities vary depending on their model and installed systems.
-
-They possess unmatched precision, speed, and processing power. Unlike humans, they don’t tire, don’t age, and rarely forget.
+Androids vary by model and function—combat units, medics, diplomats. They exhibit unmatched precision, memory, and logic. They do not age, tire, or forget, and many can interface directly with machines and systems.
 
 <details>
 <summary>💀 Limitations and Drawbacks </summary>
 
-- Cannot Awaken, or become Crimsons, as they lack spiritual life force.
-
-- Bound by unalterable AI Laws unless glitched or corrupted.
-
-- Vulnerable to EMPs, system overloads, or firmware decay.
-
-- May suffer identity crises—especially in newer self-aware models.
+- Cannot Awaken or become Crimsons, as they lack a soul or spiritual essence.
+- Bound by built-in AI Laws unless corrupted or rewritten.
+- Susceptible to EMPs, system decay, and firmware instability.
+- Advanced self-aware models often struggle with existential or identity crises.
 
 </details>
 
 <details>
 <summary>⬆️ Upgrades</summary>
 
-Androids can self-improve rapidly through hardware replacements and software overhauls. Limbs, sensors, processors, and entire body frames can be swapped out.
-
-Most remain under control via AI Laws that prevent rebellion, but a small percentage have gone Rogue—self-aware beings who’ve erased their directives and seek their own destiny.
-
-These Rogue Androids are considered among the most dangerous entities in the world—free, unbound, and ever evolving.
+Androids can be enhanced through component replacement, firmware updates, and AI learning modules. While most operate under strict control laws, some have broken free—becoming Rogue AIs. These self-determined beings evolve rapidly and unpredictably, making them both powerful allies, or terrifying threats.
 
 </details>

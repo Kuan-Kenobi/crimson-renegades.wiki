@@ -104,19 +104,31 @@ Critical Drawbacks:
 
 ![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/vampire.png)
 
-Vampire
+Vampires are undead beings with enhanced physical abilities and supernatural powers fueled by their need for blood. They are agile and strong combatants, often using speed and mind manipulation to dominate foes, especially under the cover of darkness.  
 
-Vampires are undead beings with enhanced physical abilities and supernatural powers fueled by their need for blood. They are agile and strong combatants, often using speed and mind manipulation to dominate foes, especially under the cover of darkness.
+In this world, vampires are categorized into four distinct tiers based on their origin, power, and purity. From the lowest rung of cursed mortals to the rare, godlike progenitors, each type exhibits unique traits and limitations.
 
 Strengths:
 - Supernatural strength, speed, and regeneration
 - Ability to manipulate minds and charm opponents
 - Enhanced senses and night vision for superior awareness
 
-Critical Drawbacks:
+Drawbacks:
 - Severe weakness to sunlight, which weakens or harms them
 - Dependence on blood to maintain their powers and vitality
 - Vulnerability to silver, holy symbols, and traditional anti-vampire weapons
+
+> Furthermore, Vampires are all "blessed" children of the Pale Lady. They have a strong connection to the moon, and during Blood Moons they are empowered by the watchful eyes of their Abyssal Primal. Even if Vampires and Werewolves don't mesh quite well, both worship the Pale Lady, as their origins easily go back to that.
+
+> **They are classified into five categories:**
+> 
+> **• Bloodbags** – Low-tier, unstable vampires with minimal power and a desperate thirst for blood.  
+> **• Nightwalkers** – Intermediate vampires with growing control, moderate powers, and ambitions of dominance.  
+> **• Lords** – Regal and dangerous vampire leaders with command over magic, minions, and mortal minds.  
+> **• Dead Apostles** – Twisted, ancient vampires who have consumed the blood of a True Ancestor, forging a dark bond with the Pale Lady. They relentlessly pursue more of her essence, believing it’s the only way to quell their endless thirst.  
+> **• True Ancestors** – Pure-blooded progenitors directly born from the Pale Lady’s infection—demi-gods of a deep connection to the Pale Lady, who slumber through ages, awakening only during Blood Moons to offer their brethren guidance or orders from their Vampire god.
+
+
 </details>
 
 <details>

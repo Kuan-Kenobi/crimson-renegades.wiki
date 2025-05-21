@@ -112,7 +112,9 @@ Crimsons resemble their base race until their powers are used, at which point th
 <details>
 <summary>⬆️ Manifestation</summary>
 
-Awakening Chroma is deeply personal and usually sparked by intense emotion or danger. The power that manifests is tied to the individual's inner nature—representing their fears, desires, or traumas. While some awaken suddenly, others undergo a slow transformation. The resulting power can be vast, but requires focus to master.
+For starters, not everyone can 'become' a Crimson. The selective procedure behind that is based on random chance, lacking a 'science' to it. 
+
+However, if you are part of the lucky few and can manifest Chroma, you'll soon learn that this energy is deeply personal and usually sparked by intense emotion or danger. The power that manifests is tied to the individual's inner nature—representing their fears, desires, or traumas. While some awaken suddenly, others undergo a slow transformation. The resulting power can be vast, but requires focus to master.
 
 </details>
 

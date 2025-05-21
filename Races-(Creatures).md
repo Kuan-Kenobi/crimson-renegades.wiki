@@ -132,7 +132,7 @@ Drawbacks:
 > 
 > **• True Ancestors** – These beings are the first vampires created directly by the Pale Lady. Though they walk the world only rarely, they are revered as saints by their kin. Bound by blood and purpose, they awaken during Blood Moons to guide vampirekind and enact their creator’s distant moon-bound will.  
 > 
-> **• The Progenitor** – The Pale Lady, the Daughter of Caine, and the origin of all vampirism. She is a forgotten goddess sealed within the Moon since time immemorial, her body entombed in lunar silver, her mind adrift between worlds. When a Blood Moon rises, it is not a sign of omen—it is her eyes opening. In those rare nights, she stirs in her prison, watching the deeds of every vampire and werewolf with quiet, cosmic boredom. Her gaze alone empowers them: fangs sharpen, claws lengthen, blood runs hotter. The Blood Moon is worship, judgment, and blessing all at once. Her awakening is neither salvation nor doom—it is attention.
+> **• The Progenitor** – The Pale Lady, Daughter of Caine, and origin of all vampirism. Sealed within the Moon since time immemorial, she stirs only under Blood Moons—when her eyes open. In those nights, she watches every vampire and werewolf with quiet, divine boredom. Her gaze alone sharpens fangs, fuels bloodlust, and blurs fate with power. The Blood Moon is not omen—it is her personal attention.
 
 
 

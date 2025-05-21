@@ -128,7 +128,7 @@ Drawbacks:
 > 
 > **• Lords** – Powerful and ancient vampires who have consolidated their might over centuries. Vampire Lords command not only fearsome magical abilities and physical prowess but also armies of thralls and vast influence in both the mortal and undead worlds. Each Lord governs a territory or bloodline, enforcing their will with charm, cruelty, or cold precision.  
 > 
-> **• Dead Apostles** – Kin or Lords who dared to drink the blood of a True Ancestor. In doing so, they gained echoes of divinity—immense power, longevity, and glimpses of the Progenitor's will. But the price is steep: their bodies warp, their minds fray, and their thirst deepens into obsession. No longer wholly vampire, nor divine, they walk a monstrous path toward transcendence, haunted by what they’ve become—and what they’ll never be.
+> **• Dead Apostles** – Kin or Lords who dared to drink the blood of a True Ancestor. In doing so, they forged a cursed bond with the Pale Lady, gaining immense power and glimpses of the Progenitor's will. But the price is steep: their bodies may warp, their minds may fray, and their thirst deepens into obsession. No longer wholly vampire, nor divine, they walk a monstrous path toward transcendence, haunted by what they’ve become—and what they’ll never be.
 > 
 > **• True Ancestors** – These beings are the first vampires created directly by the Pale Lady. Though they walk the world only rarely, they are revered as saints by their kin. Bound by blood and purpose, they awaken during Blood Moons to guide vampirekind and enact their creator’s distant moon-bound will.  
 > 

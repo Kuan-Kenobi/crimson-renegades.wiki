@@ -122,11 +122,16 @@ Drawbacks:
 
 > **They are classified into five categories:**
 > 
-> **• Bloodbags** – Low-tier, unstable vampires with minimal power and a desperate thirst for blood.  
-> **• Kin** – Intermediate vampires with growing control, moderate powers, and ambitions of dominance.  
-> **• Lords** – Regal and dangerous vampire leaders with command over magic, minions, and mortal minds.  
-> **• Dead Apostles** – Twisted, ancient vampires who have consumed the blood of a True Ancestor, forging a dark bond with the Pale Lady. They relentlessly pursue more of her essence, believing it’s the only way to quell their endless thirst.  
-> **• True Ancestors** – Pure-blooded progenitors directly born from the Pale Lady’s infection—demi-gods of a deep connection to the Pale Lady, who slumber through ages, awakening only during Blood Moons to offer their brethren guidance or orders from their Vampire god.
+> **• Bloodbags** – The lowest rung of vampiric existence. Bloodbags are unstable, feral creatures either newly turned or poorly sired. They possess minimal strength and intelligence, driven almost entirely by hunger. Often used as cannon fodder or bloodhounds, their short, violent unlife is marked by desperation and decay.
+> 
+> **• Kin** – Vampires who have survived the bloodbag stage and begun mastering their nature. They exhibit moderate strength, speed, and mental control, with some learning minor magical arts or shapeshifting. Kin are capable of independent thought, form covens, and often aspire to ascend in the hierarchy. They are the rank and file of vampire society.
+> 
+> **• Lords** – Powerful and ancient vampires who have consolidated their might over centuries. Vampire Lords command not only fearsome magical abilities and physical prowess but also armies of thralls and vast influence in both the mortal and undead worlds. Each Lord governs a territory or bloodline, enforcing their will with charm, cruelty, or cold precision.
+> 
+> **• Dead Apostles** – Former Kin or Lords who have consumed the blood of a True Ancestor, forging an intimate and corrupted link to the Pale Lady. They are cursed with eldritch power and driven mad by the need to draw closer to their progenitor. Apostles are unpredictable and monstrous, often twisting their own forms through dark magic in pursuit of transcendence and freedom from the thirst.
+> 
+> **• True Ancestors** – The original vampires, born not from turning but directly from the Pale Lady’s infection. Divine and terrifying, they are immortal in essence and rarely walk the world of the living. Slumbering beneath forgotten crypts or within sacred tombs, they awaken only during Blood Moons, delivering visions, commands, or judgment upon their descendants. Worshipped by some, feared by all.
+
 
 
 </details>

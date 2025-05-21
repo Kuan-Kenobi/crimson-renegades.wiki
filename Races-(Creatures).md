@@ -81,6 +81,25 @@ Mythos are sentient, mana-dependent beings rooted in ancient folklore and magica
 #### List of Known Mythos
 
 <details>
+<summary>👾 Slime Queen</summary>
+
+![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/slimequeen.png)
+
+The Slime Queen is a regal and intelligent entity composed entirely of a viscous, magical gel. Unlike common slimes, she possesses a hive mind and controls lesser slimes as extensions of herself. Her form is highly adaptable, allowing her to shape-shift, absorb attacks, and engulf enemies with ease.
+
+Strengths:
+- Near-immunity to physical damage due to fluid, amorphous body
+- Can split into smaller slimes or reabsorb them for healing and scouting
+- Corrosive touch melts armor and weakens magical defenses
+- Capable of synchronizing with other slimes and expand their hive-mind
+
+Critical Drawbacks:
+- Weak to extreme heat, fire, or ice-based attacks that disrupt her form
+- Overreliance on minions makes her vulnerable if isolated
+- Slow movement speed in dense form can hinder rapid retreats
+</details>
+
+<details>
 <summary>👾 Vampire</summary>
 
 ![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/vampire.png)

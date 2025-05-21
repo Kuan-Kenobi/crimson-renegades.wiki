@@ -120,17 +120,20 @@ Drawbacks:
 
 > Furthermore, Vampires are all "blessed" children of the Pale Lady. They have a strong connection to the moon, and during Blood Moons they are empowered by the watchful eyes of their Abyssal Primal. Even if Vampires and Werewolves don't mesh quite well, both worship the Pale Lady, as their origins easily go back to that.
 
-> **They are classified into five categories:**
+> **They are classified into six categories:**
 > 
-> **• Bloodbags** – The lowest rung of vampiric existence. Bloodbags are unstable, feral creatures either newly turned or poorly sired. They possess minimal strength and intelligence, driven almost entirely by hunger. Often used as cannon fodder or bloodhounds, their short, violent unlife is marked by desperation and decay.
+> **• Bloodbags** – The lowest rung of vampiric existence. Bloodbags are unstable, feral creatures either newly turned or poorly sired. They possess minimal strength and intelligence, driven almost entirely by hunger. Often used as cannon fodder or bloodhounds, their short, violent unlife is marked by desperation and decay.  
 > 
-> **• Kin** – Vampires who have survived the bloodbag stage and begun mastering their nature. They exhibit moderate strength, speed, and mental control, with some learning minor magical arts or shapeshifting. Kin are capable of independent thought, form covens, and often aspire to ascend in the hierarchy. They are the rank and file of vampire society.
+> **• Kin** – Vampires who have survived the bloodbag stage and begun mastering their nature. They exhibit moderate strength, speed, and mental control, with some learning minor magical arts or shapeshifting. Kin are capable of independent thought, form covens, and often aspire to ascend in the hierarchy. They are the rank and file of vampire society.  
 > 
-> **• Lords** – Powerful and ancient vampires who have consolidated their might over centuries. Vampire Lords command not only fearsome magical abilities and physical prowess but also armies of thralls and vast influence in both the mortal and undead worlds. Each Lord governs a territory or bloodline, enforcing their will with charm, cruelty, or cold precision.
+> **• Lords** – Powerful and ancient vampires who have consolidated their might over centuries. Vampire Lords command not only fearsome magical abilities and physical prowess but also armies of thralls and vast influence in both the mortal and undead worlds. Each Lord governs a territory or bloodline, enforcing their will with charm, cruelty, or cold precision.  
 > 
-> **• Dead Apostles** – Former Kin or Lords who have consumed the blood of a True Ancestor, forging an intimate and corrupted link to the Pale Lady. They are cursed with eldritch power and driven mad by the need to draw closer to their progenitor. Apostles are unpredictable and monstrous, often twisting their own forms through dark magic in pursuit of transcendence and freedom from the thirst.
+> **• Dead Apostles** – Former Kin or Lords who have consumed the blood of a True Ancestor, forging an intimate and corrupted link to the Pale Lady. They are cursed with eldritch power and driven mad by the need to draw closer to their progenitor. Apostles are unpredictable and monstrous, often twisting their own forms through dark magic in pursuit of transcendence and freedom from the thirst.  
 > 
-> **• True Ancestors** – The original vampires, born not from turning but directly from the Pale Lady’s infection. Divine and terrifying, they are immortal in essence and rarely walk the world of the living. Slumbering beneath forgotten crypts or within sacred tombs, they awaken only during Blood Moons, delivering visions, commands, or judgment upon their descendants. Worshipped by some, feared by all.
+> **• True Ancestors** – These beings are the first vampires created directly by the Pale Lady. Though they walk the world only rarely, they are revered as saints by their kin. Bound by blood and purpose, they awaken during Blood Moons to guide vampirekind and enact their creator’s distant moon-bound will.  
+> 
+> **• The Progenitor** – The Pale Lady, the Daughter of Caine, and the origin of all vampirism. She is a forgotten goddess sealed within the Moon since time immemorial, her body entombed in lunar silver, her mind adrift between worlds. When a Blood Moon rises, it is not a sign of omen—it is her eyes opening. In those rare nights, she stirs in her prison, watching the deeds of every vampire and werewolf with quiet, cosmic boredom. Her gaze alone empowers them: fangs sharpen, claws lengthen, blood runs hotter. The Blood Moon is worship, judgment, and blessing all at once. Her awakening is neither salvation nor doom—it is attention.
+
 
 
 

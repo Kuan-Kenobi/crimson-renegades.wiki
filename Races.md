@@ -32,6 +32,19 @@ Humans can awaken supernatural abilities by mastering spiritual energies like Ki
 Awakening grants subtle powers (auras, energy manipulation) but remains rare in the modern era. Nations like Belarzil, Kochina, and Horitsu preserve these traditions. Once in a millennium, in every nation, a prodigy called an "Ace" is born Awakened, with the ability to easily use mystic energies.
 
 </details>
+
+<details> <summary>⬆️ Development</summary>
+
+Human development hinges on adaptability and relentless drive. While lacking natural advantages, they progress quickly through learning, experimentation, and teamwork. Humans master diverse disciplines—from technology to martial arts—by sheer will and effort.
+
+Training methods vary:
+
+- Academic or practical study sharpens intellect.
+- Cybernetic augmentation expands potential at the cost of natural limits.
+- Spiritual discipline through meditation, martial practice, or cultural rites can unlock Awakening in dedicated individuals.
+
+Though slower physically, humans often excel in strategy, innovation, and cohesion—making them dangerous when united under a cause or idea.
+</details>
  
 ## Thiren  
 
@@ -56,7 +69,19 @@ Thirens display animal traits—fur, claws, tails, ears—granting enhanced phys
 <summary>⬆️ Awakening</summary>
 
 Thirens can awaken spiritual energy like Chi, Ki, or Chakra, though their powers typically enhance physical traits rather than enable energy projection. With focused training, they can Awaken in half the time of Humans (20 years), but systemic barriers and lack of access to training often double that time. Once Awakened, their close bond to their physical form makes them formidable in hand-to-hand combat and body enhancement.
+</details>
 
+<details> <summary>⬆️ Development</summary>
+
+Thiren develop through physical mastery and survival experience. Their animal lineage grants instinctual advantages, and proper training brings out their full potential.
+
+Growth paths include:
+
+- Intensive physical conditioning tailored to their beast traits.
+- Combat hunting or survival trials that refine their natural gifts.
+- Spiritual fusion practices to harmonize body and energy, enabling Awakening.
+
+Their training is accelerated by their instincts, but many lack access to proper mystic traditions. Thiren who bridge this gap often become elite warriors, mixing feral strength with refined technique.
 </details>
 
 ## Augmented 
@@ -85,6 +110,19 @@ Augmented beings retain the base traits of their original race but gain superior
 Augmentations require invasive surgery or nanite integration. Legal clinics ensure safe procedures and mental screening, while black-market shops often forgo such safeguards. 
 
 Although Augmented cannot traditionally Awaken, some have merged technology with spiritual energy—creating synthetic mystic abilities. However, these are unstable, and never as powerful as true Awakening.
+</details>
+
+<details> <summary>⬆️ Development</summary>
+
+Augmented development is tied to upgrades—technological, neural, or biochemical. Growth is modular and exponential, but risky.
+
+Paths to growth include:
+
+- High-tier cybernetic implants for physical boosts.
+- Neural enhancements for reflexes, hacking, or predictive combat.
+- Black market mods that ignore safety protocols for raw power gains.
+
+Without discipline, over-upgrading leads to Cyberpsychosis. Those who manage balance become hyper-capable superhumans. Some rare Augmented even experiment with spiritual integration, seeking to blend science with mystic force—though success is scarce and unstable.
 </details>
 
 # Uncommon Races
@@ -121,8 +159,15 @@ However, if you are part of the lucky few and can manifest Chroma, you'll soon l
 <details>
 <summary>⬆️ Development</summary>
 
-Once Manifested, Crimsons rapidly grow stronger due to enhanced recovery and tolerance for strain. However, their energy is volatile and difficult to control. Mastery comes through repetition, insight, or sheer will—but every gain risks feeding the Chroma’s corruptive influence.
+Once Manifested, Crimsons evolve rapidly—growing stronger after battles, emotional spikes, or near-death events. Each strain fuels their Chroma, making them fast learners with a dangerous edge.
 
+Power surges are common but unstable. Mastery requires:
+
+- Mental discipline to resist corruption.
+- Combat repetition to refine ability control.
+- Self-awareness to shape their evolving powers without losing identity.
+
+Crimsons who grow without restraint risk mutation or madness. Those who harness their strength with purpose can reshape the battlefield—and reality itself.
 </details>
 
 ## Android 
@@ -150,4 +195,17 @@ Androids vary by model and function—combat units, medics, diplomats. They exhi
 
 Androids can be enhanced through component replacement, firmware updates, and AI learning modules. While most operate under strict control laws, some have broken free—becoming Rogue AIs. These self-determined beings evolve rapidly and unpredictably, making them both powerful allies, or terrifying threats.
 
+</details>
+
+<details> <summary>⬆️ Development</summary>
+
+Androids evolve through upgrades, software patches, and purpose-driven programming. They lack spirit but make up for it with efficiency and precision.
+
+Growth paths include:
+
+- Component swaps (e.g., limbs, sensors, processors).
+- AI logic upgrades for faster decision-making or moral expansion.
+- Directive reprogramming for those seeking autonomy or freedom.
+
+Rogue Androids—those who break from original directives—develop unpredictably, mimicking human creativity or emotion. These self-directed upgrades make them formidable, but also prone to existential drift or systemic breakdowns.
 </details>

@@ -117,3 +117,21 @@ Drawbacks:
 - Prone to losing control during transformations, risking friendly fire
 - Involuntary or poorly timed transformations can disrupt strategy and daily life
 </details>
+
+<details>
+<summary>👾 Ghost</summary>
+
+![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/werewolf.png)
+
+Ghosts are spectral entities caught between the realms of the living and the dead. They possess ethereal forms that allow them to phase through matter, remain unseen, and manipulate the environment in unsettling ways. Masters of stealth and fear, ghosts are formidable foes that rely on cunning rather than brute strength.
+
+Strengths:
+- Intangibility allows passage through walls and immunity to physical attacks
+- Ability to possess or influence the minds of the weak-willed
+- Can emit terrifying wails or illusions to disorient enemies
+
+Drawbacks:
+- Vulnerable to spiritual energy, enchanted weapons, or ritual magic
+- May be bound to specific locations or unfinished business
+- Limited ability to interact with the physical world unless empowered
+</details>

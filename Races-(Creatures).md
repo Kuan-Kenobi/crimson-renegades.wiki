@@ -123,7 +123,7 @@ Drawbacks:
 > **They are classified into five categories:**
 > 
 > **• Bloodbags** – Low-tier, unstable vampires with minimal power and a desperate thirst for blood.  
-> **• Nightwalkers** – Intermediate vampires with growing control, moderate powers, and ambitions of dominance.  
+> **• Kin** – Intermediate vampires with growing control, moderate powers, and ambitions of dominance.  
 > **• Lords** – Regal and dangerous vampire leaders with command over magic, minions, and mortal minds.  
 > **• Dead Apostles** – Twisted, ancient vampires who have consumed the blood of a True Ancestor, forging a dark bond with the Pale Lady. They relentlessly pursue more of her essence, believing it’s the only way to quell their endless thirst.  
 > **• True Ancestors** – Pure-blooded progenitors directly born from the Pale Lady’s infection—demi-gods of a deep connection to the Pale Lady, who slumber through ages, awakening only during Blood Moons to offer their brethren guidance or orders from their Vampire god.

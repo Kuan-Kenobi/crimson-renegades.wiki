@@ -53,7 +53,8 @@ Drawbacks:
 - Highly vulnerable to Mana, and somewhat vulnerable to Chroma
 </details>
 
-<summary>👾 Ghost</summary>
+<details>
+<summary>👾 Wendigo</summary>
 
 ![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/wendigo.png)
 

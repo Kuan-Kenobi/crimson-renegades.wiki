@@ -121,7 +121,7 @@ Drawbacks:
 <details>
 <summary>👾 Ghost</summary>
 
-![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/werewolf.png)
+![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/ghost.png)
 
 Ghosts are spectral entities caught between the realms of the living and the dead. They possess ethereal forms that allow them to phase through matter, remain unseen, and manipulate the environment in unsettling ways. Masters of stealth and fear, ghosts are formidable foes that rely on cunning rather than brute strength.
 

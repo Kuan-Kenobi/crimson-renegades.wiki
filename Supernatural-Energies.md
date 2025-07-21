@@ -1,151 +1,97 @@
-# 🧙 Magic System Overview
+# 🌌 The Magical Framework of the Post-Fall World
 
-This document explains the foundational magical energies of the world: **Mana**, **Ether**, **Axioma**, **Chroma**, **Ki**, and **Chakra**, including their functions, interactions, and states after the Fall of Magic.
-
----
-
-## 🌌 Mana: The Power Behind Magic
-
-### What Is Mana?
-Mana is the invisible force that allows magic to exist. It lets users manipulate elements, heal, summon, or create enchantments.
-
-- **Source**: Naturally present throughout the world—absorbed by all living beings.
-- **Function**: Enables supernatural actions by bending natural laws.
-
-### Who Can Use Mana?
-Only certain individuals can control Mana:
-
-- **Gifted** — Naturally attuned to it.
-- **Trained** — Learn control through study or ritual.
-- **Touched** — Blessed or altered by external forces.
-
-### Mana’s Role in Society
-- Powered magical technologies and cities.
-- Fueled economies and warfare.
-- Formed the basis for civilization’s hierarchy and advancement.
+This document outlines the core magical energies of the world—**Mana**, **Ether**, **Axioma**, **Chroma**, **Ki**, and **Chakra**—and explores how they shaped, sustained, and ultimately fell away from civilization. These energies once governed life itself, influencing culture, technology, religion, and the very shape of reality. After the catastrophic Fall of Magic, remnants of these forces remain, fractured and transformed.
 
 ---
 
-## 🔄 The Mana Cycle
+## Mana: The Source of All Magic
 
-### The Three Components:
-1. **Mana** – The raw magical energy.
-2. **Ether** – The residue after Mana is used.
-3. **Axioma** – Formed from intent behind magic use.
+Mana is the primal energy that once sustained all magic across the world. It was more than a tool—it was the invisible force that enabled people to reshape the laws of nature. Spells, enchantments, elemental control, healing rituals, wards, summoning—everything magical was made possible through Mana. It filled the air, the land, and even living beings, acting like a current that flowed through the world.
 
-These energies recycled through the world in balance. Disrupting one damages the entire cycle.
+Not everyone could use Mana directly. While all living beings absorbed it passively, only the gifted, trained, or supernaturally altered could tap into it consciously. These individuals, known as channelers, could bend the world to their will by guiding Mana through incantations, gestures, glyphs, or mental focus. The divide between those who could manipulate Mana and those who couldn’t created stratified societies where magical elites held power over the mundane.
 
----
-
-## 🌑 The Fall of Magic
-
-### What Happened?
-Mana vanished in a global event. This broke the cycle and collapsed societies built on magic.
-
-### Results:
-- Magic stopped working.
-- Technology stagnated.
-- Civilizations reliant on Mana fell into ruin.
-- Magic faded into myth.
+In its prime, Mana drove civilization forward. Entire cities ran on enchantments that needed no fuel. Magical academies trained the elite in both knowledge and combat. Nations formed Mana-based economies, exporting enchanted items, magical creatures, and spellwork as commodities. Warfare evolved into arcane arms races where the most powerful sorcerers decided battles with single incantations. In short, Mana was not just part of life—it was life.
 
 ---
 
-## ☄️ Ether: The Unstable Residue
+## The Mana Cycle
 
-### What Is Ether?
-- The byproduct of spent Mana.
-- Merges with nature and elements, altering them.
-- Unstable and chaotic.
+Mana existed in balance through a natural cycle involving two other energies: **Ether** and **Axioma**. When Mana was used, it transformed into Ether—a lingering residue that seeped into nature. Depending on how it was used, Mana also generated Axioma, a spiritual echo of the caster’s intent. Ether would gradually return to a stable state and rejoin the Mana stream, while Axioma would dissipate into the spiritual realm, strengthening or weakening it.
 
-### Ether Zones
-Areas oversaturated with Ether:
-- Unnatural weather, warped landscapes.
-- Mutated creatures.
-- Laws of physics behave abnormally.
-
-### Post-Mana State:
-- Ether no longer recycles into Mana.
-- Builds up dangerously.
-- Causes environmental and magical disasters.
+This cycle ensured equilibrium between the physical and metaphysical worlds. The interplay of energy and intention kept magic alive and healthy. Disruptions in the cycle could lead to spiritual corruption, environmental collapse, or the manifestation of dangerous anomalies.
 
 ---
 
-## ⚖️ Axioma: The Energy of Intent
+## The Fall of Magic
 
-### What Is Axioma?
-Karmic energy formed by *why* someone uses Mana.
+The world changed forever during the mysterious event known as the Fall of Magic. In a single generation, Mana vanished without warning. Its disappearance caused the entire magical cycle to collapse.
 
-- **Positive Axioma** — Formed from virtue or selflessness.
-- **Negative Axioma** — Born of malice or selfishness.
+Ether stopped transforming back into Mana and instead began building up dangerously. Axioma no longer formed, weakening spiritual realms and dissolving planes of existence like Heaven and Hell. Societies that had relied on Mana for every aspect of daily life—from food production to infrastructure—crumbled into chaos. Magic-users lost their abilities. Academies became relics. Cities with Mana-powered defenses fell to ruin.
 
-### Role in Reality:
-- Feeds spiritual realms (e.g. Heaven, Hell).
-- Shapes and sustains magical beings.
-
-### Beings Tied to Axioma:
-- **Archons** — Spirit beings (angels/demons), fed by belief and morality.
-- **Ancients** — Physical beings (vampires, kitsune) that convert energy to survive.
-- **Monsters** — Creatures that indirectly seek Mana or life force.
-
-### After the Fall:
-- Axioma ceased forming.
-- Spiritual realms collapsed or faded.
-- Some traces remain in relics and holy places.
+Now, Mana is a myth. Old tomes describe it in vague, poetic terms. Children hear about it in bedtime stories. But no reliable method has restored it—only fragments remain, haunting the world like echoes of a forgotten age.
 
 ---
 
-## 🩸 Chroma: Magic Born From Within
+## Ether: The Residue of Magic
 
-### What Is Chroma?
-A rare, internal power awakened through intense emotion or trauma.
+Ether is what remains after Mana is expended. In its purest form, it appears as a shimmering mist or dust, often colorless or faintly glowing. When magic was still functioning, Ether served a vital role by infusing the natural world with enchantment. It made plants grow faster, storms more intense, and even altered the behavior of animals. Over time, Ether would purify and become Mana once more, completing the magical cycle.
 
-- Not learned—*awakened*.
-- Crimson glow in the eyes when active.
-- Power reflects user’s emotional and moral state.
+But now, with no Mana to stabilize it, Ether has become dangerously unstable. It accumulates in the environment, merging with elemental forces and warping reality. These areas of high Ether concentration are called **Ether Zones**.
 
-### What It Does:
-- Allows magic-like feats without Mana.
-- Includes elemental control, healing, illusions, etc.
-- Highly unstable; influenced by emotional extremes.
+Within Ether Zones, natural laws begin to break down. Time may speed up or slow down. Fire might burn underwater. Creatures mutate into monstrous forms or gain strange new abilities. Some regions become completely uninhabitable, plagued by constant magical storms, gravitational anomalies, or invasive, arcane lifeforms.
 
-### Origins:
-- **Corruption Theory** — A degraded form of Axioma.
-- **Evolution Theory** — A new energy born after Mana’s fall.
-
-### Chroma Users ("Crimsons"):
-- Rare and powerful.
-- Feared or hunted in many cultures.
-- Eye glow is almost impossible to hide.
-
-### Cultural Reactions:
-- **Horitsu/Kochina**: View it as corruption.
-- **Balstia**: Seeks to weaponize it.
-- **Eurelia**: Corporations experiment with it—often dangerously.
+Though deadly, Ether Zones are also valuable. Magical relics, rare resources, and residual power can sometimes be found inside. Many explorers, mercenaries, and researchers brave these regions—but most never return.
 
 ---
 
-## 💪 Ki: Life Force Energy
+## Axioma: The Echo of Intention
 
-### What Is Ki?
-The body’s natural energy—enhances strength, stamina, speed, and endurance.
+Axioma is the spiritual byproduct of using Mana with purpose. It is not physical energy but metaphysical resonance—formed by the intent behind a magical act. Every time someone used Mana, their motivations, ethics, and emotions shaped the type of Axioma produced.
 
-- **Physical in nature** — Unlike Mana or Axioma.
-- Present in all humans but mostly dormant.
+When spells were cast selflessly or virtuously, **Positive Axioma** was formed. This energy uplifted the soul, purified environments, and strengthened realms of light and order. Conversely, destructive or selfish magic generated **Negative Axioma**, which fueled chaos, decay, and corruption. These opposing forms of Axioma influenced everything from divine realms to the creation of spiritual beings.
 
-### Mastery Requires:
-- Martial arts or physical training.
-- Mental clarity and discipline.
+Axioma also served as a catalyst for supernatural life. Spirit-bound entities called **Archons**—such as angels, demons, and divine avatars—were powered by collective belief and the moral energies of humanity. Other beings, such as **Ancients**, existed in the physical world but sustained themselves by converting energy into Mana. Vampires drank blood, Kitsune absorbed emotional or spiritual energy, and other hybrids adapted in their own ways.
 
-### Post-Mana Status:
-- Unaffected by the Fall.
-- Rarely practiced due to modern dependency on technology.
+After the Fall of Magic, Axioma stopped forming. Without it, many Archons faded, and spiritual realms unraveled. Only traces of Axioma remain in relics, holy places, or sanctuaries where great karmic events once occurred. These sites are studied obsessively by surviving mystics and archaeologists alike.
 
 ---
 
-## 🔮 Chakra: Spiritual Energy
+## Chroma: The Power From Within
 
-### What Is Chakra?
-Energy of the soul—linked to emotion, intuition, and spiritual balance.
+Chroma is a mysterious energy that emerged after the Fall. Unlike Mana, it comes from within the individual. It does not require external attunement, magical glyphs, or ambient energy. Instead, Chroma awakens in moments of intense emotional or spiritual upheaval—trauma, rage, passion, guilt, obsession.
 
-- Runs through specific points in the body.
-- Blockages caused by em
+When activated, Chroma manifests as supernatural ability. Users can perform feats once thought impossible without Mana: conjuring flames, healing wounds, distorting perception, and more. However, this power is deeply unstable. Its strength is directly tied to the user’s mental state, emotions, and personal morality. Calm users may channel it gracefully; unstable ones risk catastrophe.
+
+One unmistakable sign of Chroma is the **crimson glow in the user’s eyes**. These glowing points of light cannot be hidden, even if the eyes are closed or removed. Only rare exceptions, such as shapeshifters or those with invisibility powers, can mask it.
+
+The nature of Chroma remains debated. Some believe it is a corrupted fragment of Axioma, birthed from spiritual imbalance. Others argue it is a new evolution of energy—a survival instinct, a personal form of magic that fills the void left by Mana.
+
+In the post-Mana world, those who wield Chroma—known as **Crimsons**—are both revered and feared. Some nations ban its use, claiming it taints the soul. Others seek to harness it for war or research. Crimsons often walk a lonely path, caught between immense power and the burden of their own inner chaos.
+
+---
+
+## Ki: The Energy of Life
+
+Ki is the physical life force that flows through every living being. Unlike Mana or Chroma, Ki does not alter reality or cast spells. It enhances the body itself—granting strength, speed, resilience, and extraordinary combat ability. Martial artists and monks throughout history trained to awaken their Ki through meditation, discipline, and combat.
+
+Masters of Ki can shatter stone with a punch, leap across rooftops, or survive wounds that would kill an ordinary person. It is a tangible, measurable force that reacts to willpower and internal balance rather than emotion or morality.
+
+Ki was not affected by the Fall of Magic. Since it originates entirely from within the living body, its presence remained unchanged. However, reliance on Mana-based technology and enchantments caused the decline of Ki traditions long before the Fall. In the modern age, true Ki masters are rare—most people view their feats as ancient myths.
+
+---
+
+## Chakra: The Energy of the Soul
+
+Chakra is the spiritual essence that governs emotion, intuition, and self-awareness. It flows through energy centers in the human body, often visualized as a series of aligned points. When Chakra flows freely, individuals experience mental clarity, spiritual power, and deep empathy. When blocked by fear, doubt, or emotional trauma, these pathways become stagnant, dulling a person’s senses and metaphysical sensitivity.
+
+Those who unlock their Chakras through meditation, introspection, and spiritual practice can achieve states of higher consciousness. This may manifest as emotional insight, metaphysical perception, or even subtle psychic phenomena.
+
+Like Ki, Chakra survived the Fall, but few pursue mastery. Modern life is full of distractions—noise, stress, emotional repression—which block spiritual development. For many, Chakra is a forgotten path, remembered only in sacred texts or whispered traditions.
+
+---
+
+## Final Notes
+
+Even in a world where Mana has disappeared, echoes of the old powers remain. Ki and Chakra offer paths of personal growth. Chroma offers raw, unstable potential. Ether and Axioma still haunt the earth in scattered places. Scholars, cultists, soldiers, and outcasts continue to seek answers—and power—in the ruins of the old magical order.
+
+To understand magic in this world is to understand what was lost, what remains, and what might come next.

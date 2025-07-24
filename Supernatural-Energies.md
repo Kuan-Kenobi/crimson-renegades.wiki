@@ -4,7 +4,8 @@ This document outlines the core magical energies of the world—**Mana**, **Ethe
 
 ---
 
-## Mana: The Source of All Magic
+## Mana
+The Source of All Magic
 
 Mana is the primal energy that once sustained all magic across the world. It was more than a tool—it was the invisible force that enabled people to reshape the laws of nature. Spells, enchantments, elemental control, healing rituals, wards, summoning—everything magical was made possible through Mana. It filled the air, the land, and even living beings, acting like a current that flowed through the world.
 

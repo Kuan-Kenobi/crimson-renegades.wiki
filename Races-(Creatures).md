@@ -120,7 +120,7 @@ Drawbacks:
 
 > Furthermore, Vampires are all "blessed" children of the Pale Lady. They have a strong connection to the moon, and during Blood Moons they are empowered by the watchful eyes of their Abyssal Primal. Even if Vampires and Werewolves don't mesh quite well, both worship the Pale Lady, as their origins easily go back to that.
 
-> **They are classified into six categories:**
+> **They are classified into categories:**
 > 
 > **• Bloodbags** – The lowest rung of vampiric existence. Bloodbags are unstable, feral creatures either newly turned or poorly sired. They possess minimal strength and intelligence, driven almost entirely by hunger. Often used as cannon fodder or bloodhounds, their short, violent unlife is marked by desperation and decay.  
 > 

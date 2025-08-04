@@ -126,7 +126,7 @@ Drawbacks:
 > 
 > **• Kin** – Vampires who have survived the bloodbag stage and begun mastering their nature. They exhibit moderate strength, speed, and mental control, with some learning minor magical arts or shapeshifting. Kin are capable of independent thought, form covens, and often aspire to ascend in the hierarchy. They are the rank and file of vampire society.
 > 
-> **• Barons ** – Vampires of distinction who have proven themselves through cunning, power, or loyalty. Barons often command domains within a Lord’s territory, overseeing groups of Kin and enforcing the Lord’s decrees. They are granted greater access to blood magic and influence, standing one step above the commonborn.
+> **• Barons** – Vampires of distinction who have proven themselves through cunning, power, or loyalty. Barons often command domains within a Lord’s territory, overseeing groups of Kin and enforcing the Lord’s decrees. They are granted greater access to blood magic and influence, standing one step above the commonborn.
 > 
 > **• Dukes** – Ancient and influential vampires who rule in all but name. Dukes may rival lesser Lords in power, possessing vast estates, long memory, and powerful retainers. Some choose loyalty to a Lord or Court; others carve out fiefdoms and subtly challenge the old order. To become a Duke is to be acknowledged as true nobility.
 > 

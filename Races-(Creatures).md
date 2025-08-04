@@ -124,13 +124,17 @@ Drawbacks:
 > 
 > **• Bloodbags** – The lowest rung of vampiric existence. Bloodbags are unstable, feral creatures either newly turned or poorly sired. They possess minimal strength and intelligence, driven almost entirely by hunger. Often used as cannon fodder or bloodhounds, their short, violent unlife is marked by desperation and decay.  
 > 
-> **• Kin** – Vampires who have survived the bloodbag stage and begun mastering their nature. They exhibit moderate strength, speed, and mental control, with some learning minor magical arts or shapeshifting. Kin are capable of independent thought, form covens, and often aspire to ascend in the hierarchy. They are the rank and file of vampire society.  
+> **• Kin** – Vampires who have survived the bloodbag stage and begun mastering their nature. They exhibit moderate strength, speed, and mental control, with some learning minor magical arts or shapeshifting. Kin are capable of independent thought, form covens, and often aspire to ascend in the hierarchy. They are the rank and file of vampire society.
 > 
-> **• Lords** – Powerful and ancient vampires who have consolidated their might over centuries. Vampire Lords command not only fearsome magical abilities and physical prowess but also armies of thralls and vast influence in both the mortal and undead worlds. Each Lord governs a territory or bloodline, enforcing their will with charm, cruelty, or cold precision.  
+> **• Barons ** – Vampires of distinction who have proven themselves through cunning, power, or loyalty. Barons often command domains within a Lord’s territory, overseeing groups of Kin and enforcing the Lord’s decrees. They are granted greater access to blood magic and influence, standing one step above the commonborn.
 > 
-> **• Dead Apostles** – Kin or Lords who dared to drink the blood of a True Ancestor. In doing so, they forged a cursed bond with the Pale Lady, gaining immense power and glimpses of the Progenitor's will. But the price is steep: their bodies may warp, their minds may fray, and their thirst deepens into obsession. No longer wholly vampire, nor divine, they walk a monstrous path toward transcendence, haunted by what they’ve become—and what they’ll never be.
+> **• Dukes** – Ancient and influential vampires who rule in all but name. Dukes may rival lesser Lords in power, possessing vast estates, long memory, and powerful retainers. Some choose loyalty to a Lord or Court; others carve out fiefdoms and subtly challenge the old order. To become a Duke is to be acknowledged as true nobility.
 > 
-> **• True Ancestors** – These beings are the first vampires created directly by the Pale Lady. Though they walk the world only rarely, they are revered as saints by their kin. Bound by blood and purpose, they awaken during Blood Moons to guide vampirekind and enact their creator’s distant moon-bound will.  
+> **• Lords** – Sovereigns of the night. Lords are powerful and ancient vampires who have consolidated their might over centuries. They command fearsome magical abilities, physical prowess, and armies of thralls. Each Lord governs a territory or bloodline, enforcing their will with charm, cruelty, or cold precision.
+> 
+> **• Dead Apostles** – Vampires who dared to drink the blood of a True Ancestor. In doing so, they forged a cursed bond with the Pale Lady, gaining immense power and glimpses of the Progenitor’s will. But the price is steep: their bodies may warp, their minds may fray, and their thirst deepens into obsession. No longer wholly vampire, nor divine, they walk a monstrous path toward transcendence.
+> 
+> **• True Ancestors** – These beings are the first vampires created directly by the Pale Lady. Though they walk the world only rarely, they are revered as saints by their kin. Bound by blood and purpose, they awaken during Blood Moons to guide vampirekind and enact their creator’s distant moon-bound will. 
 > 
 > **• The Progenitor** – The Pale Lady, Daughter of Caine, and origin of all vampirism. Sealed within the Moon since time immemorial, she stirs only under Blood Moons—when her eyes open. In those nights, she watches every vampire and werewolf with quiet, divine boredom. Her gaze alone sharpens fangs, fuels bloodlust, and blurs fate with power. The Blood Moon is not omen—it is her personal attention.
 

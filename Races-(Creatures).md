@@ -135,8 +135,6 @@ Drawbacks:
 - Cowardly without numbers or leadership
 - Physically fragile and unarmored
 - Easily demoralized by fire, loud noise, or environmental change
-
-> There may be variants, but those are purely based on either their 'home' environment, or how "lost" to their madness they are. So ones such as 'Ocean Hags' and et cetera gain some variations of their expertise, but they're all connected through their neutral or chaotic evil alignment.
 </details>
 
 <details>

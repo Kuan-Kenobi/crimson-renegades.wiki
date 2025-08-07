@@ -70,7 +70,158 @@ Drawbacks:
 - Constant hunger drives unstable behavior and poor decision-making
 - Fire and blessed weapons can bypass natural defenses
 - Prolonged starvation leads to weakening of body and mind
+
+> **Variant(s):**
+>
+> **• White Wendigo** – A rare, spectral variant of the classic Wendigo, haunting frozen wastelands with an eerie silence. It embodies cold hunger and death, more ghost than flesh. This one is more vulnerable to magic, but completely impervious to physical damage.  
 </details>
+
+
+<details>
+<summary>👾 Barghest</summary>
+
+![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/barghest.png)
+
+Wendigos are terrifying, emaciated monsters born from cursed hunger and ancient dark magic. Dwelling in desolate, frozen places, they are predators driven by insatiable craving—often for human flesh. With a gaunt, skeletal form and eerie speed, they stalk their prey silently and strike with savage precision.
+
+Strengths:
+- Phase-shift lets them partially turn intangible to evade attacks
+- Their howls induce terror and disarray in the minds of the weak
+- Track prey through spiritual resonance rather than scent
+- Extremely fast and agile, excellent ambush predators
+
+Drawbacks:
+- Vulnerable to radiant, spiritual, or soul-targeting magic
+- Requires regular consumption of fear or dying essence to remain stable
+- Cannot pass through sanctified or heavily warded terrain
+</details>
+
+
+<details>
+<summary>👾 Hag</summary>
+
+![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/hag.png)
+
+Hags are twisted remnants of witches or outcasts who embraced malice, decay, and dark rituals. They thrive in secluded swamps, cursed woods, or forgotten villages, preying on the weak and desperate with curses, deception, and foul brews.
+
+Strengths:
+- Curses and illusions designed to weaken or confuse prey
+- Deep knowledge of alchemy, rotcraft, and disease
+- Gains power in her lair, where the terrain is always in her favor
+- Can create constructs, potions, and hex-bound trinkets
+
+Drawbacks:
+- Fragile and physically weak without magic
+- Dependent on environment, and loses power outside her home
+- Weak against illusion-dispelling magic or sacred fire
+
+> There may be variants, but those are purely based on either their 'home' environment, or how "lost" to their madness they are. So ones such as 'Ocean Hags' and et cetera gain some variations of their expertise, but they're all connected through their neutral or chaotic evil alignment.
+</details>
+
+<details>
+<summary>👾 Goblin</summary>
+
+![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/goblin.png)
+
+Goblins are small, erratic humanoids that swarm ruins, junkyards, and tunnels. With sharp teeth, cunning minds, and an obsession with chaos, they’re dangerous in groups—and terrifying in tribes. They craft weapons from scraps and worship anything bigger that doesn’t eat them.
+
+Strengths:
+- Trapsmiths and scrap weapon crafters
+- Resistant to disease, filth, and toxins
+- Move fast in groups, and retreat faster
+- Some clans harness rudimentary tech or cursed totems/artifacts
+
+Drawbacks:
+- Cowardly without numbers or leadership
+- Physically fragile and unarmored
+- Easily demoralized by fire, loud noise, or environmental change
+
+> There may be variants, but those are purely based on either their 'home' environment, or how "lost" to their madness they are. So ones such as 'Ocean Hags' and et cetera gain some variations of their expertise, but they're all connected through their neutral or chaotic evil alignment.
+</details>
+
+<details>
+<summary>👾 Golem</summary>
+
+![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/golem.png)
+
+Golems are hulking constructs animated by raw mana or alchemical force. Without true consciousness, they follow simple commands or ancient bindings, acting as relentless guardians or siege engines.
+
+Strengths:
+- Nearly immune to physical damage, and completely immune to biological attacks
+- Can regenerate infinitely, as long as their power source is not exposed or harmed
+- Lack of emotions makes them invulnerable against mind attacks
+- Depending on size, may be strong
+
+Drawbacks:
+- Vulnerable to magic damage, especially dispel-type magic
+- Basically, an oaf construct that is only a step above a puppet
+- Depending on size, may be slow
+
+> **Variant(s):**  
+>
+> **• Elemental Golem** – Golems may vary in their resistances and weaknesses, based on the element of their core stone.
+>
+> **• Soul Golem** – Soul Golems are moved by more than just mana, and may have limited sentience, however, a single soul does not compose a powered golem's core.
+</details>
+
+<details>
+<summary>👾 Fell Beastkin</summary>
+
+![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/fellbeastkin.png)
+
+Fell Beastkin are feral creatures twisted by magic, mutation, or ancient bloodlines. They roam wildlands, swamps, tundras, and forgotten places, embodying nature’s fury and dark evolution. Though many resemble natural animals, such as rabbits with horns, feline stalkers, or giant reptiles; their unnatural traits mark them as more than mere beasts. Some hunt in packs, others lurk alone, but all survive by primal cunning or overwhelming force.
+
+Strengths:
+- Enhanced physical abilities adapted to harsh environments
+- Natural resistances or immunities to mundane harm
+- Some exhibit limited pack tactics or cunning ambush behavior
+
+Drawbacks:
+- Lack true sentience or advanced tactics
+- Vulnerable to specialized magic or elemental attacks
+
+> **Variant(s):**  
+> 
+> **• Jackalope** – Elusive horned rabbits known for their speed, cunning, and minor magical resistance.  
+> 
+> **• Mapinguar** – Stealthy jungle felines with exceptional night vision and silent hunting skills.  
+> 
+> **• Cipactli** – Primordial, massive reptilian beasts dwelling in lakes and marshes, with crushing jaws and armored scales.  
+> 
+> **• Vermis** – Giant burrowing worm-like creatures that tunnel through earth and stone, secreting acid to dissolve obstacles.  
+> 
+> **• Nuckelavee** – Terrifying horse-like aquatic horrors with exposed muscles, spreading disease and madness along coastal marshes.  
+> 
+> **• Mogwai** – Small furry creatures with latent magical energy; mostly benign but dangerous if provoked.  
+> 
+> **• Polar Stalker** – Apex predators of icy tundras, covered in thick white fur and capable of deadly stealth and pack tactics.
+</details>
+
+<details>
+<summary>👾 Dryad</summary>
+
+![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/dryad.png)
+
+Dryads are ancient spirits bound to forests and trees, embodying nature’s beauty and wrath. They appear as ethereal humanoids with leafy features, capable of charming or ensnaring unwary travelers. Though seductive and graceful, they fiercely protect their realms with illusions, poison, and nature’s fury.
+
+Strengths:
+- Command over plants and woodland creatures
+- Enchanting allure and powerful illusions
+- Can ensnare foes with vines or poison
+- Healing abilities tied to the forest’s vitality
+
+Drawbacks:
+- Physically fragile and vulnerable to iron and fire
+- Bound to their forest homes and weakened outside them, even going underground may do so
+
+> **Variant(s):**  
+> 
+> **• Syvyi** – Forest spirits from Slavic myth, embodying nature’s duality—both nurturing and vengeful. They appear as beautiful humanoids with leafy features and command flora and fauna.
+> 
+> **• Mavka** – Seductive spirits of the woods in Slavic folklore. They lure travelers with ethereal beauty, then entangle them in vines or madness.
+> 
+</details>
+
 
 ### Mythos
 
@@ -112,6 +263,7 @@ Strengths:
 - Supernatural strength, speed, and regeneration
 - Ability to manipulate minds and charm opponents
 - Enhanced senses and night vision for superior awareness
+- A vampire's fangs can sap out any werewolf's progression in a single bite and drain of blood, weakening them permanently
 
 Drawbacks:
 - Severe weakness to sunlight, which weakens or harms them
@@ -137,10 +289,30 @@ Drawbacks:
 > **• True Ancestors** – These beings are the first vampires created directly by the Pale Lady. Though they walk the world only rarely, they are revered as saints by their kin. Bound by blood and purpose, they awaken during Blood Moons to guide vampirekind and enact their creator’s distant moon-bound will. 
 > 
 > **• The Progenitor** – The Pale Lady, Daughter of Caine, and origin of all vampirism. Sealed within the Moon since time immemorial, she stirs only under Blood Moons—when her eyes open. In those nights, she watches every vampire and werewolf with quiet, divine boredom. Her gaze alone sharpens fangs, fuels bloodlust, and blurs fate with power. The Blood Moon is not omen—it is her personal attention.
+</details>
 
+<details>
+<summary>👾 Werewolf</summary>
 
+![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/werewolf.png)
 
+Werewolves were the Pale Lady’s first creation, forged from beasts in her earliest experiments before turning to humans. Savage, powerful, and deeply tied to moonlight, they are the older cousins of vampires, and rivals in blood-soaked balance. Though both serve the Pale Lady, they clash over prey and power—and when they do, werewolves usually win. Unlike vampires, they lack hierarchy beyond lone Alphas, and the Great One, a slumbering behemoth that awakens to keep vampires in check during Blood Moons.
 
+Transformation is either a painful choice or a forced curse. Only by eating fresh hearts can they stay sane under the moon’s pull. Without it, they become mindless, instinctive monsters.
+
+Strengths:
+- Transforms into monstrous beast form, greatly increasing power
+- Can shift willingly, though it rapidly strains the body
+- Enhanced senses and tracking tied to emotional and magical signatures. 
+- They can smell out Chroma
+- Consuming hearts strengthens the body and mind—crucial during full moons
+- Their blood is extremely venomous for vampires, which destroys their accumulated vitae essence and mana
+
+Drawbacks:
+- Must consume hearts regularly or risk losing sentience during forced transformations
+- Shifting willingly comes at a massive cost to the body, and many suffer permanent nerve or muscle damage if prolonged
+- Fire, silver, and any magic damage can cripple regeneration
+- Lunar influence makes them susceptible to psychic echo and ancestral rage
 </details>
 
 <details>
@@ -191,9 +363,17 @@ Strengths:
 - Intangibility allows passage through walls and immunity to physical attacks
 - Ability to possess or influence the minds of the weak-willed
 - Can emit terrifying wails or illusions to disorient enemies
+- Can drain vitality by mere contact with the living
 
 Drawbacks:
 - Vulnerable to spiritual energy, enchanted weapons, or ritual magic
 - May be bound to specific locations or unfinished business
 - Limited ability to interact with the physical world unless empowered
+
+> **Variant(s):**  
+> 
+> **• Koschei’s Horsemen** – Spectral knights bound to the will of the immortal Koschei. They ride ghostly steeds, hunting souls and enforcing dark pacts. They're bound to their master's will, as an additional drawback, but also benefit, as it makes them impossible to control or manipulate.
+> 
+> **• Mavka** – Seductive spirits of the woods in Slavic folklore. They lure travelers with ethereal beauty, then entangle them in vines or madness.
+> 
 </details>

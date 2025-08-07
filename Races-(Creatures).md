@@ -195,6 +195,22 @@ Drawbacks:
 > **• Polar Stalker** – Apex predators of icy tundras, covered in thick white fur and capable of deadly stealth and pack tactics.
 </details>
 
+<details> <summary>👾 Zombie</summary>
+
+Zombies are reanimated corpses driven by dark magic or corrupted mana, stripped of will but relentless in pursuit of flesh. Lacking intelligence, they move with slow, shambling persistence, overwhelming victims through sheer numbers.
+
+Strengths:
+- Difficult to stop without destroying the brain or severing magical bonds
+- Immune to pain and fatigue
+- Often arise in hordes, overwhelming foes by force
+
+Drawbacks:
+- Slow and clumsy movement
+- Vulnerable to fire, holy magic, and decapitation
+- Lack coordination and strategy
+
+</details>
+
 <details> <summary>👾 Tsuchigumo</summary>
 
 Tsuchigumo are giant earth spiders, often depicted as mountain-dwelling spirits or demons. They command subterranean terrain and ambush intruders with webs and poison.

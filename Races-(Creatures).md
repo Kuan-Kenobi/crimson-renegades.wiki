@@ -356,6 +356,23 @@ Drawbacks:
 > 
 > **• Koschei’s Horsemen** – Spectral knights bound to the will of the immortal Koschei. They ride ghostly steeds, hunting souls and enforcing dark pacts. They're bound to their master's will, as an additional drawback, but also benefit, as it makes them impossible to control or manipulate.
 > 
-> **• Mavka** – Seductive spirits of the woods in Slavic folklore. They lure travelers with ethereal beauty, then entangle them in vines or madness.
-> 
+</details>
+
+<details> <summary>👾 Oni</summary>
+
+![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/oni.png)
+
+Oni are powerful, horned demons of Horitsun legend, feared for their brute strength and sorcery. They often enforce the will of greater dark powers or curse hapless victims.
+
+Strengths:
+- Superhuman strength and durability
+- Some may command dark magic and curses
+- Fear aura weakens enemies
+- They are nigh-unstoppable physically while drunk, delivering blows of supernatural force
+
+Drawbacks:
+- Pride makes them reckless, while alcohol makes them dumber than a rock
+- They will definitely be smashed out of their minds during fights, as they are chronic alcoholics
+- May be vulnerable to Spiritual Energy, such as Ki and Chakra
+
 </details>

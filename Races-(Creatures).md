@@ -195,31 +195,6 @@ Drawbacks:
 > **• Polar Stalker** – Apex predators of icy tundras, covered in thick white fur and capable of deadly stealth and pack tactics.
 </details>
 
-<details>
-<summary>👾 Dryad</summary>
-
-![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/dryad.png)
-
-Dryads are ancient spirits bound to forests and trees, embodying nature’s beauty and wrath. They appear as ethereal humanoids with leafy features, capable of charming or ensnaring unwary travelers. Though seductive and graceful, they fiercely protect their realms with illusions, poison, and nature’s fury.
-
-Strengths:
-- Command over plants and woodland creatures
-- Enchanting allure and powerful illusions
-- Can ensnare foes with vines or poison
-- Healing abilities tied to the forest’s vitality
-
-Drawbacks:
-- Physically fragile and vulnerable to iron and fire
-- Bound to their forest homes and weakened outside them, even going underground may do so
-
-> **Variant(s):**  
-> 
-> **• Syvyi** – Forest spirits from Slavic myth, embodying nature’s duality—both nurturing and vengeful. They appear as beautiful humanoids with leafy features and command flora and fauna.
-> 
-> **• Mavka** – Seductive spirits of the woods in Slavic folklore. They lure travelers with ethereal beauty, then entangle them in vines or madness.
-> 
-</details>
-
 <details> <summary>👾 Tsuchigumo</summary>
 
 Tsuchigumo are giant earth spiders, often depicted as mountain-dwelling spirits or demons. They command subterranean terrain and ambush intruders with webs and poison.
@@ -325,6 +300,31 @@ Drawbacks:
 - Vulnerable to silver weapons, which can cause severe injury
 - Prone to losing control during transformations, risking friendly fire
 - Lunar influence makes them susceptible to psychic echo and ancestral rage
+</details>
+
+<details>
+<summary>👾 Dryad</summary>
+
+![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/dryad.png)
+
+Dryads are ancient spirits bound to forests and trees, embodying nature’s beauty and wrath. They appear as ethereal humanoids with leafy features, capable of charming or ensnaring unwary travelers. Though seductive and graceful, they fiercely protect their realms with illusions, poison, and nature’s fury.
+
+Strengths:
+- Command over plants and woodland creatures
+- Enchanting allure and powerful illusions
+- Can ensnare foes with vines or poison
+- Healing abilities tied to the forest’s vitality
+
+Drawbacks:
+- Physically fragile and vulnerable to iron and fire
+- Bound to their forest homes and weakened outside them, even going underground may do so
+
+> **Variant(s):**  
+> 
+> **• Syvyi** – Forest spirits from Slavic myth, embodying nature’s duality—both nurturing and vengeful. They appear as beautiful humanoids with leafy features and command flora and fauna.
+> 
+> **• Mavka** – Seductive spirits of the woods in Slavic folklore. They lure travelers with ethereal beauty, then entangle them in vines or madness.
+> 
 </details>
 
 <details>

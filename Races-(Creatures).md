@@ -296,22 +296,22 @@ Drawbacks:
 
 ![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/werewolf.png)
 
-Werewolves were the Pale Lady’s first creation, forged from beasts in her earliest experiments before turning to humans. Savage, powerful, and deeply tied to moonlight, they are the older cousins of vampires, and rivals in blood-soaked balance. Though both serve the Pale Lady, they clash over prey and power—and when they do, werewolves usually win. Unlike vampires, they lack hierarchy beyond lone Alphas, and the Great One, a slumbering behemoth that awakens to keep vampires in check during Blood Moons.
+Werewolves were the Pale Lady’s first creation, forged from beasts in her earliest experiments before turning to humans. Savage, powerful, and deeply tied to moonlight, they are the older cousins of vampires, and rivals in blood-soaked balance. Though both serve the Pale Lady, they clash over prey and power—and when they do, werewolves usually win. Unlike vampires, they lack hierarchy beyond lone **Alphas**, and the **Great One**, a slumbering behemoth that awakens to keep True Ancestor vampires in check during Blood Moons.
 
 Transformation is either a painful choice or a forced curse. Only by eating fresh hearts can they stay sane under the moon’s pull. Without it, they become mindless, instinctive monsters.
 
 Strengths:
-- Transforms into monstrous beast form, greatly increasing power
-- Can shift willingly, though it rapidly strains the body
-- Enhanced senses and tracking tied to emotional and magical signatures. 
+- Tremendous strength, speed, and durability in transformed state
+- Accelerated healing and regeneration during and after combat
+- Sharp senses (smell, hearing, night vision) for tracking and awareness
 - They can smell out Chroma
-- Consuming hearts strengthens the body and mind—crucial during full moons
+- Consuming hearts strengthens the body and mind, which is crucial during full moons
 - Their blood is extremely venomous for vampires, which destroys their accumulated vitae essence and mana
 
 Drawbacks:
 - Must consume hearts regularly or risk losing sentience during forced transformations
-- Shifting willingly comes at a massive cost to the body, and many suffer permanent nerve or muscle damage if prolonged
-- Fire, silver, and any magic damage can cripple regeneration
+- Vulnerable to silver weapons, which can cause severe injury
+- Prone to losing control during transformations, risking friendly fire
 - Lunar influence makes them susceptible to psychic echo and ancestral rage
 </details>
 
@@ -332,24 +332,6 @@ Drawbacks:
 - Magic use requires focus and energy, limiting prolonged battles
 - Vulnerable when their true form is exposed or caught off guard
 - Overconfidence can lead to reckless decisions in combat
-</details>
-
-<details>
-<summary>👾 Werewolf</summary>
-
-![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/werewolf.png)
-
-Werewolves are fierce shapeshifters who transform into powerful wolf-like beasts, gaining immense physical prowess and heightened senses. They excel in close combat, using their natural weapons and primal instincts to overwhelm opponents.
-
-Strengths:
-- Tremendous strength, speed, and durability in transformed state
-- Accelerated healing and regeneration during and after combat
-- Sharp senses (smell, hearing, night vision) for tracking and awareness
-
-Drawbacks:
-- Vulnerable to silver weapons, which can cause severe injury
-- Prone to losing control during transformations, risking friendly fire
-- Involuntary or poorly timed transformations can disrupt strategy and daily life
 </details>
 
 <details>

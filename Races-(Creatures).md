@@ -209,6 +209,20 @@ Drawbacks:
 - Sensitive to wind and fire
 </details>
 
+<details> <summary>👾 Jiangshi</summary>
+
+Jiangshi are reanimated corpses from Kochinese folklore, hopping undead that drain Chi (Ki and Chakra) from the living. They move stiffly but strike with surprising power.
+
+Strengths:
+- Can drain life energy with touch
+- Resistant to physical damage
+- Can infect others with their curse
+
+Drawbacks:
+- Slow and clumsy movement
+- Vulnerable to talismans, Spiritual Energy and fire
+
+</details>
 
 ### Mythos
 
@@ -386,21 +400,6 @@ Drawbacks:
 - Pride makes them reckless, while alcohol makes them dumber than a rock
 - They will definitely be smashed out of their minds during fights, as they are chronic alcoholics
 - May be vulnerable to Spiritual Energy, such as Ki and Chakra
-
-</details>
-
-<details> <summary>👾 Jiangshi</summary>
-
-Jiangshi are reanimated corpses from Kochinese folklore, hopping undead that drain Chi (Ki and Chakra) from the living. They move stiffly but strike with surprising power.
-
-Strengths:
-- Can drain life energy with touch
-- Resistant to physical damage
-- Can infect others with their curse
-
-Drawbacks:
-- Slow and clumsy movement
-- Vulnerable to talismans, Spiritual Energy and fire
 
 </details>
 

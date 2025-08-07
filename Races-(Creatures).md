@@ -222,6 +222,20 @@ Drawbacks:
 > 
 </details>
 
+<details> <summary>👾 Tsuchigumo</summary>
+
+Tsuchigumo are giant earth spiders, often depicted as mountain-dwelling spirits or demons. They command subterranean terrain and ambush intruders with webs and poison.
+
+Strengths:
+- Mastery of earth and web magic
+- Ambush predators with potent venom
+- Camouflage in rocky terrain
+
+Drawbacks:
+- Slow on open ground
+- Sensitive to wind and fire
+</details>
+
 
 ### Mythos
 
@@ -362,12 +376,12 @@ Drawbacks:
 
 ![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/oni.png)
 
-Oni are powerful, horned demons of Horitsun legend, feared for their brute strength and sorcery. They often enforce the will of greater dark powers or curse hapless victims.
+Oni are powerful, horned demons of Horitsun legend, feared for their brute strength and resilience. They often enforce the will of chaos, and love to engorge into wanton consumption of human beings.
 
 Strengths:
-- Superhuman strength and durability
+- Superhuman strength and durability is obvious
 - Some may command dark magic and curses
-- Fear aura weakens enemies
+- Fear aura weakens enemies of weaker will considerably
 - They are nigh-unstoppable physically while drunk, delivering blows of supernatural force
 
 Drawbacks:
@@ -375,4 +389,33 @@ Drawbacks:
 - They will definitely be smashed out of their minds during fights, as they are chronic alcoholics
 - May be vulnerable to Spiritual Energy, such as Ki and Chakra
 
+</details>
+
+<details> <summary>👾 Jiangshi</summary>
+
+Jiangshi are reanimated corpses from Kochinese folklore, hopping undead that drain Chi (Ki and Chakra) from the living. They move stiffly but strike with surprising power.
+
+Strengths:
+- Can drain life energy with touch
+- Resistant to physical damage
+- Can infect others with their curse
+
+Drawbacks:
+- Slow and clumsy movement
+- Vulnerable to talismans, Spiritual Energy and fire
+
+</details>
+
+<details> <summary>👾 Jorōgumo</summary>
+
+Jorōgumo are spider-women from Horitsun folklore, capable of weaving magical webs and seducing victims to their doom. They can shift between alluring human form and monstrous arachnid.
+
+Strengths:
+- Enchanting charm and illusions
+- Deadly venom and silk traps
+- Shape-shifting abilities
+
+Drawbacks:
+- Fragile when in human form
+- Vulnerable to fire and light magic
 </details>

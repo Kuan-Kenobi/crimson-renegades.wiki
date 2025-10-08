@@ -8,7 +8,9 @@ Whether they walk among society or dwell in isolation, Creatures embody the unkn
 
 ![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/monster.png)
 
-Monsters are feral, non-sentient creatures driven by instinct or corrupted purpose. Though they may have once had intelligent origins, most are now wild and dangerous, often acting as threats to both nature and civilization. They are unpredictable, untamable, and typically hostile—remnants of a world that refuses to be tamed.
+Monsters are feral, non-sentient creatures driven by instinct or corrupted purpose. Though they may have once had intelligent origins, most are now wild and dangerous, often acting as threats to both nature and civilization. They are unpredictable, untamable, and typically hostile—remnants of a world that refuses to be tamed. 
+
+However, when in the presence of a respective 'Mythos' of its own race, a sense of 'sentience' is born within them, going beyond normal tribalism into what'd eventually become "monster dens" or even worse cases, such as "monster cities", no different than what an ant society would be like.
 
 #### List of Known Monsters
 <details>

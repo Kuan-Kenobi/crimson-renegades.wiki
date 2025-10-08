@@ -56,7 +56,7 @@ There’s no levels or XP. Your character grows through story. If you feel like 
 
 Rivervale looks like any modern city. People go to work, ride the subway, and complain about traffic. But underneath, the city is full of anomalies, creatures, and strange forces carefully hidden from public view.
 
-- The common folk are mostly safe. RAD keeps any and every few anomalies contained, EDF slays the massive nation-wide threats, and Fixers handle monsters that roam the streets or outskirts as routine. Ordinary people in the city don’t have to worry about Creatures—just pickpockets, Syndicates, and uneven policing. Humans are more a threat to themselves than the supernatural, for now.
+- The common folk are mostly safe. RAD keeps any and every few anomalies contained, EDF slays the massive nation-wide threats, and Fixers handle monsters that roam the streets or outskirts as routine. Ordinary people in the city don’t have to worry about Creatures—just pickpockets, Syndicates, and uneven policing. Mankind is more a threat to themselves than the supernatural is, as a general rule.
 - The supernatural forces persist, but not in a 'in-your-face' manner; as it is not something accessible for humans. Citizens may notice ghosts, odd creatures, or unexplainable events, and if the RAD Ops don't take care of it, the Exalted are the ones whom deal with those things with some divine intervention. Suffice to say, it works half of the time.
 - Crimsons are starting to appear: humans transformed by anomalous energies in ways that RAD can’t quite track nor monitor, only try to cover their tracks and hunt these relentlessly. Not with prejudice, but interest.
 - Catastrophic anomalies—things powerful enough to end the city overnight—disappear mysteriously, likely the work of the Cipher, though no one can confirm it nor deny.
@@ -69,7 +69,7 @@ In Rivervale, the extraordinary is always present—but for most people, life go
 
 Some examples you’ll hear about:
 
-- **The Cipher** – The secret absolute command guiding a specific nation’s security, intelligence, and ongoings. Each Cipher circle harbors a dormant Archon, a being of immense power ready to awaken in crises. The Cipher quietly directs RAD, EDF, corporations, and Fixers, ensuring survival where ordinary institutions fail.
+- **The Cipher** – The secret absolute command guiding a specific nation’s security, intelligence, and ongoings. Each Cipher circle harbors a dormant Archon, a being of immense power ready to awaken in crises. The Cipher quietly directs RAD, EDF, corporations, and Fixers, ensuring survival where ordinary institutions fail. They are the equivalent of a 'living, organic constitution law' with no buts or ifs. If whatever is happening, is happening, it is because they are permitting it to happen. But when something breaks their law, they're gone before they know it.
 - **Eurelia Defense Force (EDF)** – The nation’s armed forces, forged by centuries of war and preparation against Leviathans, Behemoths, and other existential threats. Discipline, strategy, and firepower make them the first line of offense and last line of defense.
 - **Grand Corporations** – The pinnacle of human specialization. Lambda Corp leads energy, A-Labs biotech, Nex-T cybernetics and AI, E-Holdings finance. United, they could rival even the EDF in scale and power.
 - **Rivervale Police Department (RPD)** – The city’s police, stretched between mundane crime and the strange. Quality varies by district—Uptown sees highly competent officers, Downtown gets the scraps.

@@ -57,7 +57,7 @@ There’s no levels or XP. Your character grows through story. If you feel like 
 Rivervale looks like any modern city. People go to work, ride the subway, and complain about traffic. But underneath, the city is full of anomalies, creatures, and strange forces carefully hidden from public view.
 
 - The common folk are mostly safe. RAD keeps any and every few anomalies contained, EDF slays the massive nation-wide threats, and Fixers handle monsters that roam the streets or outskirts as routine. Ordinary people in the city don’t have to worry about Creatures—just pickpockets, Syndicates, and uneven policing. Humans are more a threat to themselves than the supernatural, for now.
-- The supernatural exists, but magic is considered nonsense. Citizens notice ghosts, odd creatures, or unexplainable events, and the Exalted are the ones they call when these things need divine intervention. Suffice to say, it works.
+- The supernatural forces persist, but not in a 'in-your-face' manner; as it is not something accessible for humans. Citizens may notice ghosts, odd creatures, or unexplainable events, and if the RAD Ops don't take care of it, the Exalted are the ones whom deal with those things with some divine intervention. Suffice to say, it works half of the time.
 - Crimsons are starting to appear: humans transformed by anomalous energies in ways that RAD can’t quite track nor monitor, only try to cover their tracks and hunt these relentlessly. Not with prejudice, but interest.
 - Catastrophic anomalies—things powerful enough to end the city overnight—disappear mysteriously, likely the work of the Cipher, though no one can confirm it nor deny.
 

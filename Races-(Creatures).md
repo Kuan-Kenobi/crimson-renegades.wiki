@@ -242,6 +242,25 @@ Drawbacks:
 
 </details>
 
+<details> <summary>👾 Ork</summary>
+
+The Ork is a baseline organism of the green-skinned fungal species — a brutish, instinct-driven creature born for combat. At this stage, an Ork is merely a creature — not yet Mythos-class, but still formidable. Its mind is simple, driven by hunger, violence, and crude satisfaction. It fights because it must; survival and combat are synonymous.
+
+An individual Ork produces spores as it grows, spreading new life wherever it bleeds or dies. These spores birth more Orks, squigs, and lesser forms of the ecosystem. When left unchecked, their numbers swell, and a strange phenomenon begins — their collective instincts begin to align, their thoughts to echo, and their crude violence to gain purpose.
+
+Strengths:
+- Extreme Durability: Resistant to disease, pain, and trauma; capable of surviving grievous injury.
+- Regeneration: Rapid healing and limb regrowth through fungal reproduction.
+- Instinctive Combat: Naturally skilled in fighting, adapting quickly to weapon use and tactics.
+- Spore Propagation: Death or injury spreads spores that birth more Orks and related creatures.
+
+Drawbacks:
+- Low Intelligence: Purely instinctual; easily manipulated or distracted.
+- Limited Threat Alone: Dangerous in close combat but lacks supernatural qualities.
+- Oblivious to Magic: Cannot sense or properly respond to mana-based attacks.
+- Reckless Behavior: Will charge any threat head-on, often leading to self-destruction.
+</details>
+
 ### Mythos
 
 ![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/mythos.png)
@@ -433,4 +452,25 @@ Strengths:
 Drawbacks:
 - Fragile when in human form
 - Vulnerable to fire and light magic
+</details>
+
+<details> <summary>👾 Ork Warboss</summary>
+An Ork Warboss is the point where the Ork species transcends biology and steps into Mythos. When one rises, it is not merely a leader — it is a catalyst. The Warboss’s will becomes a gravitational center for the WAAAGH! field, binding every nearby Ork into a single, roaring consciousness.
+
+Under its presence, all Orks of its faction undergo transformation. The psychic static that once flickered weakly between them ignites into a full psychic storm. They cease to be simple creatures and become Mythos-level entities fused by shared purpose and belief. Their weapons roar louder, their wounds close faster, and the very ground trembles under the weight of their conviction.
+
+This phenomenon marks the beginning of a Calamity-class event known as the Greentide — a city-consuming (and potentially nation, or even world) surge of violence and belief where every Ork becomes an extension of the Warboss’s will. The Warboss does not command armies; it is the army, a living nexus of aggression that can bend reality through rage and violence alone.
+
+Strengths:
+- WAAAGH! Nexus: The Warboss’s presence amplifies the collective field, turning nearby Orks into Mythos-level beings.
+- Reality Distortion: The Greentide bends physics and fate — machines work, weapons never jam, and impossible feats become routine.
+- Unstoppable Momentum: The larger the horde, the stronger the Warboss becomes. Victory feeds the WAAAGH!, snowballing into planetary devastation.
+- Biological Immortality: Regenerates from wounds that would annihilate others; capable of surviving dismemberment or decapitation if belief persists.
+- Apex Combatant: Possesses monstrous strength, speed, and instinctive command over psychic and physical warfare.
+
+Drawbacks:
+- Belief Fragility: The Greentide collapses if the Warboss is slain or its authority challenged. Doubt unravels the WAAAGH!.
+- Self-Destructive Growth: The larger the tide, the more unstable it becomes, often destroying everything it washes over, including the very own Orks in it.
+- Mana Rejection: The WAAAGH! violently clashes with the supernatural forces, corrupting or erasing it within the tide’s influence.
+- Singular Purpose: Exists only for violence and conquest — cannot be reasoned with, negotiated, or deterred most of the time.
 </details>

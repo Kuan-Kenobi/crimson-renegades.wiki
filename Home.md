@@ -54,16 +54,14 @@ There’s no levels or XP. Your character grows through story. If you feel like 
 
 ## 🧠 What’s the Weirdness?
 
-Nobody uses the M-word (*magic*) — but yeah, there’s weirdness.
+Rivervale looks like any modern city. People go to work, ride the subway, and complain about traffic. But underneath, the city is full of anomalies, creatures, and strange forces carefully hidden from public view.
 
-They're called **anomalies**:  
-- Doors that only exist on rainy Tuesdays.  
-- Buildings that hate being looked at.  
-- A man who shows up in mirrors, wearing your clothes.
+- The common folk are mostly safe. RAD keeps any and every few anomalies contained, EDF slays the massive nation-wide threats, and Fixers handle monsters that roam the streets or outskirts as routine. Ordinary people in the city don’t have to worry about Creatures—just pickpockets, Syndicates, and uneven policing. Humans are more a threat to themselves than the supernatural, for now.
+- The supernatural exists, but magic is considered nonsense. Citizens notice ghosts, odd creatures, or unexplainable events, and the Exalted are the ones they call when these things need divine intervention. Suffice to say, it works.
+- Crimsons are starting to appear: humans transformed by anomalous energies in ways that RAD can’t quite track nor monitor, only try to cover their tracks and hunt these relentlessly. Not with prejudice, but interest.
+- Catastrophic anomalies—things powerful enough to end the city overnight—disappear mysteriously, likely the work of the Cipher, though no one can confirm it nor deny.
 
-Anomalies can affect people too. That’s where Crimsons come from.
-
-Some groups try to control anomalies. Others worship them. Others just want to survive them.
+In Rivervale, the extraordinary is always present—but for most people, life goes on as if it isn’t. The city functions because someone, somewhere, is keeping the impossible from breaking into the ordinary.
 
 ---
 

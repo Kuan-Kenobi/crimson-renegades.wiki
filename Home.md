@@ -72,12 +72,19 @@ Some groups try to control anomalies. Others worship them. Others just want to s
 Some examples you’ll hear about:
 
 **The Cipher** – The secret absolute command guiding a specific nation’s security, intelligence, and ongoings. Each Cipher circle harbors a dormant Archon, a being of immense power ready to awaken in crises. The Cipher quietly directs RAD, EDF, corporations, and Fixers, ensuring survival where ordinary institutions fail.
+
 **Eurelia Defense Force (EDF)** – The nation’s armed forces, forged by centuries of war and preparation against Leviathans, Behemoths, and other existential threats. Discipline, strategy, and firepower make them the first line of offense and last line of defense.
-**Grand Corporations** – The pinnacle of human specialization. Lambda Corp leads energy, A-Labs biotech, Nex-T cybernetics and AI, E-Holdings finance. United, they could rival even the EDF in scale and power.
+
+**Grand Corporations** – The pinnacle of human specialization. Lambda Corp leads energy, A-Labs biotech, Nex-T cybernetics and AI, E-Holdings finance. United, they could rival even the EDF in scale and power
+
 **Rivervale Police Department (RPD)** – The city’s police, stretched between mundane crime and the strange. Quality varies by district—Uptown sees highly competent officers, Downtown gets the scraps.
+
 **Rivervale Anomaly Division (RAD)** – Shadowy, government-adjacent operatives, mostly augmented humans, trained to neutralize Anomalies and Mythos before the city notices.
+
 **The Exalted** – A catch-all term for devout fanatics and guardians of faith, dedicated to protecting humanity from Mythos spawned by Archons—vampires, werewolves, and other unnatural horrors. They preserve the relics and lore of the old world, knowing that magic and divine power have never truly vanished. Even in an age of skepticism, they act as the vigilant hands of the one true god Vaeus, still watching over the world.
+
 **Fixer Associations** – Different factions that harbor and shape up modern adventurers into taking dangerous contracts across the world. Style, fame and skill matter, but only completing impossible missions earns them promotions, and even few can reach the status of a legendary "Color Fixer", such as the Red Mist, or Ebon Renegade. Both housed in Eurelia.
+
 **Rogues, Freelancers, and Citizens** – Outlaws, opportunists, and ordinary people navigating a city of secrets and danger. Some seek fortune, some stumble into adventure—but all shape Rivervale’s story.
 
 You can work for a faction, be hunted by one, or ignore them completely.

@@ -71,14 +71,14 @@ Some groups try to control anomalies. Others worship them. Others just want to s
 
 Some examples you’ll hear about:
 
-- **The Cipher** – The supreme, hidden command overseeing an entire nation’s security, intelligence, and anomalous affairs. Each nation under their Cipher group harbors a dormant Archon, a being of immense power lying in stasis, ready to awaken when existential threats arise. The Cipher of Eurelia directs RAD, EDF, and sometimes even influences corporations, Fixers, and Exalted networks, ensuring the nation survives crises that ordinary institutions cannot handle. Its existence is mostly secret, whispered about in conspiracy circles as the final safeguard of the state.
-- **Rivervale Anomaly Division (RAD)** – Shadowy government-adjacent operatives, mostly augmented humans, trained to contain and eliminate Anomalies and dangerous Mythos before the city even notices.
-- **The Exalted** – A general catch term for devotees of faith and hidden knowledge who can perform miracles at great personal cost. Their influence is great and powered by the masses, their deeds enduring to time, a reminder that the supernatural never fully vanished from human grasp.
-- **Grand Corporations** – The pinnacle of human ingenuity and specialization. In Rivervale, Lambda Corp dominates energy production, A-Labs leads in biotech and experimental science, Nex-T pioneers cybernetics and AI, and E-Holdings rules finance. Across the nation of Eurelia, each is unmatched in its field, and if they ever united toward a single goal, their combined resources and expertise could rival even the EDF in scale, efficiency and military might.
-- **Rivervale Police Department (RPD)** – The city’s police force, stretched between mundane crime and the strange, often forced to rely on RAD or other secretive powers. The quality of a Police Department increases the closer to their respective Mayors they are. In Rivervale's case, you'll see extremely competent policemen on Uptown, while the scraps by Downtown.
-- **Eurelia Defense Force (EDF)** - The nation-wide armed forces, built on centuries of warfare and a relentless drive to protect their nation. If you think Fixers are impressive, the EDF is on another level entirely: two world wars, decades of technological innovation, and constant preparation against Leviathans, Behemoths, and other nation-ending threats have honed them into a force that can confront even the unimaginable. Discipline, firepower, and strategy define them. The first line of offense, the last line of defense.
-- **Fixer Associations** - Adventuring may be a tradition from the age of old, but it has never lost its profitability—or its danger. The world is still crawling with monstrosities, secrets, and uncharted places, even in modern times. A Fixer looks sharp in a suit and tie, wields a weapon of choice, and dons sunglasses as part of their signature style—but it’s not appearances that matter. Completing impossible missions and surviving where others fail is what earns a Fixer their true reputation: Color Fixer, a living legend known across borders.
-- **Rogues, Freelancers and Citizen** – You, and people like you. Outlaws, opportunists, independent agents, and ordinary citizens navigating a city full of secrets, danger, and opportunity. Some live quietly, some chase fortune, some stumble into adventure by accident—but all have a hand in shaping Rivervale’s ever-shifting story.
+**The Cipher** – The secret absolute command guiding a specific nation’s security, intelligence, and ongoings. Each Cipher circle harbors a dormant Archon, a being of immense power ready to awaken in crises. The Cipher quietly directs RAD, EDF, corporations, and Fixers, ensuring survival where ordinary institutions fail.
+**Eurelia Defense Force (EDF)** – The nation’s armed forces, forged by centuries of war and preparation against Leviathans, Behemoths, and other existential threats. Discipline, strategy, and firepower make them the first line of offense and last line of defense.
+**Grand Corporations** – The pinnacle of human specialization. Lambda Corp leads energy, A-Labs biotech, Nex-T cybernetics and AI, E-Holdings finance. United, they could rival even the EDF in scale and power.
+**Rivervale Police Department (RPD)** – The city’s police, stretched between mundane crime and the strange. Quality varies by district—Uptown sees highly competent officers, Downtown gets the scraps.
+**Rivervale Anomaly Division (RAD)** – Shadowy, government-adjacent operatives, mostly augmented humans, trained to neutralize Anomalies and Mythos before the city notices.
+**The Exalted** – A catch-all term for devout fanatics and guardians of faith, dedicated to protecting humanity from Mythos spawned by Archons—vampires, werewolves, and other unnatural horrors. They preserve the relics and lore of the old world, knowing that magic and divine power have never truly vanished. Even in an age of skepticism, they act as the vigilant hands of the one true god Vaeus, still watching over the world.
+**Fixer Associations** – Different factions that harbor and shape up modern adventurers into taking dangerous contracts across the world. Style, fame and skill matter, but only completing impossible missions earns them promotions, and even few can reach the status of a legendary "Color Fixer", such as the Red Mist, or Ebon Renegade. Both housed in Eurelia.
+**Rogues, Freelancers, and Citizens** – Outlaws, opportunists, and ordinary people navigating a city of secrets and danger. Some seek fortune, some stumble into adventure—but all shape Rivervale’s story.
 
 You can work for a faction, be hunted by one, or ignore them completely.
 
@@ -87,25 +87,12 @@ You can work for a faction, be hunted by one, or ignore them completely.
 ## ✅ Quick Start
 
 1. Pick a race.
-2. Come up with your character concept.
-3. Write a short backstory and some personal vibes.
-4. Toss it in the character channel (or DM a mod/friend).
+2. Come up with your character concept, etc.
+3. Write a short backstory and some personal vibes using the given template.
+4. Toss it in the character channel (or DM Kunai).
 5. Jump into RP whenever you're ready.
 
 Optional: Read the other wiki pages, but honestly? You’ll pick it up as you go.
-
----
-
-## 📁 Wiki Pages You Might Use
-
-| Page | What it covers |
-|------|----------------|
-| [Character Creation](./Character-Creation.md) | How to make your OC |
-| [Races & Oddities](./Races-and-Oddities.md) | Crimsons, Androids, Mythos? Yup |
-| [Conflict & RPS](./Rules-and-Systems.md) | How we settle fights and chaos |
-| [Anomalies](./Anomalies.md) | A glitchy index of spooky stuff |
-| [Factions](./Factions.md) | Who’s running the show (badly) |
-| [Districts](./Districts.md) | Where your scene is happening |
 
 ---
 

@@ -123,10 +123,12 @@ High-ranking representatives, fondly called “Road Samurai”, are exceptional 
 
 ## Maven Housekeepers Office 
 
+> Association: CentCom Association
+> Leader(s): Alfred Mavenhart (A-Rank Fixer)
+> Average Ranks: E-Rank to C-Rank.
+
 A distinguished organization that provides elite housekeeping services and specialized security solutions. Its Fixers are trained in traditional domestic roles while also possessing modern combat skills, allowing them to transition seamlessly between serving clients and acting as armed mercenaries for security jobs. 
 
 They have governmental authorization to carry weapons while on duty, operating under strict legal regulations. While primarily focused on service, they can take on combat roles when adequately compensated, though this is presented as secondary to their primary mission of serving clients.
 
 Their leader is known as Alfred Mavenhart, known to have a brother who have long parted ways with him.
-
-Most of the Office's Fixers are ranked between E to C, with the Leader as the A-Rank.

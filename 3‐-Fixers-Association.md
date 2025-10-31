@@ -39,6 +39,8 @@ The life of a Fixer rewards boldness but punishes recklessness; the organization
 
 ## Off-Grid Rankings
 
+> NOTE: Ranks within this list are only granted in full unanimity of all five Grand Associations.
+
 | Rank | Role | Earnings Potential | Augment Budget | Summary |
 |---|---|---|---|---|
 | **Color** | Legendary | Sanctioned by their Home Nation | Literally anything they want, not only Augments. | Color Fixers are unparalleled legends, so few they can be counted on one hand. Their influence shapes nations, economies, and conflicts. Fame extends beyond contracts; public perception, global politics, and historical legacy matter as much as combat capability. They operate where law, power, and chaos intersect—a name enough to sway armies or destabilize governments. They are the first line of defense, preceding the use of "Arbiters". |

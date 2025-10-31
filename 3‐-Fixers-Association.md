@@ -26,7 +26,7 @@ The life of a Fixer rewards boldness but punishes recklessness; the organization
 
 ## Fixer Rank System
 
-> **Note:** Augment budgets are general ranges and many exceptions exist. Color Rank Fixers often exceed any known limit.
+> **Note:** As a general rule of thumb, C-Rank Fixers is the bottleneck that is hard to pass through. You need to hold a degree of veterancy and fame to become B-Rank. For the most part, the ranks are a cold data matchup of accomplished missions, physical/mental examination, overall fame and skill in combat or off-combat roles. However, combatants tend to be the only ones who make it to A-Rank, while non-combatants peak at around B-Rank. S-Ranks are what I'd consider "legends in the making", who have a high potential to become Color Fixers or Blacklisted in their lifespan.
 
 | Rank | Role | Earnings Potential | Augment Budget | Summary |
 |---|---|---|---|---|

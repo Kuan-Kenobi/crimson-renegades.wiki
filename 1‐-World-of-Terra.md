@@ -1,6 +1,6 @@
 # Terra Overview
 
-Terra is a vast, habitable planet filled with diverse landscapes, climates, and cultures. While its nations mirror Earth's in many ways, unique magical and technological conditions shape Terra's distinctive identity. Across every version of Terra in Crimson Renegades, the world is marked by recurring cycles of war, peace, and competition for power.
+**Terra** (by Balstians, Belarzilians, Auralians and Ruskovites), or **Earth** (by Amerians, Eurelians, Horitsuns and Kochinese) is a vast, habitable planet filled with diverse landscapes, climates, and cultures. While its nations mirror Earth's in many ways, unique magical and technological conditions shape Terra's distinctive identity. Across every version of Terra in Crimson Renegades, the world is marked by recurring cycles of war, peace, and competition for power.
 
 Its geography spans mountains, deserts, forests, and icy realms—each offering resources and risks. Although nations differ, most political, social, and economic systems function similarly, built upon a blend of technology, magic, and cultural legacy.
 

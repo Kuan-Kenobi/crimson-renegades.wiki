@@ -1,19 +1,20 @@
 # Equipment Tiers
 
-In general, technology and equipment in this world are organized into distinct tiers, reflecting both access and capability. Each tier represents who typically uses the gear, how powerful or specialized it is, and its legal or societal status. Equipment tiers range from improvised tools used by desperate survivors to legendary artifacts whose existence shapes history itself.
+Technology and equipment in this world are organized into tiers reflecting access, capability, and legality. Each tier shows who uses it, how effective it is, and the societal or legal status. Tiers range from improvised survival tools to legendary relics.
 
 | Tier | Category | Who Uses It | Legality | Capability | Typical Gear |
 |---|---|---|---|---|---|
-| 0 | Improvised / Survival | Desperate civilians, wilderness survivors, scavengers | Unregulated | Bare-minimum survival & makeshift defense | Molotovs, traps, pipe tools, sharpened metal, hunting bows |
-| 1 | Civilian | Everyday people, hobbyists | Fully legal | Basic tools & personal defense | Kitchen knives, sporting rifles, tools, consumer drones |
-| 2 | Civilian Defensive | Guards, prepared citizens | Legal w/ restrictions | Low, defense-focused | Tasers, pepper spray, collapsible batons, kevlar vests |
-| 3 | Law Enforcement Standard | Police, city guards | Regulated | Low→Mid, containment & response | Duty pistols, riot gear, stun batons, patrol carbines |
-| 4 | Low-Grade Fixer / Surplus | New Fixers, freelance scrappers | Licensed, monitored | Low→Mid, varied & adaptive | Surplus rifles, patchwork armor, field injectors |
-| 5 | Law Enforcement Tactical | SWAT, federal police, anti-monster units | Strict | Mid, high-risk intervention | Precision rifles, breaching tools, ballistic shields |
-| 6 | Criminal / Black Market | Syndicates, smugglers, rogue Fixers | Illegal | Mid, tuned for offense & evasion | Modified firearms, illegal augments, hacked drones |
-| 7 | Standard Fixer | Fully registered Fixers, Offices | Licensed | Mid→High, tactical specialization | Modular rifles, light exos, med-gel, tactical scanners |
-| 8 | High-Grade Fixer | Veteran Offices, elite contractors | Limited license | High, anti-monster / high-threat | Reinforced exoframes, anti-regen ammo, situational AIs |
-| 9 | Military Field | National armies | Restricted | Very High, coordinated war-scale | Powered armor kits, combat drones, armored transports |
-| 10 | Military Prototype / Black Ops | Special forces, black labs | Classified | Extreme, unstable or deniable | Stealth frames, neural mesh, prototype rail tech |
-| EX | Anomalies | High-End Corporate Researchers, Color Fixers, rare Outliers | Forbidden | Supernatural / reality-bending | Sentient weapons, void-tech, self-reactive armor, tech capable of bending reality |
-| EX+ | Old-World Relics | Vaults, ancient orders, Arbiters | Mostly inaccessible | Legendary | Cursed relics, pre-modern advanced tech, magical artifacts |
+| 0 | Improvised / Survival | Desperate civilians, wilderness survivors, scavengers | Unregulated | Bare-minimum survival & makeshift defense | Homemade knives, sharpened sticks, jury-rigged traps, improvised firebombs |
+| 1 | Civilian | Everyday people, hobbyists | Fully legal | Basic personal tools & defense | Pocket knives, hunting rifles, binoculars, basic electronics, radios |
+| 2 | Civilian Defensive | Guards, prepared citizens | Legal w/ restrictions | Low, defense-focused | Batons, stun devices, non-lethal firearms, light body armor |
+| 3 | Law Enforcement Standard | Police, city guards | Regulated | Low→Mid — standard policing & response | Standard-issue sidearms, handcuffs, radios, kevlar vests, patrol carbines |
+| 4 | Low-Grade Fixer / Surplus | New Fixers, freelance scrappers | Licensed, monitored | Low→Mid — specialized, adaptable but limited | Surplus rifles, basic tactical vests, hand-crafted or modified pistols, first-aid kits, simple comms gear |
+| 5 | Law Enforcement Tactical | SWAT, federal police, anti-monster units | Strict | Mid — high-risk intervention, crowd control | Submachine guns, shotguns, breaching tools, ballistic shields, tactical body armor |
+| 6 | Criminal / Black Market | Syndicates, smugglers, rogue Fixers | Illegal | Mid, tuned for offense & evasion | Smuggled firearms, improvised suppressors, small augments, modified drones, encrypted comms |
+| 7 | Standard Fixer | Fully registered Fixers, Offices | Licensed | Mid→High — tactical specialization | Modular rifles, lightweight exosuits, advanced medical kits, portable scanners, multi-tools |
+| 8 | Experimental Fixer | Experienced Fixers, specialist units | Licensed | High — advanced or experimental mission gear | Prototype exoskeletons, adaptive optics, custom weapons, compact energy systems |
+| 9 | High-Grade Fixer | Veteran Offices, elite contractors | Limited license | High — anti-monster / high-threat | Reinforced powered frames, specialized ammunition, tactical AIs, advanced survival kits |
+| 10 | Military Field | National armies | Restricted | Very High — coordinated war-scale | Combat vehicles, powered armor, long-range support weapons, battlefield drones |
+| 11 | Military Prototype / Black Ops | Special forces, black-bureau labs | Classified | Extreme — experimental or deniable | Stealth vehicles, neural-linked combat systems, railguns, prototype tactical drones |
+| EX | Anomalies | High-End Corporate Researchers, Color Fixers, rare Outliers | Forbidden | Superhuman / reality-bending | Sentient tech, adaptive armor, self-modifying weapons, experimental physics devices |
+| EX+ | Old-World Relics | Vaults, ancient orders, Arbiters | Mostly inaccessible | Legendary | Pre-modern advanced tech, ancient energy weapons, magical artifacts |

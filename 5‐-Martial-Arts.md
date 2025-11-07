@@ -1,147 +1,157 @@
-# Martial Arts
+# Martial Arts — Compact Reference
 
-A reference guide for players to understand the cultural, practical, and martial contexts of major fighting arts across the known world.
-
----
-
-## Core Martial Arts
-### Barnblitz — *Ameria (Frontier Settlements & Militia Camps)*
-
-**Idea / Origin:** born of farm fights, logging camps and railway brawls — a practical clinch-and-throw method for getting an enemy down fast.  
-**Military evolution:** adapted to fighting in packs of gear: rifle retention, using straps/pack as leverage, and quick joint breaks for clearing buildings and trenches.  
-**Commonness:** very common among frontier towns, militia recruits and urban poor — inexpensive to train and highly practical where cramped spaces and monsters are common.  
-
-**How to use:** close quickly, lock the clinch, turn weight into takedown, finish with a short strike or joint break; use environment and carried kit as tools.  
-**How to learn:** starts with basic stance/hip mechanics → partner clinch drills → throws and dirtyboxing → gear-assisted finishing; taught in local gyms, militia warrens, and informal apprenticeships.  
-
-**Strengths:** dominant in tight spaces, excellent weapon retention and finishing, simple to apply under stress.  
-**Drawbacks:** must close distance; poor vs spear/long-reach control and agile spacing arts.  
-
-**Strong against:** Cadence (formation pressure once you break the line), Fahrstich (if you close).  
-**Weak to:** Shuidao, Ginga.
+A concise player reference: **Civilian practice**, **military application**, **time to learn (functional)** and **time to master** for each art.
 
 ---
 
-### Fahrstich — *Eurelia (City Militias & Knightly Academies)*
-
-**Idea / Origin:** formalized from spear drill halls and fencing guilds — distance control and single-thrust decisiveness.  
-**Military evolution:** scaled into spear-rank tactics and coordinated forward thrusts for city defenses and field formations.  
-**Commonness:** common in cities with guilds and militias; less practiced in frontier villages. Requires equipment and space to train.  
-
-**How to use:** hold measure, threaten with point, manage tempo; step-thrusts and resets to force openings or keep monsters at bay.  
-**How to learn:** footwork & measure → single-target timing → partner drilling → small-unit synchronization; taught in academies and militia schools. 
- 
-**Strengths:** excellent mid-range denial, anti-charge capability, and safe engagement.  
-**Drawbacks:** collapses if opponent gets inside the point; weak in chaotic, cramped fights.  
-
-**Strong against:** Ginga, Shuidao (if maintained at range).  
-**Weak to:** Barnblitz, Kansetsu (when grips land).
+## Barnblitz — *Ameria (Frontier Settlements & Militia Camps)*
+**Civilian practice:** Practical, rough grappling and dirty-boxing taught in gyms, militia sheds and work camps (clinches, trips, short strikes).  
+**Military application:** Gear-aware close-quarters methods: rifle retention, strap leverage, quick joint breaks and clearance techniques for buildings/trenches.  
+**Time to learn (functional):** 3–9 months.  
+**Time to master:** 6–10 years.
 
 ---
 
-### Khold — *Ruskov (Barracks & Frost Camps)*
-
-**Idea / Origin:** survival-forged attrition combat from freezing marches and siege camps — make punishment itself a weapon.  
-**Military evolution:** emphasis on fighting when exhausted, breaking through padded clothing/armor and crushing morale.  
-**Commonness:** widespread where winters and hard service are routine; considered foundational training in Ruskov barracks.  
-
-**How to use:** absorb/sustain, counter with heavy returning strikes and limb compression; force long fights where you win by durability.  
-**How to learn:** conditioning → low-stance power work → limb-compression drills → armored grappling; starts in boot camps and cold-weather dojos.
-  
-**Strengths:** outlasts opponents, ruins momentum, reliable under hardship.  
-**Drawbacks:** slow to change tempo, vulnerable to mobility and rhythm disruption.  
-
-**Strong against:** Cadence (wears down formations), Fahrstich (if tempo is forced into grind).  
-**Weak to:** Ginga, Shuidao.
+## Fahrstich — *Eurelia (City Militias & Knightly Academies)*
+**Civilian practice:** Point-and-distance practice (fencing/pole drills) in guild halls — emphasis on measure, feint and timed thrusts.  
+**Military application:** Spear/rank tactics, synchronized thrusts and formation maintenance for city defense and field lines.  
+**Time to learn (functional):** 6–12 months.  
+**Time to master:** 6–12 years.
 
 ---
 
-### Ginga — *Belarzil (River Settlements & Festival Circles)*
-
-**Idea / Origin:** derived from festival footwork and river-trader movement — deception through rhythm and angle.  
-**Military evolution:** pared-down ambush doctrine: hit, vanish, and re-angle; excels in jungle/ruin skirmishes.  
-**Commonness:** culturally pervasive in Belarzil towns (dance & game roots); battlefield use is common among scouts and irregulars.  
-
-**How to use:** change cadence, step off-line, attack from unexpected angles and retreat before enemy commitment.  
-**How to learn:** rhythm drills → feint-sweep progressions → evasive sparring → small-unit ambush tactics; taught in rodas and scout camps. 
- 
-**Strengths:** breaks rhythm, hard to read, great mobility and angle control.  
-**Drawbacks:** needs space and initiative; weak inside strict spearlines or tight formation.  
-
-**Strong against:** Khold, Cadence (disrupts their tempo).  
-**Weak to:** Fahrstich (denies flank entries), Barnblitz (if caught).
+## Khold — *Ruskov (Barracks & Frost Camps)*
+**Civilian practice:** Conditioning-heavy striking & rooted grappling; training emphasizes endurance, low stances and heavy counters.  
+**Military application:** Fighting while exhausted/in armor, limb compression through padded clothing and morale-breaking pressure.  
+**Time to learn (functional):** 6–12 months (conditioning-intensive).  
+**Time to master:** 8–15 years.
 
 ---
 
-### Cadence — *Balstia (Legion & Parade Doctrine)*
-
-**Idea / Origin:** engineered from legion drill and parade discipline — the offense of a unit acting as one.  
-**Military evolution:** transformed ceremonial synchronization into battlefield shock: shield pushes, chorus thrusts, coordinated breaks.  
-**Commonness:** national standard in Balstia; almost every able-bodied citizen learns the basics as civic schooling.  
-
-**How to use:** maintain formation and timing; use mass to break lines and intimidate foes and monsters.  
-**How to learn:** synchronized stepping → partner timing → squad sequencing → live formation work; taught in barracks and public drills.  
-
-**Strengths:** overwhelming frontal pressure, psychological dominance, excellent in open-ground assaults.  
-**Drawbacks:** fails if formation breaks; poor in broken terrain or against guerrilla tactics.  
-
-**Strong against:** scattered solo foes and many open-field arts (e.g., Ginga when isolated).  
-**Weak to:** Barnblitz disruption, Ginga ambush.
+## Ginga — *Belarzil (River Settlements & Festival Circles)*
+**Civilian practice:** Rhythm-based footwork, feints and flowing evasive movement (dance-derived drills and roda sparring).  
+**Military application:** Scout/irregular ambush doctrine: hit-and-fade strikes, angle control, re-angling and retreat.  
+**Time to learn (functional):** 6–12 months.  
+**Time to master:** 7–12 years.
 
 ---
 
-### Kansetsu — *Horitsu (Temple Guards & Palace Judiciary)*
-
-**Idea / Origin:** evolved from guarding rituals and courtroom restraint — control without unnecessary injury.  
-**Military evolution:** warriors added blade-assisted breaks and silent takedowns for covert operations and arrests.  
-**Commonness:** practiced among temple guards, palace retinues, and law enforcers; not universal but respected and institutional.  
-
-**How to use:** off-balance, seize limb, apply lock or break; prefer precision over brute force.  
-**How to learn:** balance drills → lock progressions → compliance sparring → weapon-integrated finishing; taught in dojos and guard academies.  
-
-**Strengths:** excellent control, non-lethal capture, precise disabling.  
-**Drawbacks:** requires timing and precise reads; loses to highly unpredictable rhythms.  
-
-**Strong against:** Barnblitz (catches aggression), Khold (ties down power).  
-**Weak to:** Ginga, Shuidao (angle/rhythm evasions).
+## Cadence — *Balstia (Legion & Parade Doctrine)*
+**Civilian practice:** Synchronized drill and ceremonial kata — focus on timing, footwork and group coordination.  
+**Military application:** Shield drives, massed thrusts, formation pressure and coordinated squad assaults.  
+**Time to learn (functional):** 3–6 months (basic drill).  
+**Time to master:** 5–10 years (unit-level mastery).
 
 ---
 
-### Shuidao — *Kochina (Monastic Academies & Scholar-Ward Houses)*
-
-**Idea / Origin:** a scholar-monk synthesis: redirect force like water — economy over force.  
-**Military evolution:** adapted into quick blade-and-palm redirections for palace escorts and light infantry who face armored monsters.  
-**Commonness:** common in monastic orders and city academies; popular among scholar-warriors for low-cost, high-efficiency defense.  
-
-**How to use:** root, parry, coil and release in a single breath; absorb committed attacks and return minimal-effort counters.  
-**How to learn:** breath & stance → parry-flow chains → coiling strike drills → weapon integration; taught in temples and scholar halls.  
-
-**Strengths:** extremely efficient vs committed heavy blows, excellent energy economy.  
-**Drawbacks:** overwhelmed by sudden clinch and chaotic swarm entries.  
-
-**Strong against:** Khold, direct heavy hitters.  
-**Weak to:** Barnblitz (fast close entries), Fahrstich (if kept at measure).
-
+## Kansetsu — *Horitsu (Temple Guards & Palace Judiciary)*
+**Civilian practice:** Joint-control, compliance holds and balance training in dojos — emphasis on safe control and restraint.  
+**Military application:** Rapid locks, blade-assisted finishing, silent takedowns for arrests, guard work and covert ops.  
+**Time to learn (functional):** 6–12 months.  
+**Time to master:** 6–10 years.
 
 ---
 
-## Other Martial Arts
+## Shuidao — *Kochina (Monastic Academies & Scholar-Ward Houses)*
+**Civilian practice:** Internal/redirection work: breath, parry-flow chains and coiling strikes taught in temples and academies.  
+**Military application:** Efficient parry-and-finish techniques with short blades and staves for escorts and light infantry.  
+**Time to learn (functional):** 6–12 months.  
+**Time to master:** 7–12 years.
 
-| Martial Art | Region | Civilian Form | Military Application | Strengths | Weaknesses |
-|---|---|---|---|---|---|
-| Boxing | Ameria | Footwork & fist strikes | Trench striking & suppression | Fast pressure | Weak vs grappling |
-| Catch Wrestling | Ameria | Pins & submissions | Battlefield takedown control | Strong holds | Needs grip & base |
-| Savate | Eurelia | Kickboxing with shoes | Boarding & ship combat | Precise striking | Weak in clinch |
-| Solblade | Eurelia | Dueling & timing | Officer melee | Leverage & range | Poor in tight spaces |
-| Zambo | Ruskov | Jacket grappling | Armored throws & restraint | Powerful takedowns | Relies on clothing grip |
-| Systema | Ruskov | Breath & fluid response | Adaptation under chaos | Flexible tactics | Hard to standardize |
-| Capoeira | Belarzil | Dance-fight evasion | Ambush movement | Deceptive angles | Predictable if patterned |
-| Maculelê | Belarzil | Festival staff play | Light-weapon patrol use | Group timing | Low stopping power |
-| Kata | Balstia | Ceremonial drills | Unit cohesion & morale | Group discipline | Collapses if formation breaks |
-| Aikijutsu | Horitsu | Harmony throws | Non-lethal control | Joint redirection | Weak vs feints |
-| Judo | Horitsu | Throw & fall practice | Riot-control takedowns | Efficient throws | Needs grip & space |
-| Taijiquan | Kochina | Breath & soft form | Saber/staff redirection | Balance & calm | Low direct offense |
-| Muay Thai | Kochina | Clinch & elbow/knee strikes | Assault troop close combat | Devastating clinch | Predictable entry lines |
-| Wing Chun | Kochina | Centerline striking | Hallway & doorway defense | Close efficiency | Weak in open range |
-| CQC | Military Sans Frontieres | ??? | Weapon-transition close combat | Fast incapacitation | Requires high discipline |
+---
 
+## Other Martial Arts (Real-world styles — compact)
+
+> Each entry lists civilian practice, how armed/field units typically adapt it, and realistic learning/mastery times.
+
+### Boxing — *Ameria*  
+**Civilian practice:** Competitive boxing & striking training.  
+**Military application:** Trench/street striking, close suppression and combatives.  
+**Time to learn (functional):** 3–9 months.  
+**Time to master:** 7–12 years.
+
+### Catch Wrestling — *Ameria*  
+**Civilian practice:** Catch wrestling gyms: pins, hooks and submissions.  
+**Military application:** Rapid takedowns, battlefield control and finishing holds.  
+**Time to learn (functional):** 6–12 months.  
+**Time to master:** 8–12 years.
+
+### Savate — *Eurelia*  
+**Civilian practice:** Footwork-oriented kickboxing with emphasis on precision (sport).  
+**Military application:** Boarding/ship combat and long-kick disruption.  
+**Time to learn (functional):** 6–12 months.  
+**Time to master:** 6–10 years.
+
+### Longsword / Historical European Swordsmanship (HEMA) — *Eurelia*  
+**Civilian practice:** Historical forms, drills and sparring with longswords.  
+**Military application:** Officer melee techniques, cutting & leverage in open fights.  
+**Time to learn (functional):** 6–18 months.  
+**Time to master:** 8–15 years.
+
+### Sambo — *Ruskov*  
+**Civilian practice:** Jacketed throws, leg locks and competitive groundwork.  
+**Military application:** Armored grappling, throws from clinch and restraint tactics.  
+**Time to learn (functional):** 6–12 months.  
+**Time to master:** 7–12 years.
+
+### Systema — *Ruskov*  
+**Civilian practice:** Relaxed movement, breathing, response drills.  
+**Military application:** Chaos-adapted survival combatives and improvisation.  
+**Time to learn (functional):** 3–9 months (basic concepts).  
+**Time to master:** 8–12+ years (highly experiential).
+
+### Capoeira — *Belarzil*  
+**Civilian practice:** Dance-fight roda with kicks, acrobatics and deceptive movement.  
+**Military application:** Mobility, deception and unconventional angle strikes for ambushes.  
+**Time to learn (functional):** 6–12 months (basic flow).  
+**Time to master:** 8–12 years.
+
+### Maculelê / Staff Dance — *Belarzil*  
+**Civilian practice:** Rhythm-driven stick/short-staff play at festivals.  
+**Military application:** Light-weapon patrol tactics, coordinated staff defense.  
+**Time to learn (functional):** 3–9 months.  
+**Time to master:** 6–9 years.
+
+### Parade Kata / Drill — *Balstia*  
+**Civilian practice:** Ceremonial forms and synchronized drills.  
+**Military application:** Unit cohesion, movement timing and massed assault transitions.  
+**Time to learn (functional):** 1–3 months (basic drill).  
+**Time to master:** 4–8 years (unit-level proficiency).
+
+### Aikijutsu / Aikido — *Horitsu*  
+**Civilian practice:** Redirection, throws and joint control through balance.  
+**Military application:** Non-lethal control, disarming and close restraint for guards.  
+**Time to learn (functional):** 6–12 months.  
+**Time to master:** 8–12 years.
+
+### Judo — *Horitsu*  
+**Civilian practice:** Throws, breakfalls and randori (sparring).  
+**Military application:** Efficient takedowns for prisoner control and close-quarters neutralization.  
+**Time to learn (functional):** 6–12 months.  
+**Time to master:** 8–12 years.
+
+### Taijiquan (Tai Chi) — *Kochina*  
+**Civilian practice:** Internal movement, balance, and breathing forms.  
+**Military application:** Use in low-effort redirection and calm control of centerline; useful for staff/saber redirection.  
+**Time to learn (functional):** 3–9 months (basic forms).  
+**Time to master:** 8–15 years.
+
+### Muay Thai — *Kochina*  
+**Civilian practice:** Clinch, elbow & knee-focused striking sport.  
+**Military application:** Assault troop close combat and clinch-dominant finishing.  
+**Time to learn (functional):** 6–12 months.  
+**Time to master:** 8–12 years.
+
+### Wing Chun — *Kochina*  
+**Civilian practice:** Centerline trapping, close-range economy and sticky-hand drills.  
+**Military application:** Hallway/doorway defense, tight-space striking and control.  
+**Time to learn (functional):** 6–12 months.  
+**Time to master:** 6–10 years.
+
+### CQC (Close Quarters Combat) — *Military Sans Frontières*  
+**Civilian practice:** No formal civilian sport; adapted combatives and law-enforcement classes exist.  
+**Military application:** Integrated methods from boxing, judo, jujutsu, Krav Maga and Defendu: rapid disarms, weapon transitions, chokes, silent takedowns and room-clearing techniques.  
+**Time to learn (functional):** 3–6 months (intensive courses).  
+**Time to master:** 4–8 years (operational experience and continual drills).
+
+---

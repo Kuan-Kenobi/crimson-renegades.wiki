@@ -7,31 +7,47 @@ This category encompasses the Primordials, Abnormalities, and other god-like or 
 Primordials are ancient, often divine-level beings tied to creation, destruction, or fundamental aspects of existence.
 
 
-# Vaeus, the Creator
-Vaeus, also called the "Allfather", is the source of all that lives, grows, and begins. It is the warm hand behind inspiration, the spark within every newborn soul, the quiet push that turns potential into reality. Mortals associate Vaeus with goodness because its presence nourishes life rather than diminishes it. Creation, restoration, harmony, and hope are echoes of its nature.
+### Vaeus, the Creator
+Vaeus embodies all that is good, orderly, and righteous. It is the force of creation and stasis, the radiant origin of humans and all humanoid life. Yet to become an immaculate creator, Vaeus severed its own darkness—casting its evil into another dimension. What was removed, forgotten, and denied would eventually become the entity known as Thuvil.
 
-Vaeus does not intervene directly; its will is too vast for conscious intention. Instead, its influence appears subtly — a miracle of survival, an impossible moment of beauty, an act of kindness that changes the course of history. Whenever the world moves toward renewal rather than ruin, Vaeus is there, unseen.
+Vaeus’s light is overwhelming. In the earliest ages, mortals gazed upon it and ascended, becoming the Archons—solidified constructs of faith and living miracles shaped by devotion. But ascension brought distortion: too much light blinds. The Archons became symbols of benevolence twisted into authoritarian holiness, often enforcing rigid divine order.
 
-It is light given purpose, existence given meaning.
+Most organized religions that endure in the present age stem from interpretations—many flawed—of Vaeus’s radiance. Some remain puritan worshippers of Vaeus, clinging to uncompromising doctrine. These followers often fall into zealotry and extremism, believing themselves guardians of absolute moral truth.
 
-# Thuvil, the Destroyer
-Thuvil, also commonly called the "Archenemy", is the opposite truth: that all things must end. It is not merely death, but the principle of ruin — plague, catastrophe, cruelty, and corruption all stem from its shadow. Mortals call it evil because its presence tears down what exists and replaces it with nothing.
+Vaeus is not evil, but its perfection is oppressive. Its light creates; it also freezes, binds, and overwhelms.
 
-Where Vaeus breathes life, Thuvil takes it back.
+### Thuvil, the Destroyer
+Thuvil is the cast-off evil of Vaeus, an exile forged from everything the Creator would not acknowledge. Where Vaeus embodies order and life, Thuvil embodies destruction, corruption, and the raw hunger of annihilation.
 
-Thuvil does not command armies, but battles are fought under its quiet influence. It does not whisper temptation, but the worst in humans seems to bloom in its wake. Tragedies, collapses, and moments of profound cruelty all drift in alignment with its nature. To encounter Thuvil's touch is to feel the universe contract, decay, or curdle into malice.
+Its existence is fueled by a simple, terrible desire: to kill Vaeus and end all creations born of its hypocrisy. Thuvil sees existence as a cosmic injustice—light condemning darkness, perfection denying imperfection. Its contempt burns hotter than any star.
 
-It is the grin carved into the end of all things.
+Thuvil grants undeniable power, but its blessings behave like fire: easy to ignite, eager to spread, and perfectly willing to consume its wielder. Those who serve Thuvil form wicked cults, feeding on suffering and ruin.
 
-# The Outsider
+While Vaeus made humans, Thuvil birthed monsters. Every beast of nightmare that stalks Gaia traces its ancestry to Thuvil’s hatred—living embodiments of destruction in contrast to Vaeus’s frail, hopeful humanity.
 
-Born between the creator and the destroyer, the Outsider belongs to neither. He is not good, nor evil, simply interested. Unlike a cosmic force that influences every shred and fabric of the Grand Design, he is much more an entity than a force, who represents everything that does not follow a straight line: choice, deviation, unpredictability, and the possibility of an entirely different outcome.
+Thuvil is not misunderstood. It does not hide cruelty behind doctrine. It wants the end.
+### The Outsider
 
-Where Vaeus builds and Thuvil breaks, the Outsider simply watches what mortals do with the world they were given.
+An entity said to not be a part of the Grand Design of Gaia's universe, yet, present none the less across all the shards. He is not good, nor evil, simply interested. Unlike a cosmic force that influences every shred and fabric of reality, he is his own entity and own consciousness, representing everything that does not follow a straight line: choice, deviation, unpredictability, and the possibility of an entirely different outcome. 
+
+He is the voice that nudges a hero toward their deserved glory, and the whisper that teaches a heretic how to carve forbidden runes. He does not impose fate; he merely opens doors.
+
+Where Vaeus builds, and Thuvil breaks, the Outsider simply watches what mortals decide to do with the pieces.
 
 His presence is subtle, a shift of perspective, a moment of insight, a coincidence that feels too sharp to be random. He does not guide, bless, or curse. Instead, the Outsider serves as the cosmic witness. Amused, curious, and unbound.
 
 He is the consciousness of the Antevoid, the one who sees the story unfold.
+
+###Gaia, the Worldmother
+The fourth primordial is not a cosmic force from beyond but the planet itself—the living will of soil, sea, and sky. Where Vaeus created humans and Thuvil created monsters, Gaia created everything else: the beasts, the forests, the winds, the rivers, and the entire cycle of natural life.
+
+Gaia embodies growth, instinct, and balance. She does not judge, redeem, condemn, or manipulate. Her will is slow, vast, and ancient—felt in storms, seasons, migrations, and the quiet persistence of roots breaking stone.
+
+Of all the Primordials, she is the least worshipped, not out of irrelevance but because nature requires no devotion. She simply is, eternal and indifferent.
+
+Life without will, death without malice, order without judgment.
+
+Gaia is the breathing world. And the subconscious mediator between Vaeus and Thuvil's scruffles, often being the final say between those two cosmic forces, for only she can output the necessary metaphysical energies to allow those manifest.
 
   
 ## Abnormality

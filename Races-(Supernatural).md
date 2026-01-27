@@ -63,7 +63,50 @@ Gaia is the breathing world. And the subconscious mediator between Vaeus and Thu
 
 Worshippers of Gaia are known as Naturalists.
 
-  
+
+## Ascendants  
+![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/ascendant.png)
+
+The general term of entities who were once mortal, or immortal, but ascended a step beyond where they should be. They are what sit above mortals, and below Primordials. Ever since the fall of magic, which is perhaps also part of why those exist, the Ascendants have become more a common worship, given the closeness of those "gods" and their followers, and proof that they all have once lived, ascending into apotheosis through various means, more often due to human ingenuinity.
+
+---
+
+### Arbiters
+
+---
+
+### The God Emperor of Balstia, Lord Thule
+
+---
+
+### The Warrior of Light
+
+---
+
+### The Daughter of Caine
+
+---
+
+### Inari of the Nine Tails
+
+---
+
+### Okami of the Seven Heads
+
+---
+
+### The Four Arch-Heretics
+
+---
+
+### The Ancient One
+
+---
+
+### The Monolith
+
+---
+
 ## Abnormality
 
 ![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/abnormality.png)

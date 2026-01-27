@@ -71,3 +71,7 @@ The Attano bloodline gains power through direct marks bestowed by an external, u
 
 - **Morrigan** — *Infernal Jurists*  
   The Morrigan families bind demons through airtight contracts, sigils, and layered legal doctrine. They do not summon recklessly; every pact is written, witnessed, and enforced through ritual law. Their greatest strength is that demons fear breaking agreements with them. *They weaponize rules.*
+
+- **Sawyer** — *Thanatic Bound*  
+  The Sawyer bloodline did not bargain with demons, instead, they bound to an entity who is perhaps another derivation of the Outsider and Heretical faith, known as 'Necra'. Said to be the 'Undermaiden'. The entity who, originally, guided the dead towards their final resting place... Now in a world where Heaven and Hell are gone, myth says she is the one caressing those. They're natural enemies of the undead.
+ 

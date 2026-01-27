@@ -80,3 +80,40 @@ They are rarely sane.
 
 - **Sawyer** — *Thanatic Bound*  
   The Sawyer bloodline did not bargain with demons, but with Death itself—an entity known in heretical tradition as **Necra**, the Undermaiden. Once a guide of the dead, she now presides over passage in a world where Heaven and Hell have collapsed. The Sawyers inherit an unstable bond to this force, granting authority over the dead while corroding sanity. Long eras without demons left the lineage dormant, but they remain natural enemies of the undead—and the most volatile of all Pactfiends.
+
+---
+
+# Vampire Bloodlines
+
+All vampires descend from the same primordial source, but bloodlines diverged as vampirism adapted to different environments, prey, and survival pressures. Each bloodline reflects **why** it changed, **what** it gained, and **what it lost** in the process.
+
+---
+
+## Indail
+
+Indail blood remained close to the original, unfiltered source of vampirism, never fully adapting to the world it fed upon. This purity grants its bearers constant superiority over their apparent rank and removes the instinctive fear of sunlight, allowing them to move beneath it without hesitation, though they cannot use vampiric powers while exposed. Because this blood can be used in attempts at ascension, Indail are relentlessly hunted by other vampires. Their flaw is absolute: anything holy, including silver, immediately reveals them, ignites them in white fire, and drives them into a berserk state until they escape or are destroyed.
+
+---
+
+## Ventrue
+
+Ventrue blood adapted to hunting intelligent prey within stable societies, where violence attracted retaliation and exposure meant extinction. It evolved the ability to manipulate thought and will, allowing the vampire to dominate minds and end conflicts without force. This advantage came at the cost of the body; reliance on mental control weakened physical resilience and regeneration. When domination fails or an encounter becomes prolonged and violent, a Ventrue is at a severe disadvantage.
+
+---
+
+## Tremere
+
+Tremere blood emerged from survival in places where human prey was scarce, forcing vampires to draw sustenance and power from any living source. This adaptation enabled blood sorcery and the extraction of Vitae from animals, monsters, and even other undead. The price of this flexibility is addiction: blood no longer satisfies, it compels. Their thirst escalates rapidly, eroding restraint and making life among humans unstable and dangerous.
+
+---
+
+## Nosferatu
+
+Nosferatu blood formed under pressure from constant persecution, where survival depended on endurance rather than concealment or influence. Their bodies became brutally resilient, sustaining function through injuries that would destroy others. This came at the expense of social compatibility; their appearance and presence cannot be masked, and they suffer extreme vulnerability to sunlight and strong artificial light. Nosferatu survive by hiding, not blending.
+
+---
+
+## Malkavian
+
+Malkavian blood evolved through sustained predation on other vampires, adapting to hunt creatures that regenerate, deceive, and think like themselves. This specialization sharpened their awareness of vampiric presence, intent, and weakness, allowing them to counter other undead with precision. The cost is dependence: human blood is insufficient for long-term survival, forcing Malkavians toward isolation, constant conflict, or extinction once their nature is discovered.
+

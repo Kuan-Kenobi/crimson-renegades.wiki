@@ -67,13 +67,11 @@ Worshippers of Gaia are known as Naturalists.
 ## Ascendants  
 ![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/ascendant.png)
 
-**Ascendants** are *man-made gods*—beings who transcended mortality or immortality not through primordial design, but through **belief made real**. They were once human, post-human, or creatures; elevated into godhood by the accumulation of faith and a particular, very unknown energy that comes out of it that makes such thing possible. Unlike Primordials, Ascendants are not fundamental truths of reality. They are *products* of it.
+**Ascendants** are gods made from men, as mankind's hubris, innocence or raw power of belief. Though many are seen as "Inhuman" entities by the worshippers of the Primordials, who ever since, keep the 'truth' traditionally held close to heart, none are regarded as lesser divinities. Once apotheosis is achieved, the distinction between a 'true god' and an Ascendant ceases to matter in the innocent eyes of mankind.
 
-Each Ascendant’s divinity is shaped entirely by **how and why they were believed in**. Their powers, domains, limitations, and even personalities reflect the stories told about them, the fears they inspired, and the hope or terror they embodied. No two Ascendants ascend the same way, nor do they rule in the same manner.
+The knowledge of **how** ascension occurs is a **forgotten art**, lost alongside the deeper understanding of many other types of supernatural energies. In the modern age, proven godhood is no longer something that can be replicated, studied, or intentionally pursued. At best, it is remembered in fragments, by ancient Mythos, preserved cults, or beings old enough to recall when such transformations were still possible.
 
-The **Fall of Magic** marked a turning point. With traditional divinity from the Primordials was ever distant or silent, humanity turned inward—toward figures who *proved* transcendence was possible. Faith became less about worship and more about **validation**: proof that gods could be created, not discovered.
-
-Obviously, worshippers of Primordials and Ascendents are always at odds of belief, with the former being composed of fanatics, and the latter, of secular people. These odds are more level towards Vaeus-focused Ascendents, such as the Warrior of Light, making it perhaps the most amicable of the cross-religions, despite their fundamental differences.
+Or in some cases in contemporary times, used as a WMD deterrence, that prevents a third world war from happening.
 
 ---
 

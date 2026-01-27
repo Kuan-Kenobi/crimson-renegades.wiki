@@ -1,79 +1,82 @@
 # Bloodlines
 
-**Bloodlines** are inherited lineages—families, clans, dynasties, or engineered successions—that preserve a **specific role, capability, or destiny** across generations. They endure through blood, doctrine, selective inheritance, ritual conditioning, and cultural enforcement. A bloodline is not defined solely by genetics. It is defined by **continuity**.
+**Bloodlines** are inherited continuities—families, clans, dynasties, or deliberately engineered successions—that preserve a **function, capacity, or obligation** across generations. They persist through blood, doctrine, ritual conditioning, enforced tradition, and cultural pressure. A bloodline is not defined by genetics alone, but by **unchanging intent**.
 
-In a world where mana and spellcraft are largely forgotten, bloodlines function as **living archives**. Techniques, instincts, resistances, and taboos are passed down even when their original supernatural origins are no longer understood. Many bloodlines survive not because they adapt, but because they **refuse to change**.
+In an era where mana, spellcraft, and formal magic have largely vanished, bloodlines act as **living records** of lost power. Techniques survive without theory, instincts without explanation, taboos without remembered origin. Many bloodlines endure not by evolving with the world, but by **resisting it**, enforcing their role with rigid, often brutal consistency.
 
 ---
 
 ## Famous Bloodlines of the World
 
-These bloodlines are widely known, feared, or mythologized due to their historic influence, proximity to power, or repeated involvement in world-shaping events.
+Some bloodlines are known globally—spoken of in scripture, history, or whispered rumor. They are remembered for shaping wars, stabilizing nations, collapsing empires, or repeatedly surviving events that should have erased them. Whether still active or reduced to fragments, their names carry weight long after their origins are forgotten.
 
 ---
 
 ## The Netherbane Bloodlines
 
-The **Netherbane** are a group of demon slayers in their own accord, and what stood between humans and creatures that are way a step above their paygrade as adventurers, long before the concepts of Color Fixers or even mages; bloodlines whose entire existence is devoted to opposing the infernal, the undead, and the profane. 
+The **Netherbane** are not an organization, but a convergence of purpose. Long before adventuring guilds, mage orders, or Color Fixers existed, these bloodlines stood between humanity and threats that were never meant to be fought—demons, undead, profane entities, and existential predators.
 
-The concept of human's rebellion against Thuvil's desires of wanton destruction.
+They embody humanity’s first refusal to accept annihilation under **Thuvil’s doctrine of unrestrained destruction**. Where magic failed or vanished, obsession, inheritance, and sacrifice endured.
 
-They are divided into three ideological categories.
+Netherbane bloodlines are divided into three ideological paths.
 
 ---
 
-### I. Divine Crusaders
+## I. Divine Crusaders
 
-**Crusaders** are human bloodlines that wield divinity indirectly. They do not channel faith themselves; instead, they rely on **consecrated tools, relics, rites, and divine authorization**.
+**Divine Crusaders** wield divinity indirectly. They do not channel faith through their bodies; instead, they rely on **sanctioned relics, consecrated rites, divine instruments, and institutional authority**.
 
-They endure in a post-magic world because their power is **externalized**. They're also the most famous and respected families in the world when the term is demon slaying, especially by the faithful of any religion.
+Their power survives in a post-magic world because it is **externalized**—anchored in objects, doctrine, and recognition rather than personal aptitude. As a result, they are the most visible and socially accepted demon slayers, particularly among organized religions.
 
-Notable Crusader Bloodlines:
+### Notable Crusader Bloodlines
 
 - **Belmont** — *Relic Bearers*  
-  The Belmonts do not study faith, nor embody it. They **inherit it**. Their power lies in the use of ancient, sanctified relics that no longer respond to ordinary hands. Generations of conditioning allow Belmonts to wield weapons that would cripple or kill others. They fight through endurance, muscle memory, and the unbroken tradition of relic mastery. They're often the muscle behind a Van Helsing's contingency plans.
+  The Belmonts do not interpret faith—they **carry it**. Their legacy lies in wielding ancient sanctified weapons that reject unworthy hands outright. Generations of ritual conditioning and physical adaptation allow them to survive relics that would cripple or kill others. They function as executioners and frontline combatants, often serving as the decisive force behind Van Helsing operations.
 
 - **Van Helsing** — *Doctrine Keepers*  
-  The Van Helsings are archivists of the unnatural. They hoard forbidden knowledge, classified bestiaries, alchemical formulas, and exorcism procedures refined over centuries. Their strength comes from preparation and adaptability: every hunt is preceded by research, countermeasures, and layered contingencies. They rarely rely on a single tool, preferring systems over relics. 'The Inquisition' is a foundation made by them, and they often work in pairs with a Belmont.
+  The Van Helsings are archivists of the unnatural. Their power comes from hoarded knowledge: forbidden bestiaries, layered exorcism protocols, alchemical countermeasures, and case histories spanning centuries. Every hunt is approached as a problem to be solved, never a duel to be improvised. The Inquisition was founded by their lineage, and they traditionally operate in tandem with Belmonts—strategy paired with sanctioned violence.
 
 - **Lumina** — *Celestial Lineage*  
-  The Lumina bloodlines are born adjacent to the divine. Some manifest angelic traits; others are merely attuned to celestial law. They do not wield holy power through tools or study, but through **alignment**. Their exorcisms are judgments, not battles, and their presence alone can suppress lesser evils. The Lumina are composed of plentiful religious leaders and figures who keep nations afloat. They're said to be always at odds with the Sparda family, given their natural differences.
+  The Lumina are born in alignment with celestial law. Some manifest overt angelic traits; others simply exist in perfect doctrinal harmony with the divine. They do not rely on tools or study—only **judgment**. Their presence suppresses lesser evils, and their exorcisms function as verdicts rather than battles. Many religious authorities and stabilizing political figures trace descent to Lumina stock. They are historically opposed to the Noctis lineage by nature rather than ideology.
 
-Failure among Crusaders is forgiven. Heresy is not.
+Failure among Crusaders may be absolved.  
+Heresy is not.
 
 ---
 
-### II. Demonlike Humans
+## II. Demonlike Humans
 
-**Demonlike** bloodlines abandon the idea of remaining human. Through physical alteration, conditioning, forbidden techniques, or inherited mutation, they reshape themselves to **match the things they hunt**.
+**Demonlike** bloodlines abandon the premise of remaining human. Through selective breeding, forced conditioning, inherited corruption, or deliberate mutation, they reshape themselves to **mirror the things they hunt**.
 
-They endure because they do not rely on magic—only on what the body can be forced to become.
+They endure because they do not depend on magic—only on what flesh, mind, and instinct can be made to endure.
 
-Notable Demonlike Bloodlines:
+### Notable Demonlike Bloodlines
 
- **Nanaya** — *Predatory Humans*  
-A bloodline engineered through ruthless selective breeding and repeated internal culling, the Nanaya are put through an uncompromising grinder in early life where only those with the correct instincts survive. Once deemed viable, their memories are erased and they are released into society as ordinary people, unaware of what they are. Their bodies retain abnormal spatial awareness, anatomical intuition, and a dormant killing impulse that automatically awakens in the presence of the inhuman, erasing hesitation and conscious restraint. Only elders are considered true members of the family—those who come to understand what they are are reclaimed, confined to the clan, and deliberately shaped into weapons, no longer left as hidden traps for the supernatural but as tools deployed with intent.
+- **Nanaya** — *Predatory Humans*  
+  A bloodline forged through ruthless selective breeding and internal culling, the Nanaya are put through lethal trials in early life where survival itself is the filter. Those deemed viable have their memories erased and are released into society as ordinary individuals, unaware of what they are. Their bodies retain abnormal spatial awareness, anatomical intuition, and a dormant killing instinct that activates automatically in the presence of the inhuman. Only elders are recognized as true members of the bloodline; those who realize their nature are reclaimed, confined to the clan, and deliberately shaped into weapons rather than left as accidental threats.
 
 - **Kouga** — *Cursed Eyes*  
-The Kouga bloodline bears a dormant demonic curse fused to their senses, one that lies inert until extreme trauma or emotional rupture forces it to surface through their eyes. When awakened, the curse grants unnaturally precise perception, predictive awareness, and adaptive combat insight that sharpens further with each psychological scar. However, every activation corrodes emotional stability and human connection, isolating the bearer from ordinary life; the deeper the trauma, the stronger—and more consuming—the manifestation becomes, sometimes burning itself out by permanently destroying the user’s sight. As a result, Kouga are often valued as terrifying specialists or shunned entirely as unstable pariahs.
+  The Kouga carry a dormant demonic curse bound to their senses. When subjected to extreme trauma or emotional rupture, the curse awakens through their eyes, granting heightened perception, predictive awareness, and adaptive combat insight. Each awakening sharpens effectiveness while eroding emotional stability and human attachment. Deeper trauma yields greater power, sometimes burning the curse out entirely by destroying the bearer’s sight. Kouga are often feared specialists—or complete pariahs.
 
 - **Noctis** — *Abyssal Blood*  
-Noctis is not a family in any conventional sense, but a fractured lineage descending from humans who mingled with demons or survived profound abyssal corruption of their blood. Its descendants manifest partial demonic traits—overwhelming combat potential, regenerative resilience, and instinctive command over infernal force—without sharing a common creed, surname, or allegiance. Bound only by origin, not unity, Noctis stands as the ancestral root of countless half-blooded demon hunters, aberrations, and monsters, many of whom never realize what they truly descend from.
+  Noctis is not a family, but a dispersed lineage tracing back to humans altered by demonic union or abyssal corruption. Descendants manifest partial infernal traits—immense combat potential, regenerative resilience, and instinctive control over abyssal force—without shared names or allegiance. Noctis serves as the ancestral root of countless half-blooded demon hunters and monsters alike, many unaware of what truly flows in their veins.
 
-They are the most effective killers of demons, and rarely sane.
+They are the most effective killers of demons.  
+They are rarely sane.
 
 ---
 
-### III. Pactfiends
+## III. Pactfiends
 
-**Pactfiends** walk the line of heresy without falling. These bloodlines deliberately engage with infernal forces, not through worship, but through **control, negotiation, and containment**. They endure because they never surrender ownership of themselves.
+**Pactfiends** engage heresy without surrender. These bloodlines exploit infernal systems through **contracts, bindings, and metaphysical leverage**, never worship. Their survival depends on absolute control of the self.
+
+### Notable Pactfiend Bloodlines
 
 - **Attano** — *Marked by the Outsider*  
-The Attano bloodline gains power through direct marks bestowed by an external, unknowable entity. These gifts allow reality distortion, heightened lethality, and supernatural mobility—but always at a price. Each generation inherits not only the mark, but the **attention** that comes with it. *They are watched, always.*
+  The Attano inherit power through marks bestowed by an external, unknowable entity. These marks grant reality distortion, supernatural mobility, and heightened lethality—always at a cost. Each generation inherits not only power, but sustained **attention**. They are never unobserved.
 
 - **Morrigan** — *Infernal Jurists*  
-  The Morrigan families bind demons through airtight contracts, sigils, and layered legal doctrine. They do not summon recklessly; every pact is written, witnessed, and enforced through ritual law. Their greatest strength is that demons fear breaking agreements with them. *They weaponize rules.*
+  The Morrigan bind demons through layered contracts, sigils, and ritual law. Every pact is written, witnessed, and enforceable. Demons fear breaking Morrigan agreements more than facing exorcists. *They weaponize rules.*
 
 - **Sawyer** — *Thanatic Bound*  
-  The Sawyer bloodline did not bargain with demons, instead, they bound to an entity who is perhaps another derivation of the Outsider and Heretical faith, known as 'Necra'. Said to be the 'Undermaiden'. The entity who, originally, guided the dead towards their final resting place... Now in a world where Heaven and Hell are gone, myth says she is the one caressing those. They're natural enemies of the undead.
- 
+  The Sawyer bloodline did not bargain with demons, but with Death itself—an entity known in heretical tradition as **Necra**, the Undermaiden. Once a guide of the dead, she now presides over passage in a world where Heaven and Hell have collapsed. The Sawyers inherit an unstable bond to this force, granting authority over the dead while corroding sanity. Long eras without demons left the lineage dormant, but they remain natural enemies of the undead—and the most volatile of all Pactfiends.

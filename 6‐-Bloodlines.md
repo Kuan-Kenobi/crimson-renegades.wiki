@@ -29,6 +29,7 @@ They are divided into three ideological categories.
 They endure in a post-magic world because their power is **externalized**. They're also the most famous and respected families in the world when the term is demon slaying, especially by the faithful of any religion.
 
 Notable Crusader Bloodlines:
+
 - **Belmont** — *Relic Bearers*  
   The Belmonts do not study faith, nor embody it. They **inherit it**. Their power lies in the use of ancient, sanctified relics that no longer respond to ordinary hands. Generations of conditioning allow Belmonts to wield weapons that would cripple or kill others. They fight through endurance, muscle memory, and the unbroken tradition of relic mastery. They're often the muscle behind a Van Helsing's contingency plans.
 
@@ -49,14 +50,15 @@ Failure among Crusaders is forgiven. Heresy is not.
 They endure because they do not rely on magic—only on what the body can be forced to become.
 
 Notable Demonlike Bloodlines:
+
  **Nanaya** — *Predatory Humans*  
-  A bloodline engineered through ruthless selective breeding and internal culling. From childhood, Nanaya are forced into lethal trials—often against one another—until only the most efficient survive. Their bodies possess abnormal spatial awareness, anatomical intuition, and reflexive killing intent that activates without conscious thought. Against the inhuman, hesitation does not exist. Killing is instinct.
+A bloodline engineered through ruthless selective breeding and repeated internal culling, the Nanaya are put through an uncompromising grinder in early life where only those with the correct instincts survive. Once deemed viable, their memories are erased and they are released into society as ordinary people, unaware of what they are. Their bodies retain abnormal spatial awareness, anatomical intuition, and a dormant killing impulse that automatically awakens in the presence of the inhuman, erasing hesitation and conscious restraint. Only elders are considered true members of the family—those who come to understand what they are are reclaimed, confined to the clan, and deliberately shaped into weapons, no longer left as hidden traps for the supernatural but as tools deployed with intent.
 
 - **Kouga** — *Cursed Eyes*  
-  The Kouga bloodline carries a dormant demonic curse bound to their senses. When exposed to extreme trauma or emotional stress, the curse awakens onto their eyes, granting heightened perception, predictive awareness, and adaptive combat insight. Each awakening sharpens their effectiveness but erodes emotional stability, isolating them from normal human bonds. For the deeper the scars go, the more powerful this curse becomes, even to the point of taking away their sight permanently. Many Kouga become feared specialists—or complete pariahs.
+The Kouga bloodline bears a dormant demonic curse fused to their senses, one that lies inert until extreme trauma or emotional rupture forces it to surface through their eyes. When awakened, the curse grants unnaturally precise perception, predictive awareness, and adaptive combat insight that sharpens further with each psychological scar. However, every activation corrodes emotional stability and human connection, isolating the bearer from ordinary life; the deeper the trauma, the stronger—and more consuming—the manifestation becomes, sometimes burning itself out by permanently destroying the user’s sight. As a result, Kouga are often valued as terrifying specialists or shunned entirely as unstable pariahs.
 
 - **Noctis** — *Abyssal Blood*  
-  Noctis is not a family in the conventional sense, but a scattered lineage tracing back to humans who copulated with demons, or had some form of corruption done to their bloodlines. Descendants manifest partial demonic traits—overwhelming combat potential, regenerative resilience, and instinctive control over abyssal force. Most bear no shared name, only a common origin, making Noctis the ancestral root of many half-blooded demon hunters and monsters alike.
+Noctis is not a family in any conventional sense, but a fractured lineage descending from humans who mingled with demons or survived profound abyssal corruption of their blood. Its descendants manifest partial demonic traits—overwhelming combat potential, regenerative resilience, and instinctive command over infernal force—without sharing a common creed, surname, or allegiance. Bound only by origin, not unity, Noctis stands as the ancestral root of countless half-blooded demon hunters, aberrations, and monsters, many of whom never realize what they truly descend from.
 
 They are the most effective killers of demons, and rarely sane.
 

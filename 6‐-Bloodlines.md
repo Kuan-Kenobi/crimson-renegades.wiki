@@ -85,35 +85,28 @@ They are rarely sane.
 
 # Vampire Bloodlines
 
-All vampires descend from the same primordial source, but bloodlines diverged as vampirism adapted to different environments, prey, and survival pressures. Each bloodline reflects **why** it changed, **what** it gained, and **what it lost** in the process.
+All vampires descend from the same primordial source, but bloodlines diverged as vampirism adapted to different environments, prey, and survival pressures. Each bloodline reflects why it changed, what it gained, and what it irreversibly lost in the process.
 
 ---
 
 ## Indail
 
-Indail blood remained close to the original, unfiltered source of vampirism, never fully adapting to the world it fed upon. This purity grants its bearers constant superiority over their apparent rank and removes the instinctive fear of sunlight, allowing them to move beneath it without hesitation, though they cannot use vampiric powers while exposed. Because this blood can be used in attempts at ascension, Indail are relentlessly hunted by other vampires. Their flaw is absolute: anything holy, including silver, immediately reveals them, ignites them in white fire, and drives them into a berserk state until they escape or are destroyed.
+Indail blood remained close to the original, unfiltered source of vampirism, never fully adapting to the world it fed upon—because it did not need to. This purity grants its bearers constant superiority over their apparent rank and removes the instinctive fear of sunlight, allowing them to move beneath it freely for as long as their Vitae lasts. However, they are unable to manifest vampiric powers while exposed. Because Indail blood can be used in attempts at ascension, its bearers are relentlessly hunted by fanatic vampires who fall under **Lunar Lunatism** after their first Blood Moon.
 
----
+Their flaw is absolute. Anything holy, including silver, immediately reveals an Indail, igniting them in white fire and driving them into a berserk state until they escape or are destroyed.
 
 ## Ventrue
 
-Ventrue blood adapted to hunting intelligent prey within stable societies, where violence attracted retaliation and exposure meant extinction. It evolved the ability to manipulate thought and will, allowing the vampire to dominate minds and end conflicts without force. This advantage came at the cost of the body; reliance on mental control weakened physical resilience and regeneration. When domination fails or an encounter becomes prolonged and violent, a Ventrue is at a severe disadvantage.
-
----
+Ventrue blood adapted to hunting intelligent prey within stable societies, where open violence attracted retaliation and exposure meant extinction. It evolved the ability to manipulate thought and will, allowing the vampire to dominate minds and end conflicts without force. This advantage came at the cost of the body; reliance on mental control weakened physical resilience and regeneration. While Ventrue naturally overpower ordinary humans, any opponent capable of sustained physical combat can quickly overwhelm them. When domination fails or an encounter becomes prolonged and violent, a Ventrue is at a severe disadvantage—especially against Zealots or others whose resolve does not waver.
 
 ## Tremere
 
-Tremere blood emerged from survival in places where human prey was scarce, forcing vampires to draw sustenance and power from any living source. This adaptation enabled blood sorcery and the extraction of Vitae from animals, monsters, and even other undead. The price of this flexibility is addiction: blood no longer satisfies, it compels. Their thirst escalates rapidly, eroding restraint and making life among humans unstable and dangerous.
-
----
+Tremere blood emerged from survival in regions where human prey was scarce, forcing vampires to draw sustenance and power from any living source. This adaptation enabled blood sorcery and the extraction of Vitae from animals, monsters, other undead, and even rotten blood. The price of this flexibility is addiction: blood no longer satisfies—it compels. Their thirst escalates rapidly, eroding restraint and making coexistence with humans unstable and dangerous. Some elder Tremere manage this by consuming blood openly, diluted through wine or similar means, but they are still easy to unmask once hunger sets in, someone bleeds nearby, or their behavior grows twitchy. Tremere also suffer from pyrophobia; even a torch can trigger panic and hyperventilation, and they are particularly vulnerable to fire damage.
 
 ## Nosferatu
 
-Nosferatu blood formed under pressure from constant persecution, where survival depended on endurance rather than concealment or influence. Their bodies became brutally resilient, sustaining function through injuries that would destroy others. This came at the expense of social compatibility; their appearance and presence cannot be masked, and they suffer extreme vulnerability to sunlight and strong artificial light. Nosferatu survive by hiding, not blending.
-
----
+Nosferatu blood formed under constant persecution, where survival depended on endurance rather than concealment or influence. Their bodies became brutally resilient, sustaining function through injuries that would destroy others, and allowing them to produce Silvermists more frequently to extinguish light sources such as torches. This resilience came at the expense of social compatibility; their appearance and presence cannot be masked, marking them unmistakably as pallid vampires with red eyes and exposed fangs. They also suffer extreme vulnerability to sunlight and strong artificial light—the slightest contact causes severe burns.
 
 ## Malkavian
 
-Malkavian blood evolved through sustained predation on other vampires, adapting to hunt creatures that regenerate, deceive, and think like themselves. This specialization sharpened their awareness of vampiric presence, intent, and weakness, allowing them to counter other undead with precision. The cost is dependence: human blood is insufficient for long-term survival, forcing Malkavians toward isolation, constant conflict, or extinction once their nature is discovered.
-
+Malkavian blood evolved not out of necessity, but excess, shaped by vampires who turned their predation inward and hunted their own kind for sport. This divergence sharpened their awareness of vampiric presence, intent, and weakness, allowing them to stalk, ambush, and drain other undead with unsettling precision. They are perhaps the closest mutation to the Indail, but for a far more grotesque reason: human blood sustains them poorly, making the creation of new Malkavians rare and unreliable. Their true flaw is compulsion. Malkavians do not merely hunger for blood—they crave the act of killing itself. Thirst and lust intertwine, driving them toward violence even when fed, and prolonged restraint leads to agitation, recklessness, and eventual loss of control.

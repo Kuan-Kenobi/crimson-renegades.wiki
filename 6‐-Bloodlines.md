@@ -30,13 +30,13 @@ They endure in a post-magic world because their power is **externalized**. They'
 
 Notable Crusader Bloodlines:
 - **Belmont** — *Relic Bearers*  
-  The Belmonts do not study faith, nor embody it. They **inherit it**. Their power lies in the use of ancient, sanctified relics that no longer respond to ordinary hands. Generations of conditioning allow Belmonts to wield weapons that would cripple or kill others. They fight through endurance, muscle memory, and the unbroken tradition of relic mastery. *Their faith is in the weapon itself.*
+  The Belmonts do not study faith, nor embody it. They **inherit it**. Their power lies in the use of ancient, sanctified relics that no longer respond to ordinary hands. Generations of conditioning allow Belmonts to wield weapons that would cripple or kill others. They fight through endurance, muscle memory, and the unbroken tradition of relic mastery. They're often the muscle behind a Van Helsing's contingency plans.
 
 - **Van Helsing** — *Doctrine Keepers*  
-  The Van Helsings are archivists of the unnatural. They hoard forbidden knowledge, classified bestiaries, alchemical formulas, and exorcism procedures refined over centuries. Their strength comes from preparation and adaptability: every hunt is preceded by research, countermeasures, and layered contingencies. They rarely rely on a single tool, preferring systems over relics. *Their faith is in understanding the enemy.*
+  The Van Helsings are archivists of the unnatural. They hoard forbidden knowledge, classified bestiaries, alchemical formulas, and exorcism procedures refined over centuries. Their strength comes from preparation and adaptability: every hunt is preceded by research, countermeasures, and layered contingencies. They rarely rely on a single tool, preferring systems over relics. 'The Inquisition' is a foundation made by them, and they often work in pairs with a Belmont.
 
-- **Lumina** — *Celestial Intermediaries*  
-  The Lumina bloodlines are born adjacent to the divine. Some manifest angelic traits; others are merely attuned to celestial law. They do not wield holy power through tools or study, but through **alignment**. Their exorcisms are judgments, not battles, and their presence alone can suppress lesser evils. The Lumina are composed of plentiful religious leaders and figures who keep nations afloat.
+- **Lumina** — *Celestial Lineage*  
+  The Lumina bloodlines are born adjacent to the divine. Some manifest angelic traits; others are merely attuned to celestial law. They do not wield holy power through tools or study, but through **alignment**. Their exorcisms are judgments, not battles, and their presence alone can suppress lesser evils. The Lumina are composed of plentiful religious leaders and figures who keep nations afloat. They're said to be always at odds with the Sparda family, given their natural differences.
 
 Failure among Crusaders is forgiven. Heresy is not.
 
@@ -55,8 +55,8 @@ The Nanaya are not augmented, blessed, or enhanced. They are **bred**. Their bod
 - **Uchiha** — *Weaponized Perception*  
 The Uchiha bloodline transforms emotional trauma into combat capability. Their eyes adapt to threats in real time, allowing predictive movement, perfect countering, and extreme situational awareness. However, their power demands emotional intensity—rage, loss, obsession—which slowly erodes empathy and stability, often making them pariahs.
 
-- **Yoshida** — *Spirit-Bound Flesh*  
-The Yoshida lineage does not alter the body through science or training alone. Instead, they allow ancestral spirits to partially inhabit their flesh, granting bursts of inhuman strength, speed, and resilience. Each manifestation shortens their lifespan and blurs the boundary between self and ancestor.  
+- **Sparda** — *Abyssal Lineage*
+The Sparda bloodline descends from infernal power willingly taken rather than imposed. Unlike Pactfiends who negotiate from the outside, the Sparda lineage **internalized the abyss**, allowing demonic essence to fuse permanently with human will. Their descendants inherit overwhelming combat potential, regenerative resilience, and instinctive mastery over infernal force, tempered only by discipline.    
 
 They are the most effective killers of demons, and rarely sane.
 

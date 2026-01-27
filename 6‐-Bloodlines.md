@@ -91,9 +91,7 @@ All vampires descend from the same primordial source, but bloodlines diverged as
 
 ## Indail
 
-Indail blood remained close to the original, unfiltered source of vampirism, never fully adapting to the world it fed upon—because it did not need to. This purity grants its bearers constant superiority over their apparent rank and removes the instinctive fear of sunlight, allowing them to move beneath it freely for as long as their Vitae lasts. However, they are unable to manifest vampiric powers while exposed. Because Indail blood can be used in attempts at ascension, its bearers are relentlessly hunted by fanatic vampires who fall under **Lunar Lunatism** after their first Blood Moon.
-
-Their flaw is absolute. Anything holy, including silver, immediately reveals an Indail, igniting them in white fire and driving them into a berserk state until they escape or are destroyed.
+Indail blood remained close to the original, unfiltered source of vampirism, never fully adapting to the world it fed upon—because it did not need to. This purity grants its bearers constant superiority over their apparent rank and removes the instinctive fear of sunlight, allowing them to move beneath it freely for as long as their Vitae lasts. However, they are unable to manifest vampiric powers while exposed. Because Indail blood can be used in attempts at ascension, its bearers are relentlessly hunted by fanatic vampires who fall under **Lunar Lunatism** after their first Blood Moon. Their flaw is absolute. Anything holy, including silver, immediately reveals an Indail, igniting them in white fire and driving them into a berserk state until they escape or are destroyed.
 
 ## Ventrue
 

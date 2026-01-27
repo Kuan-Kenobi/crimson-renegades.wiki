@@ -95,7 +95,7 @@ Indail blood remained close to the original, unfiltered source of vampirism, nev
 
 ## Ventrue
 
-Ventrue blood adapted to hunting intelligent prey within stable societies, where open violence attracted retaliation and exposure meant extinction. It evolved the ability to manipulate thought and will, allowing the vampire to dominate minds and end conflicts without force. This advantage came at the cost of the body; reliance on mental control weakened physical resilience and regeneration. While Ventrue naturally overpower ordinary humans, any opponent capable of sustained physical combat can quickly overwhelm them. When domination fails or an encounter becomes prolonged and violent, a Ventrue is at a severe disadvantage—especially against Zealots or others whose resolve does not waver.
+Ventrue blood adapted to hunting intelligent prey within stable societies, where open violence attracted retaliation and exposure meant extinction. It evolved the ability to manipulate thought and will, allowing the vampire to dominate minds and end conflicts without force. This advantage came at the cost of the body; reliance on mental control weakened physical resilience and regeneration. While Ventrue naturally overpower ordinary humans, any opponent capable of sustained physical combat can quickly overwhelm them. When domination fails or an encounter becomes prolonged and violent, a Ventrue is at a severe disadvantage, especially against Zealots or others whose resolve does not waver.
 
 ## Tremere
 

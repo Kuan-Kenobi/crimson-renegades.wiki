@@ -12,7 +12,7 @@ Some bloodlines are known globally—spoken of in scripture, history, or whisper
 
 ---
 
-## The Netherbane Bloodlines
+# The Netherbane Bloodlines
 
 The **Netherbane** are not an organization, but a convergence of purpose. Long before adventuring guilds, mage orders, or Color Fixers existed, these bloodlines stood between humanity and threats that were never meant to be fought—demons, undead, profane entities, and existential predators.
 

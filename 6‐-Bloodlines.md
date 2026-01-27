@@ -56,6 +56,7 @@ The Nanaya are not augmented, blessed, or enhanced. They are **bred**. Their bod
 The Uchiha bloodline transforms emotional trauma into combat capability. Their eyes adapt to threats in real time, allowing predictive movement, perfect countering, and extreme situational awareness. However, their power demands emotional intensity—rage, loss, obsession—which slowly erodes empathy and stability, often making them pariahs.
 
 - **Sparda** — *Abyssal Lineage*
+
 The Sparda bloodline descends from infernal power willingly taken rather than imposed. Unlike Pactfiends who negotiate from the outside, the Sparda lineage **internalized the abyss**, allowing demonic essence to fuse permanently with human will. Their descendants inherit overwhelming combat potential, regenerative resilience, and instinctive mastery over infernal force, tempered only by discipline.    
 
 They are the most effective killers of demons, and rarely sane.

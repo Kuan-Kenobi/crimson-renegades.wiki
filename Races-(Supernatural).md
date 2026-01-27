@@ -107,6 +107,10 @@ The general term of entities who were once mortal, or immortal, but ascended a s
 
 ---
 
+### "Him"
+
+---
+
 ## Abnormality
 
 ![](https://github.com/Kuan-Kenobi/crimson-renegades/blob/main/pics/abnormality.png)

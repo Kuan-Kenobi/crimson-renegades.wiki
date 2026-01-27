@@ -28,7 +28,7 @@ Netherbane bloodlines are divided into three ideological paths.
 
 Their power survives in a post-magic world because it is **externalized**—anchored in objects, doctrine, and recognition rather than personal aptitude. As a result, they are the most visible and socially accepted demon slayers, particularly among organized religions.
 
-### Notable Crusader Bloodlines
+Notable Crusader Bloodlines
 
 - **Belmont** — *Relic Bearers*  
   The Belmonts do not interpret faith—they **carry it**. Their legacy lies in wielding ancient sanctified weapons that reject unworthy hands outright. Generations of ritual conditioning and physical adaptation allow them to survive relics that would cripple or kill others. They function as executioners and frontline combatants, often serving as the decisive force behind Van Helsing operations.
@@ -50,7 +50,7 @@ Heresy is not.
 
 They endure because they do not depend on magic—only on what flesh, mind, and instinct can be made to endure.
 
-### Notable Demonlike Bloodlines
+Notable Demonlike Bloodlines
 
 - **Nanaya** — *Predatory Humans*  
   A bloodline forged through ruthless selective breeding and internal culling, the Nanaya are put through lethal trials in early life where survival itself is the filter. Those deemed viable have their memories erased and are released into society as ordinary individuals, unaware of what they are. Their bodies retain abnormal spatial awareness, anatomical intuition, and a dormant killing instinct that activates automatically in the presence of the inhuman. Only elders are recognized as true members of the bloodline; those who realize their nature are reclaimed, confined to the clan, and deliberately shaped into weapons rather than left as accidental threats.
@@ -70,7 +70,7 @@ They are rarely sane.
 
 **Pactfiends** engage heresy without surrender. These bloodlines exploit infernal systems through **contracts, bindings, and metaphysical leverage**, never worship. Their survival depends on absolute control of the self.
 
-### Notable Pactfiend Bloodlines
+Notable Pactfiend Bloodlines
 
 - **Attano** — *Marked by the Outsider*  
   The Attano inherit power through marks bestowed by an external, unknowable entity. These marks grant reality distortion, supernatural mobility, and heightened lethality—always at a cost. Each generation inherits not only power, but sustained **attention**. They are never unobserved.

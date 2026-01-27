@@ -49,15 +49,14 @@ Failure among Crusaders is forgiven. Heresy is not.
 They endure because they do not rely on magic—only on what the body can be forced to become.
 
 Notable Demonlike Bloodlines:
-- **Nanaya** — *Predatory Humans*  
-The Nanaya are not augmented, blessed, or enhanced. They are **bred**. Their bodies and instincts are optimized from birth to kill the inhuman with absolute efficiency. They possess abnormal perception, lethal anatomy awareness, and reflexive killing intent that activates without conscious thought. Against demons, monsters, or aberrations, a Nanaya does not hesitate—because hesitation was bred out of them. *They kill because it is instinct.*
+ **Nanaya** — *Predatory Humans*  
+  A bloodline engineered through ruthless selective breeding and internal culling. From childhood, Nanaya are forced into lethal trials—often against one another—until only the most efficient survive. Their bodies possess abnormal spatial awareness, anatomical intuition, and reflexive killing intent that activates without conscious thought. Against the inhuman, hesitation does not exist. Killing is instinct.
 
-- **Uchiha** — *Weaponized Perception*  
-The Uchiha bloodline transforms emotional trauma into combat capability. Their eyes adapt to threats in real time, allowing predictive movement, perfect countering, and extreme situational awareness. However, their power demands emotional intensity—rage, loss, obsession—which slowly erodes empathy and stability, often making them pariahs.
+- **Kouga** — *Cursed Eyes*  
+  The Kouga bloodline carries a dormant demonic curse bound to their senses. When exposed to extreme trauma or emotional stress, the curse awakens onto their eyes, granting heightened perception, predictive awareness, and adaptive combat insight. Each awakening sharpens their effectiveness but erodes emotional stability, isolating them from normal human bonds. For the deeper the scars go, the more powerful this curse becomes, even to the point of taking away their sight permanently. Many Kouga become feared specialists—or complete pariahs.
 
-- **Sparda** — *Abyssal Lineage*
-
-The Sparda bloodline descends from infernal power willingly taken rather than imposed. Unlike Pactfiends who negotiate from the outside, the Sparda lineage **internalized the abyss**, allowing demonic essence to fuse permanently with human will. Their descendants inherit overwhelming combat potential, regenerative resilience, and instinctive mastery over infernal force, tempered only by discipline.    
+- **Noctis** — *Abyssal Blood*  
+  Noctis is not a family in the conventional sense, but a scattered lineage tracing back to humans who copulated with demons, or had some form of corruption done to their bloodlines. Descendants manifest partial demonic traits—overwhelming combat potential, regenerative resilience, and instinctive control over abyssal force. Most bear no shared name, only a common origin, making Noctis the ancestral root of many half-blooded demon hunters and monsters alike.
 
 They are the most effective killers of demons, and rarely sane.
 

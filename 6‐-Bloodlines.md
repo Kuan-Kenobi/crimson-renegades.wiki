@@ -91,92 +91,30 @@ All vampires descend from the same primordial source, but bloodlines diverged as
 
 ## Notable Vampire Bloodlines
 
-### Indail — *Primordial Strain*
-**Quirk:** Balanced Vampirism  
-**Critical Drawback:** Absolute Sanctity Reaction
+## Indail 
 
-Indail blood remains closest to the original Vampire. They possess no extreme specialization, but maintain high-tier strength, speed, regeneration, and predatory instinct across the board.
-
-They do not instinctively fear sunlight and may remain active beneath it briefly, though regeneration and special abilities are suppressed while exposed.
-
-Their flaw is catastrophic: **any holy influence**—blessed weapons, sanctified ground, sacred symbols, or silver—triggers immediate combustion of their Vitae. The reaction is violent, unmistakable, and uncontrollable.
-
-Indail are adaptable fighters.  
-They are glass cannons against the sacred.
+Indail vampires carry blood that has never thinned. No matter their age, they strike harder, move faster, and endure more than they should, always appearing one step above their true place among vampiric hierarchies. They can walk beneath the sun without immediate harm, though their vampiric gifts lie dormant while exposed, granting them an unsettling ability to move among humans in daylight. Their masquerade rivals even the Ventrue’s, though Indail often display subtle discomfort beneath the sun’s gaze, as if something ancient recoils from being observed. This supremacy has a singular flaw: holiness does not wound Indail—it ignites them. Blessed silver, sacred ground, or genuine divine presence sets their blood alight in silvery flame, driving them either to flee in desperation or fall into a berserking trance focused solely on destroying the source of the divine.
 
 ---
 
-### Ventrue — *Dominion Lineage*
-**Quirk:** Absolute Mental Domination  
-**Critical Drawback:** Severely Reduced Regeneration
+### Ventrue 
 
-Ventrue bloodline vampires specialize in mental supremacy. Their domination can override will, induce paralysis, implant commands, or shatter resistance with eye contact alone.
-
-This mental perfection crippled their physical recovery. Ventrue regenerate slowly, cannot rapidly recover from severe trauma, and are vulnerable to attrition. Injuries that other vampires shrug off can be fatal if not disengaged from combat.
-
-They end fights instantly—or lose them slowly.
+Ventrue vampires dominate through presence alone. Their gaze can still a body, crush resistance, or bend weaker beings into obedience, often ending confrontations without bloodshed. Of all bloodlines, they are the most adept at social manipulation and mind games, blending seamlessly into human society with a masquerade so refined that even daylight barely unsettles them, merely suppressing their vampiric abilities rather than harming them. This mastery comes at a physical cost. Ventrue bodies heal slowly, and wounds—especially those inflicted by silver—linger and fester. If their authority fails or a conflict devolves into chaotic, physical violence, they are far more fragile than their confidence suggests.
 
 ---
 
-### Tremere — *Blood Sorcerers*
-**Quirk:** Blood Manipulation & Techniques  
-**Critical Drawback:** Extreme Fire Vulnerability
+### Tremere 
 
-Tremere blood mutated toward internal control of Vitae. They can weaponize their own blood, manipulate foreign Vitae, and perform vampiric techniques resembling sorcery—constructs, bindings, or forced transformations.
-
-Their blood is chemically unstable. **Fire interacts explosively** with Tremere Vitae, bypassing regeneration entirely. Even minor burns can cascade into total bodily failure.
-
-They dominate the battlefield—  
-Until flame appears.
+Tremere vampires are defined by their ability to feed on nearly anything that lives. Human blood, animal blood, monster ichor, even corrupted or stagnant vitae can be consumed and refined into usable power, allowing them to survive where other vampires would starve. Through this versatility, their blood becomes thick and volatile, answering their will and forming weapons, bindings, and unnatural techniques that resemble sorcery more than instinct. This refinement carries a severe flaw: Tremere blood behaves like oil. Fire clings to them, spreads rapidly, and refuses to go out. Worse still, burns do not regenerate naturally (or unnaturally)—charred flesh lingers for weeks, months, or longer, making fire not only devastating in battle but a lasting mark of defeat.
 
 ---
 
-### Nosferatu — *Fortress Flesh*
-**Quirk:** Near-Unstoppable Physical Endurance  
-**Critical Drawback:** Total Stealth Failure
+### Nosferatu 
 
-Nosferatu blood reinforces structure above all else. Bones, organs, and muscles remain functional despite catastrophic damage. Dismemberment, impalement, or crushed organs rarely stop them immediately.
-
-The mutation destroyed their ability to mask vampirism. Their bodies are visibly inhuman, their presence oppressive, their scent unmistakable. **They cannot ambush, infiltrate, or disengage unnoticed.**
-
-They cannot be dropped easily.  
-They cannot escape cleanly.
+Nosferatu bloodlines are built to endure punishment that would destroy other vampires outright. Their flesh continues to function while charred, pierced, or shattered, allowing them to advance through fire and injury with terrifying persistence, even resisting dismemberment with disturbing ease. Their bloodline is perhaps the most efficient on usage of Vitae, as well as their regenerative factor barely costing a lot of blood to be sustained. Holy weapons still harm them, but require sustained effort to finish the job. This resilience comes at the cost of subtlety. Nosferatu cannot conceal their inhuman nature at all; pallid skin, glowing red eyes, and warped features mark them unmistakably as monsters. They are forced into isolation or nocturnal existence, as sunlight (natural or artificial) is instantly fatal to them.
 
 ---
 
-### Malkavian — *Killer Instinct Strain*
-**Quirk:** Extreme Reflexes & Perceptual Speed  
-**Critical Drawback:** Mandatory Frenzy Threshold
+### Malkavian 
 
-Malkavian blood enhances predatory instinct to an extreme degree. Their reaction speed, spatial awareness, and combat intuition exceed all other bloodlines.
-
-This comes at the cost of control. Once blood is spilled or combat escalates, Malkavians **inevitably enter frenzy**, losing strategic restraint. They cannot retreat cleanly or disengage once committed.
-
-They strike first.  
-They must finish it.
-
----
-
-### Strigoi — *Overdrive Beasts*
-**Quirk:** Overwhelming Physical Power  
-**Critical Drawback:** Rapid Metabolic Collapse
-
-Strigoi blood focuses entirely on raw output. Strength, speed, and regeneration spike to monstrous levels, allowing feats bordering on the absurd.
-
-This power burns Vitae at an extreme rate. Extended combat causes rapid degradation—muscle failure, slowed regeneration, and eventual paralysis. Strigoi must end fights quickly or suffer total shutdown.
-
-They overpower anything.  
-Briefly.
-
----
-
-### Moroi — *True Immortals*
-**Quirk:** Superior Longevity & Resistance  
-**Critical Drawback:** Weak Burst Capability
-
-Moroi blood emphasizes permanence. They resist frenzy, mental attacks, and decay. Their regeneration is steady, reliable, and difficult to interrupt.
-
-However, they lack explosive output. Moroi cannot reach the peak speed, strength, or dominance of other bloodlines in short engagements. In fast, high-intensity combat, they are consistently outpaced.
-
-They survive everything.  
-They overwhelm nothing.
+Malkavians are infamous among vampires as hunters of their own kind, so feared that many domains enforce immediate execution upon discovery. Their bloodline draws little sustenance from human prey; partial feeding is nearly worthless, forcing them to drain victims completely and often consume the body itself to survive, which naturally makes them feel ridiculously unhappy due to how 'beneath' such thing is for them. This limitation drove a brutal adaptation, however. Malkavians can drain other vampires as if they were humans, tearing stolen Vitae from vampiric blood with unnatural efficiency as well as easily overpower them once they figure out which bloodline they belong to. The cost of this predation is the fact that they lose any form of fear, hesitation or ability to be mind controlled, adaptations that make them beasts at dealing with other vampires, but makes them extremely vulnerable to stupid choices.

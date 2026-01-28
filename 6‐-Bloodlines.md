@@ -91,102 +91,92 @@ All vampires descend from the same primordial source, but bloodlines diverged as
 
 ## Notable Vampire Bloodlines
 
-### Indail — *Primordial Purists*  
-**Exalted Trait:** Lineage Purity  
-**Critical Weakness:** Absolute Sanctity Vulnerability
+### Indail — *Primordial Strain*
+**Quirk:** Balanced Vampirism  
+**Critical Drawback:** Absolute Sanctity Reaction
 
-Indail blood remains closest to the original Vampire, retaining a near-balanced expression of vampiric traits without heavy specialization.
+Indail blood remains closest to the original Vampire. They possess no extreme specialization, but maintain high-tier strength, speed, regeneration, and predatory instinct across the board.
 
-This grants consistent superiority across all metrics—strength, speed, perception, and resilience—without excelling overwhelmingly in any single domain. Indail do not instinctively fear sunlight and may move beneath it as long as their Vitae endures, though they cannot actively manifest vampiric powers while exposed.
+They do not instinctively fear sunlight and may remain active beneath it briefly, though regeneration and special abilities are suppressed while exposed.
 
-Their purity is also their undoing. Anything holy—symbols, consecrated ground, blessed weapons, or silver—immediately exposes an Indail’s presence, igniting their flesh in white fire and triggering a berserk survival response. There is no mitigation, resistance, or adaptation.
+Their flaw is catastrophic: **any holy influence**—blessed weapons, sanctified ground, sacred symbols, or silver—triggers immediate combustion of their Vitae. The reaction is violent, unmistakable, and uncontrollable.
 
-Indail are hunted relentlessly by other vampires, especially those driven mad by **Lunar Lunatism**, who believe consuming Indail blood will restore what they lost.
-
----
-
-### Ventrue — *Dominion Specialists*  
-**Exalted Trait:** Mental Control  
-**Critical Weakness:** Physical Fragility
-
-Ventrue blood adapted to hunting intelligent prey within structured societies, where violence drew attention and secrecy meant survival.
-
-Their minds sharpened while their bodies weakened. Ventrue can dominate thought, suppress will, implant compulsions, and end conflicts without spilling blood. Against populations, institutions, or individuals who hesitate, they are devastating.
-
-However, their bodies are frail by vampiric standards. Regeneration is slow, endurance is limited, and prolonged physical combat is lethal to them. Once domination fails—or against targets with unwavering resolve—Ventrue crumble quickly.
+Indail are adaptable fighters.  
+They are glass cannons against the sacred.
 
 ---
 
-### Tremere — *Hematophagic Alchemists*  
-**Exalted Trait:** Adaptive Feeding & Blood Sorcery  
-**Critical Weakness:** Escalating Addiction
+### Ventrue — *Dominion Lineage*
+**Quirk:** Absolute Mental Domination  
+**Critical Drawback:** Severely Reduced Regeneration
 
-Tremere blood evolved where human prey was scarce, forcing vampires to extract sustenance and power from any living or semi-living source.
+Ventrue bloodline vampires specialize in mental supremacy. Their domination can override will, induce paralysis, implant commands, or shatter resistance with eye contact alone.
 
-They can metabolize Vitae from animals, monsters, other undead, tainted blood, and even residual life force. This flexibility birthed blood sorcery—ritual manipulation of Vitae itself.
+This mental perfection crippled their physical recovery. Ventrue regenerate slowly, cannot rapidly recover from severe trauma, and are vulnerable to attrition. Injuries that other vampires shrug off can be fatal if not disengaged from combat.
 
-But blood no longer satisfies them. It stimulates.
-
-Each feeding increases craving rather than sating it, rapidly eroding restraint. Hunger spirals, judgment collapses, and addiction exposes them socially and behaviorally. Tremere are also acutely pyrophobic; fire induces panic responses and causes disproportionate damage.
+They end fights instantly—or lose them slowly.
 
 ---
 
-### Nosferatu — *Endurance Mutants*  
-**Exalted Trait:** Physical Resilience  
-**Critical Weakness:** Total Infiltration Failure
+### Tremere — *Blood Sorcerers*
+**Quirk:** Blood Manipulation & Techniques  
+**Critical Drawback:** Extreme Fire Vulnerability
 
-Nosferatu blood formed under relentless persecution, where survival depended on enduring damage rather than avoiding it.
+Tremere blood mutated toward internal control of Vitae. They can weaponize their own blood, manipulate foreign Vitae, and perform vampiric techniques resembling sorcery—constructs, bindings, or forced transformations.
 
-Their bodies function through injuries that would destroy other vampires. Limbs remain usable while shattered, organs continue working when pierced, and they can repeatedly generate Silvermists to extinguish light sources.
+Their blood is chemically unstable. **Fire interacts explosively** with Tremere Vitae, bypassing regeneration entirely. Even minor burns can cascade into total bodily failure.
 
-This endurance came at the cost of subtlety. Nosferatu cannot mask their nature—appearance, scent, and presence are unmistakably vampiric. They suffer extreme vulnerability to sunlight and strong artificial light, burning almost instantly upon exposure.
-
----
-
-### Malkavian — *Predatory Aberrants*  
-**Exalted Trait:** Anti-Vampire Instinct  
-**Critical Weakness:** Compulsive Violence
-
-Malkavian blood evolved through internal predation—vampires who hunted their own kind until the curse adapted to support it.
-
-They possess an instinctive awareness of vampiric presence, intent, and weakness, allowing them to stalk and ambush undead prey with terrifying precision. Silver does not harm them, and sunlight can be endured briefly.
-
-Human blood sustains them poorly. Feeding provides minimal relief.
-
-Their true flaw is compulsion. Malkavians crave not just blood, but the act of killing itself. Prolonged restraint leads to agitation, recklessness, and eventual loss of control—even when fully fed.
+They dominate the battlefield—  
+Until flame appears.
 
 ---
 
-### Strigoi — *Feral Apex*  
-**Exalted Trait:** Raw Physical Power  
-**Critical Weakness:** Loss of Higher Cognition
+### Nosferatu — *Fortress Flesh*
+**Quirk:** Near-Unstoppable Physical Endurance  
+**Critical Drawback:** Total Stealth Failure
 
-Strigoi blood adapted to environments where prey was plentiful but dangerous—battlefields, wastelands, monster-infested zones.
+Nosferatu blood reinforces structure above all else. Bones, organs, and muscles remain functional despite catastrophic damage. Dismemberment, impalement, or crushed organs rarely stop them immediately.
 
-They possess immense strength, speed, and regenerative capacity, capable of overwhelming almost any opponent in direct combat.
+The mutation destroyed their ability to mask vampirism. Their bodies are visibly inhuman, their presence oppressive, their scent unmistakable. **They cannot ambush, infiltrate, or disengage unnoticed.**
 
-However, higher cognition atrophied. Language, planning, deception, and restraint are minimal. Strigoi cannot pass as human, cannot cooperate long-term, and cannot resist baiting or traps.
-
----
-
-### Lamian — *Social Parasites*  
-**Exalted Trait:** Emotional & Social Feeding  
-**Critical Weakness:** Dependence on Proximity
-
-Lamia blood evolved within dense populations where killing prey risked exposure.
-
-They feed partially through emotional intimacy, prolonged proximity, obsession, and attachment. Blood consumption is reduced but not eliminated. They excel at blending in, forming networks, and surviving indefinitely within societies.
-
-Separated from social environments, their Vitae collapses rapidly. Isolation causes starvation even when blood is available. Lamia forced into solitude become weak, erratic, and suicidal.
+They cannot be dropped easily.  
+They cannot escape cleanly.
 
 ---
 
-### Moroi — *Ascetic Immortals*  
-**Exalted Trait:** Longevity & Stability  
-**Critical Weakness:** Severe Power Ceiling
+### Malkavian — *Killer Instinct Strain*
+**Quirk:** Extreme Reflexes & Perceptual Speed  
+**Critical Drawback:** Mandatory Frenzy Threshold
 
-Moroi blood adapted for survival through time rather than conflict.
+Malkavian blood enhances predatory instinct to an extreme degree. Their reaction speed, spatial awareness, and combat intuition exceed all other bloodlines.
 
-They age slowly even by vampiric standards, resist frenzy, and retain memory, identity, and restraint across centuries. Hunger is muted and predictable.
+This comes at the cost of control. Once blood is spilled or combat escalates, Malkavians **inevitably enter frenzy**, losing strategic restraint. They cannot retreat cleanly or disengage once committed.
 
-In exchange, Moroi cannot reach extreme expressions of vampiric power. Strength, speed, domination, and sorcery all plateau early. In direct conflict with specialized bloodlines, they are outmatched.
+They strike first.  
+They must finish it.
+
+---
+
+### Strigoi — *Overdrive Beasts*
+**Quirk:** Overwhelming Physical Power  
+**Critical Drawback:** Rapid Metabolic Collapse
+
+Strigoi blood focuses entirely on raw output. Strength, speed, and regeneration spike to monstrous levels, allowing feats bordering on the absurd.
+
+This power burns Vitae at an extreme rate. Extended combat causes rapid degradation—muscle failure, slowed regeneration, and eventual paralysis. Strigoi must end fights quickly or suffer total shutdown.
+
+They overpower anything.  
+Briefly.
+
+---
+
+### Moroi — *True Immortals*
+**Quirk:** Superior Longevity & Resistance  
+**Critical Drawback:** Weak Burst Capability
+
+Moroi blood emphasizes permanence. They resist frenzy, mental attacks, and decay. Their regeneration is steady, reliable, and difficult to interrupt.
+
+However, they lack explosive output. Moroi cannot reach the peak speed, strength, or dominance of other bloodlines in short engagements. In fast, high-intensity combat, they are consistently outpaced.
+
+They survive everything.  
+They overwhelm nothing.

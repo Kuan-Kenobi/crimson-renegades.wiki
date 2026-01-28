@@ -93,28 +93,52 @@ All vampires descend from the same primordial source, but bloodlines diverged as
 
 ## Indail 
 
-Indail vampires carry blood that has never thinned. Regardless of age, they strike harder, move faster, and endure more than they should, consistently appearing one step above their true place within vampiric hierarchies. They can walk beneath the sun without immediate harm, though their vampiric abilities lie dormant while exposed, allowing them to move among humans in daylight with an unsettling ease. Their masquerade rivals even that of the Ventrue, though Indail often exhibit subtle discomfort beneath the sun’s gaze, as if something ancient recoils from being observed. This supremacy bears a singular flaw: holiness does not wound Indail—it ignites them. Blessed silver, sacred ground, or genuine divine presence sets their blood alight in silvery flame, driving them either to flee in desperation or fall into a berserking state focused solely on destroying the source of the divine.
+Indail vampires carry blood that is told to be directly descendant of the Progenitor's own. Regardless of age and experience, they strike harder, move faster, and endure more than they should, consistently appearing one step above their true place within vampiric hierarchies. When fed, they can walk beneath the sun without immediate harm, though their vampiric abilities lie dormant while exposed, allowing them to move among humans in daylight with an unsettling ease. 
+
+Their "masquerade" ability rivals even that of the Ventrue, though Indail often exhibit subtle discomfort beneath the sun's gaze, as if something ancient recoils from being observed. 
+
+This supremacy bears a singular flaw: holiness does not wound Indail, it openly ignites them. 
+
+Blessed silver, sacred ground, or genuine divine presence sets their blood alight in silvery flame depending on the intensity and depth of it, driving them either to flee in horror, or fall into a berserking state focused solely on destroying the source of the divine.
 
 ---
 
 ### Ventrue 
 
-Ventrue vampires dominate through presence alone. Their gaze can still bodies, crush resistance, or bend weaker beings into obedience, often ending confrontations without bloodshed. Of all bloodlines, they are the most adept at social manipulation and psychological control, blending seamlessly into human society. Their masquerade is so refined that even daylight causes little distress, merely suppressing their vampiric abilities rather than harming them. This mastery comes at a physical cost. Ventrue bodies heal slowly, and wounds—especially those inflicted by silver—linger and fester. If their authority fails or a conflict devolves into chaotic, physical violence, they are far more fragile than their bearing suggests.
+Ventrue vampires dominate through presence alone. Their gaze can still bodies, crush resistance, or bend weaker beings into obedience, often ending confrontations without bloodshed. Of all bloodlines, they are the most adept at social manipulation and psychological control, blending seamlessly into human society. 
+
+Their "masquerade" ability is so refined that even daylight causes little distress, merely suppressing their vampiric abilities rather than harming them. 
+
+This mastery comes at a physical cost. Ventrue bloodline's regenerative factor is far below an average vampire's own, so any wounds (especially those inflicted by silver) linger and fester, and require the same amount of care a normal human would need to deal with them. Bleeding will exhaust them of Vitae fairly fast if not dealt with.
 
 ---
 
 ### Tremere 
 
-Tremere vampires are defined by their ability to feed on nearly anything that lives. Human blood, animal blood, monster ichor, and even corrupted or stagnant vitae can be consumed and refined into usable power, allowing them to survive where other vampires would starve. Through this versatility, their blood becomes thick and volatile, answering their will and forming weapons, bindings, and unnatural techniques that resemble sorcery more than instinct. This refinement carries a severe flaw: Tremere blood behaves like oil. Fire clings to them, spreads rapidly, and resists extinguishing. Worse still, burns do not regenerate—charred flesh lingers for weeks, months, or longer, making fire not only devastating in battle but a lasting mark of defeat.
+Tremere vampires are defined by their ability to feed on nearly anything that lives. Human blood, animal blood, monster ichor, and even corrupted or stagnant vitae can be consumed and refined into usable power, allowing them to survive where other vampires would starve. They're quite famous and lavish consumers of "blood wine", something repugnant for other vampires due to the lack of 'living' Vitae to be extracted from it, but a delicacy for this bloodline.
+
+Through this versatility, their blood becomes thick and volatile, answering their will and forming weapons, bindings, and unnatural techniques that resemble sorcery. 
+
+This refinement carries a severe flaw: Tremere blood behaves like napalm oil. Making even the fire of a candle cling to them, spreads rapidly, and resist extinguishing. Worse still, burns do not regenerate, resulting in any charred flesh to linger for weeks, months, or longer, making fire not only devastating in battle but a lasting mark of defeat.
 
 ---
 
 ### Nosferatu 
 
-Nosferatu bloodlines are built to endure punishment that would destroy other vampires outright. Their flesh continues to function while charred, pierced, or shattered, allowing them to advance through injury and fire with terrifying persistence, even resisting dismemberment with disturbing ease. Their use of Vitae is exceptionally efficient, sustaining regeneration at minimal cost. Holy weapons still harm them, but require sustained effort to finish the job. This resilience comes at the cost of subtlety. Nosferatu cannot conceal their inhuman nature; pallid skin, glowing red eyes, and warped features mark them unmistakably as monsters. They are forced into isolation or nocturnal existence, as sunlight—natural or artificial—is instantly fatal to them.
+The most prominent form of a bloodline, due to how infectious they are by nature, and the main reason why humans see vampires as 'kill on sight'. Nosferatu bloodlines are built to endure punishment that would destroy other vampires outright. Their flesh continues to function and regenerate even while charred, pierced, or shattered, allowing them to advance through injury and fire with terrifying persistence, even resisting dismemberment with disturbing ease or reattaching limbs for no cost. Their use of Vitae is exceptionally efficient.
+
+However, this resilience comes at the cost of subtlety. Nosferatu cannot conceal their inhuman nature; pallid skin, glowing eyes, and warped features mark them unmistakably as creatures of the night, and on top of that, the moment their fangs sink on a prey, they will be 'infected' by vampirism, something other bloodlines have more control over is akin to spreading a disease for Nosferatu bloodlines.
+
+Holy weapons still harm them and significantly hinder their regenerative factor, but require sustained effort to finish the job. Their one true weakness is sunlight, be it artificial or natural. It will immediately disintegrate their flesh all the way to the bone and prevent said part from regenerating until the next night's eve.
+
+Obviously, it limits them to an exclusively nocturnal lifestyle.
 
 ---
 
 ### Malkavian 
 
-Malkavians are infamous among vampires as hunters of their own kind, feared to the point that many domains enforce immediate execution upon discovery. Their bloodline draws little sustenance from human prey; partial feeding is nearly worthless, forcing them to drain victims completely and often consume the body itself to survive. This limitation drove a brutal adaptation. Malkavians can drain other vampires as easily as humans, tearing stolen Vitae from vampiric blood with unnatural efficiency and overpowering them once their bloodline is identified. The cost of this predation is absolute: Malkavians cannot be controlled through fear or mental domination and lack the restraint such mechanisms impose, leaving them dangerously vulnerable to reckless engagement and fatal misjudgment when facing organized or prepared opposition.
+Malkavians are infamous among vampires as hunters of their own kind, feared to the point that many domains enforce immediate execution upon discovery. Their bloodline draws little sustenance from human prey; partial feeding is nearly worthless, forcing them to drain victims completely and often consume the body itself to survive. 
+
+This limitation drove a brutal adaptation. Malkavians can drain other vampires as easily as humans, tearing stolen Vitae from vampiric blood with unnatural efficiency and overpowering them once their bloodline is identified. 
+
+The cost of this predation is absolute: Malkavians cannot be controlled through fear or mental domination and lack the restraint such mechanisms impose, leaving them dangerously vulnerable to reckless engagement and fatal misjudgment when facing organized or prepared opposition.

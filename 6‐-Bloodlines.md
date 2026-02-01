@@ -91,7 +91,7 @@ All vampires descend from the same primordial source, but bloodlines diverged as
 
 ## Notable Vampire Bloodlines
 
-## Indail 
+### Indail 
 
 Indail vampires carry blood that is told to be directly descendant of the Progenitor's own. Regardless of age and experience, they strike harder, move faster, and endure more than they should, consistently appearing one step above their true place within vampiric hierarchies. When fed, they can walk beneath the sun without immediate harm, though their vampiric abilities lie dormant while exposed, allowing them to move among humans in daylight with an unsettling ease. 
 

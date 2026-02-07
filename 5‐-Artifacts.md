@@ -35,11 +35,15 @@ E.G.O. must not be confused with **EGO (Effloresced Gestalt Origin)**, which is 
 
 ## Known E.G.O.s so far
 ---
-### E.G.O. Weapon — Mimicry
+### E.G.O. Weapon — Prototype Mimicry
 
-**Mimicry** is the earliest confirmed E.G.O. weapon created through deliberate human experimentation. It was developed in Balstian territory during the Great World War, following the discovery that Abnormalities could be forcibly stabilized and reshaped into deployable armaments. The lack of understanding regarding synchronization and corrosion led to catastrophic trials, ultimately resulting in the prohibition of E.G.O. research.
+**Prototype Mimicry** is recognized as the earliest E.G.O. weapon created through deliberate human experimentation. It was developed in Balstian territory during the Great World War, after Abnormalities were discovered to be forcibly stabilizable and reshaped into weapons. Due to a complete lack of understanding regarding synchronization and corrosion, the project collapsed into catastrophe. This version of Mimicry was subsequently deployed in its corroded state as a weapon of mass destruction, with distorted entities released directly into enemy territory.
 
-Derived from a predatory humanoid Abnormality, Mimicry manifests as a semi-organic close-combat weapon. While equipped, it remains biologically active and interfaces directly with the wielder’s nervous system, continuously adapting its structure to applied force and combat behavior.
+This practice was ultimately halted by the **Netherbane**, who confronted and destroyed the corroded being wielded as Mimicry’s vessel. Following its recovery, the weapon was subjected to prolonged containment and ritual intervention by the **Van Helsing**. Through coordinated rites performed by the **Lumina** and **Noctis**, Mimicry’s gestalt was forcibly stabilized, suppressing its autonomous predatory drive, and then locked away into the Belmont's vaults.
+
+Among supernatural slayers, Mimicry is widely believed to only accept redheaded wielders. Originally dismissed as superstition, the belief spread as repeated encounters showed non-redheaded handlers being killed or corroded mid-fight, while successful use consistently required extreme physical strength, unyielding will, and a body capable of enduring constant blood loss—traits most commonly associated with the Belmont lineage, turning red hair into the weapon’s most persistent legend.
+
+Mimicry is derived from the predatory humanoid Abnormality designated **"Nothing There."**
 
 **Strengths**
 - Organic targets dealt a deathblow with sufficient force and/or fury are disintegrated to a mist of raw vitae.

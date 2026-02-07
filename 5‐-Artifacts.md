@@ -21,7 +21,7 @@ A rune-etched tome that continuously rewrites itself when its pages are marked w
 
 ---
 
-## E.G.O.
+# E.G.O.
 
 **E.G.O. (Extracted Gestalt Override)** refers to a class of artifact equipment derived from Abnormalities or severely distorted psychological entities. Unlike manifestations of the self, E.G.O. exists as physical gear—most commonly weapons or armor—and must be wielded directly. Its function depends on sustained mental synchronization between the user and the embedded gestalt.
 
@@ -33,21 +33,30 @@ E.G.O. must not be confused with **EGO (Effloresced Gestalt Origin)**, which is 
 
 ---
 
-## Known E.G.O.s
-
+## Known E.G.O.s so far
+---
 ### E.G.O. Weapon — Mimicry
 
-**Mimicry** is recognized as the first E.G.O. weapon successfully produced through human experimentation. It was developed in Balstian territory during the Great World War, following the discovery that Abnormalities could be partially stabilized and shaped into functional equipment. At the time, the principles of synchronization and corrosion were poorly understood, resulting in catastrophic testing failures. Due to repeated distortion incidents, E.G.O. research was declared forbidden, and most records were sealed or destroyed.
+**Mimicry** is the earliest confirmed E.G.O. weapon created through deliberate human experimentation. It was developed in Balstian territory during the Great World War, following the discovery that Abnormalities could be forcibly stabilized and reshaped into deployable armaments. The lack of understanding regarding synchronization and corrosion led to catastrophic trials, ultimately resulting in the prohibition of E.G.O. research.
 
-Mimicry is derived from a predatory humanoid Abnormality and exists as a biological weapon that actively responds to combat stimuli. Its structure adapts in real time to the wielder’s intent and force output.
+Derived from a predatory humanoid Abnormality, Mimicry manifests as a semi-organic close-combat weapon. While equipped, it remains biologically active and interfaces directly with the wielder’s nervous system, continuously adapting its structure to applied force and combat behavior.
 
-**Strengths:**  
-When sufficient force is applied, any target struck by Mimicry is violently disintegrated into a fine red particulate matter. This byproduct is absorbed by the weapon, increasing its mass, density, and striking power. Sustained combat causes a compounding effect, allowing Mimicry to escalate rapidly in lethality.
+**Strengths**
+- Organic targets dealt a deathblow with sufficient force and/or fury are disintegrated to a mist of raw vitae.
+- Any lingering or struck vitae is absorbed by the weapon upon impact, increasing its lethality exponentially and also healing the user considerably.
+- Unbreakable, and impervious to powers that interface, influence or manipulate blood. 
+- Weapon can shapeshift into different forms (Default form is of a Greatsword of bones, flesh and eyes).
 
-**Drawbacks:**  
-Mimicry continuously drains blood from its wielder to sustain its adaptive processes. Extended use leads to rapid blood loss, physical exhaustion, and circulatory failure if not compensated. The weapon does not distinguish between excess and necessity, drawing blood regardless of the user’s condition.
+**Drawbacks**
+- Continuous blood extraction from the wielder is required to sustain weapon activity. Blood loss is constant and accelerates during prolonged deployment.
+- Causes rapid physical exhaustion and circulatory strain without external compensation.
+- Weapon behavior becomes increasingly aggressive over extended use.
 
-**Corrosion Effect:**  
-If synchronization collapses, Mimicry ceases to function as equipment and instead consumes the wielder entirely. The resulting distortion produces a hostile entity indistinguishable from the originating Abnormality.
+**Corrosion Effects**
+- Embedded gestalt overrides the wielder’s identity entirely; wielder is consumed, resulting in a hostile distorted entity obsessed with copying humanity with zero understand of it.
+- Users who are resistant to corrosion, or compatible, can be reverted by wearing another person's flesh like a shell.
 
-Only individuals of the **Belmont** bloodline have demonstrated the capacity to wield Mimicry without immediate corrosion. The current wielder is **Alaise Belmont**, the Color Fixer known as the **Red Mist**.
+**Requirements**
+- Compatibility restricted to members of the **Belmont** bloodline. Requires exceptional physiological resilience and psychological stability.
+- Current confirmed wielder: **Alaise Belmont**, Color Fixer **Red Mist**.
+---

@@ -1,144 +1,107 @@
 # Bloodlines
 
-**Bloodlines** are inherited continuities—families, clans, dynasties, or deliberately engineered successions—that preserve a **function, capacity, or obligation** across generations. They persist through blood, doctrine, ritual conditioning, enforced tradition, and cultural pressure. A bloodline is not defined by genetics alone, but by **unchanging intent**.
+A **bloodline** is a lineage, whether a family, clan, dynasty, or deliberately engineered succession, that preserves a function, capacity, or obligation across generations. Blood is only part of it. Doctrine, ritual conditioning, enforced tradition, and cultural pressure keep the line intact. What defines a bloodline is its **unchanging purpose**.
 
-In an era where mana, spellcraft, and formal magic have largely vanished, bloodlines act as **living records** of lost power. Techniques survive without theory, instincts without explanation, taboos without remembered origin. Many bloodlines endure not by evolving with the world, but by **resisting it**, enforcing their role with rigid, often brutal consistency.
-
----
-
-## Famous Bloodlines of the World
-
-Some bloodlines are known globally—spoken of in scripture, history, or whispered rumor. They are remembered for shaping wars, stabilizing nations, collapsing empires, or repeatedly surviving events that should have erased them. Whether still active or reduced to fragments, their names carry weight long after their origins are forgotten.
+Now that mana, spellcraft, and formal magic have largely vanished, bloodlines serve as living records of lost power. Techniques survive without the theory behind them, instincts without explanation, taboos without a remembered origin. Many bloodlines endure by resisting the modern world rather than adapting to it, and they enforce their roles with rigid, often brutal consistency.
 
 ---
 
-# The Netherbane Bloodlines
+## Famous Bloodlines
 
-The **Netherbane** are not an organization, but a convergence of purpose. Long before adventuring guilds, mage orders, or Color Fixers existed, these bloodlines stood between humanity and threats that were never meant to be fought—demons, undead, profane entities, and existential predators.
+Some bloodlines are known worldwide, spoken of in scripture, history, or rumor. They are remembered for shaping wars, stabilizing nations, toppling empires, or surviving events that should have erased them. Whether still active or reduced to fragments, their names carry weight long after their origins are forgotten.
 
-They embody humanity’s first refusal to accept annihilation under **Thuvil’s doctrine of unrestrained destruction**. Where magic failed or vanished, obsession, inheritance, and sacrifice endured.
+---
 
-Netherbane bloodlines are divided into three ideological paths.
+# The Netherbane
+
+The Netherbane are not an organization. They are a convergence of purpose. Long before adventuring guilds, mage orders, or Color Fixers existed, these bloodlines stood between humanity and threats never meant to be fought: demons, undead, profane entities, and existential predators.
+
+They are humanity's first refusal to accept annihilation under **Thuvil's doctrine of unrestrained destruction**. Where magic failed or vanished, inheritance, obsession, and sacrifice endured.
+
+The Netherbane follow three ideological paths.
 
 ---
 
 ## I. Divine Crusaders
 
-**Divine Crusaders** wield divinity indirectly. They do not channel faith through their bodies; instead, they rely on **sanctioned relics, consecrated rites, divine instruments, and institutional authority**.
+Crusaders wield divinity indirectly. They do not channel faith through their own bodies. They rely on **sanctioned relics, consecrated rites, divine instruments, and institutional authority**. Because their power is anchored in objects, doctrine, and recognition rather than personal aptitude, it survives in a post-magic world. They are the most visible and socially accepted demon slayers, especially within organized religion.
 
-Their power survives in a post-magic world because it is **externalized**—anchored in objects, doctrine, and recognition rather than personal aptitude. As a result, they are the most visible and socially accepted demon slayers, particularly among organized religions.
+A Crusader who fails may be absolved. A Crusader who turns heretic will not be.
 
-Notable Crusader Bloodlines
+### Notable Crusader Bloodlines
 
-- **Belmont** — *Relic Bearers*  
-  The Belmonts do not interpret faith—they **carry it**. Their legacy lies in wielding ancient sanctified weapons that reject unworthy hands outright. Generations of ritual conditioning and physical adaptation allow them to survive relics that would cripple or kill others. They function as executioners and frontline combatants, often serving as the decisive force behind Van Helsing operations.
+- **Belmont, the Relic Bearers.** The Belmonts do not interpret faith. They carry it. Their legacy is the wielding of ancient sanctified weapons that reject unworthy hands outright. Generations of ritual conditioning and physical adaptation let them survive relics that would cripple or kill anyone else. They serve as executioners and frontline combatants, often the deciding force behind a Van Helsing operation.
 
-- **Van Helsing** — *Doctrine Keepers*  
-  The Van Helsings are archivists of the unnatural. Their power comes from hoarded knowledge: forbidden bestiaries, layered exorcism protocols, alchemical countermeasures, and case histories spanning centuries. Every hunt is approached as a problem to be solved, never a duel to be improvised. The Inquisition was founded by their lineage, and they traditionally operate in tandem with Belmonts—strategy paired with sanctioned violence.
+- **Van Helsing, the Doctrine Keepers.** The Van Helsings are archivists of the unnatural. Their power is hoarded knowledge: forbidden bestiaries, layered exorcism protocols, alchemical countermeasures, and centuries of case histories. Every hunt is treated as a problem to solve, never a duel to improvise. Their lineage founded the Inquisition, and they traditionally work alongside the Belmonts, pairing strategy with sanctioned violence.
 
-- **Lumina** — *Celestial Lineage*  
-  The Lumina are born in alignment with celestial law. Some manifest overt angelic traits; others simply exist in perfect doctrinal harmony with the divine. They do not rely on tools or study—only **judgment**. Their presence suppresses lesser evils, and their exorcisms function as verdicts rather than battles. Many religious authorities and stabilizing political figures trace descent to Lumina stock. They are historically opposed to the Noctis lineage by nature rather than ideology.
-
-Failure among Crusaders may be absolved.  
-Heresy is not.
+- **Lumina, the Celestial Lineage.** The Lumina are born in alignment with celestial law. Some show overt angelic traits, while others simply exist in perfect doctrinal harmony with the divine. They need neither tools nor study, only judgment. Their presence suppresses lesser evils, and their exorcisms play out as verdicts rather than battles. Many religious authorities and stabilizing political figures trace their descent to Lumina stock. They are opposed to the Noctis by nature rather than ideology.
 
 ---
 
 ## II. Demonlike Humans
 
-**Demonlike** bloodlines abandon the premise of remaining human. Through selective breeding, forced conditioning, inherited corruption, or deliberate mutation, they reshape themselves to **mirror the things they hunt**.
+These bloodlines give up on remaining fully human. Through selective breeding, forced conditioning, inherited corruption, or deliberate mutation, they reshape themselves to mirror what they hunt. They endure because they depend not on magic but on what flesh, mind, and instinct can be made to withstand.
 
-They endure because they do not depend on magic—only on what flesh, mind, and instinct can be made to endure.
+They are the most effective demon killers. They also tend to pay for it with their sanity.
 
-Notable Demonlike Bloodlines
+### Notable Demonlike Bloodlines
 
-- **Nanaya** — *Predatory Humans*  
-  A bloodline forged through ruthless selective breeding and internal culling, the Nanaya are put through lethal trials in early life where survival itself is the filter. Those deemed viable have their memories erased and are released into society as ordinary individuals, unaware of what they are. Their bodies retain abnormal spatial awareness, anatomical intuition, and a dormant killing instinct that activates automatically in the presence of the inhuman. Only elders are recognized as true members of the bloodline; those who realize their nature are reclaimed, confined to the clan, and deliberately shaped into weapons rather than left as accidental threats.
+- **Nanaya, the Predatory Humans.** Through ruthless selective breeding and internal culling, the Nanaya put their young through lethal early trials where survival is the only filter. Those who pass have their memories erased and are released into society as ordinary people, unaware of what they are. They keep abnormal spatial awareness, anatomical intuition, and a dormant killing instinct that triggers automatically in the presence of the inhuman. Only the elders count as true members of the clan. Anyone who realizes their nature is reclaimed, confined, and shaped into a weapon rather than left as an accidental threat.
 
-- **Kouga** — *Cursed Eyes*  
-  The Kouga carry a dormant demonic curse bound to their senses. When subjected to extreme trauma or emotional rupture, the curse awakens through their eyes, granting heightened perception, predictive awareness, and adaptive combat insight. Each awakening sharpens effectiveness while eroding emotional stability and human attachment. Deeper trauma yields greater power, sometimes burning the curse out entirely by destroying the bearer’s sight. Kouga are often feared specialists—or complete pariahs.
+- **Kouga, the Cursed Eyes.** The Kouga carry a dormant demonic curse bound to their senses. Extreme trauma or emotional rupture awakens it through the eyes, granting heightened perception, predictive awareness, and adaptive combat insight. Each awakening sharpens the bearer while eroding emotional stability and human attachment. Deeper trauma brings greater power, and sometimes the curse burns out entirely by destroying the bearer's sight. Kouga are either feared specialists or complete pariahs.
 
-- **Noctis** — *Abyssal Blood*  
-  Noctis is not a family, but a dispersed lineage tracing back to humans altered by demonic union or abyssal corruption. Descendants manifest partial infernal traits—immense combat potential, regenerative resilience, and instinctive control over abyssal force—without shared names or allegiance. Noctis serves as the ancestral root of countless half-blooded demon hunters and monsters alike, many unaware of what truly flows in their veins.
-
-They are the most effective killers of demons.  
-They are rarely sane.
+- **Noctis, the Abyssal Blood.** Noctis is not a family but a scattered lineage descended from humans altered by demonic union or abyssal corruption. Descendants show partial infernal traits, including immense combat potential, regenerative resilience, and instinctive control over abyssal force, with no shared name or allegiance. Noctis is the ancestral root of countless half-blooded demon hunters and monsters alike, many of whom have no idea what runs in their veins.
 
 ---
 
 ## III. Pactfiends
 
-**Pactfiends** engage heresy without surrender. These bloodlines exploit infernal systems through **contracts, bindings, and metaphysical leverage**, never worship. Their survival depends on absolute control of the self.
+Pactfiends engage in heresy without surrendering to it. They exploit infernal systems through **contracts, bindings, and metaphysical leverage**, and never through worship. Their survival depends on absolute control of the self.
 
-Notable Pactfiend Bloodlines
+### Notable Pactfiend Bloodlines
 
-- **Attano** — *Marked by the Outsider*  
-  The Attano inherit power through marks bestowed by an external, unknowable entity. These marks grant reality distortion, supernatural mobility, and heightened lethality—always at a cost. Each generation inherits not only power, but sustained **attention**. They are never unobserved.
+- **Attano, Marked by the Outsider.** The Attano inherit power through marks granted by an external, unknowable entity. The marks bring reality distortion, supernatural mobility, and heightened lethality, always at a cost. Each generation inherits both the power and the sustained **attention** that comes with it. An Attano is never unobserved.
 
-- **Morrigan** — *Infernal Jurists*  
-  The Morrigan bind demons through layered contracts, sigils, and ritual law. Every pact is written, witnessed, and enforceable. Demons fear breaking Morrigan agreements more than facing exorcists. *They weaponize rules.*
+- **Morrigan, the Infernal Jurists.** The Morrigan bind demons through layered contracts, sigils, and ritual law. Every pact is written, witnessed, and enforceable, and demons fear breaking a Morrigan agreement more than they fear an exorcist. Their weapon is the rules themselves.
 
-- **Sawyer** — *Thanatic Bound*  
-  The Sawyer bloodline did not bargain with demons, but with Death itself—an entity known in heretical tradition as **Necra**, the Undermaiden. Once a guide of the dead, she now presides over passage in a world where Heaven and Hell have collapsed. The Sawyers inherit an unstable bond to this force, granting authority over the dead while corroding sanity. Long eras without demons left the lineage dormant, but they remain natural enemies of the undead—and the most volatile of all Pactfiends.
+- **Sawyer, the Thanatic Bound.** The Sawyers never bargained with demons. They bargained with Death itself, an entity known in heretical tradition as **Necra, the Undermaiden**. Once a guide of the dead, she now presides over passage in a world where Heaven and Hell have collapsed. The Sawyers inherit an unstable bond with her, which grants authority over the dead and corrodes their sanity. Long eras without demons left the line dormant, but the Sawyers remain natural enemies of the undead and the most volatile of all Pactfiends.
 
 ---
 
 # Vampire Bloodlines
 
-All vampires descend from the same primordial source, but bloodlines diverged as vampirism adapted to different environments, prey, and survival pressures. Each bloodline reflects why it changed, what it gained, and what it irreversibly lost in the process.
+All vampires descend from a single primordial source, the **Progenitor**. Over time, vampirism adapted to different environments, prey, and survival pressures, and the bloodlines diverged. Each one reflects why it changed, what it gained, and what it lost for good.
 
 ---
 
 ## Notable Vampire Bloodlines
 
-### Indail 
+### Indail
 
-Indail vampires carry blood that is told to be directly descendant of the Progenitor's own. Regardless of age and experience, they strike harder, move faster, and endure more than they should, consistently appearing one step above their true place within vampiric hierarchies. When fed, they can walk beneath the sun without immediate harm, though their vampiric abilities lie dormant while exposed, allowing them to move among humans in daylight with an unsettling ease. 
+Indail blood is said to descend directly from the Progenitor's own. Regardless of age or experience, an Indail strikes harder, moves faster, and endures more than they should, and consistently ranks a step above their true place in the vampire hierarchy. After feeding, they can walk in sunlight without immediate harm. Their vampiric abilities go dormant while exposed, which lets them move among humans in daylight with unsettling ease. Their masquerade rivals the Ventrue's, though they often show subtle discomfort beneath the sun, as if something ancient recoils from being watched.
 
-Their "masquerade" ability rivals even that of the Ventrue, though Indail often exhibit subtle discomfort beneath the sun's gaze, as if something ancient recoils from being observed. 
+**Weakness:** Holiness does not merely wound the Indail, it ignites them. Blessed silver, sacred ground, or genuine divine presence sets their blood alight in silvery flame, with the intensity depending on the depth of the divine presence. They either flee in horror or fall into a berserk state aimed solely at destroying the source.
 
-This supremacy bears a singular flaw: holiness does not wound Indail, it openly ignites them. 
+### Ventrue
 
-Blessed silver, sacred ground, or genuine divine presence sets their blood alight in silvery flame depending on the intensity and depth of it, driving them either to flee in horror, or fall into a berserking state focused solely on destroying the source of the divine.
+The Ventrue dominate through presence alone. Their gaze can freeze bodies, crush resistance, or bend weaker beings into obedience, often ending a confrontation without bloodshed. They are the most skilled bloodline at social manipulation and psychological control, and they blend seamlessly into human society. Their masquerade is so refined that daylight causes them little distress and only suppresses their abilities rather than harming them.
 
----
+**Weakness:** Their regeneration is far below that of an average vampire. Wounds, especially those from silver, linger and fester, and need the same care a human's would. A Ventrue who keeps bleeding will exhaust their Vitae quickly.
 
-### Ventrue 
+### Tremere
 
-Ventrue vampires dominate through presence alone. Their gaze can still bodies, crush resistance, or bend weaker beings into obedience, often ending confrontations without bloodshed. Of all bloodlines, they are the most adept at social manipulation and psychological control, blending seamlessly into human society. 
+The Tremere can feed on nearly anything alive: human blood, animal blood, monster ichor, even corrupted or stagnant vitae. They refine all of it into usable power, which lets them survive where other vampires would starve. They are famous for their taste in **blood wine**, which other vampires find repugnant because it holds no living Vitae, but which the Tremere treat as a delicacy. Their blood is thick and volatile, answering their will to form weapons, bindings, and techniques that resemble sorcery.
 
-Their "masquerade" ability is so refined that even daylight causes little distress, merely suppressing their vampiric abilities rather than harming them. 
+**Weakness:** Tremere blood behaves like napalm. Even a candle flame clings to them, spreads rapidly, and resists being put out. Burns do not regenerate, so charred flesh can linger for weeks, months, or longer, making fire both devastating in battle and a lasting mark of defeat.
 
-This mastery comes at a physical cost. Ventrue bloodline's regenerative factor is far below an average vampire's own, so any wounds (especially those inflicted by silver) linger and fester, and require the same amount of care a normal human would need to deal with them. Bleeding will exhaust them of Vitae fairly fast if not dealt with.
+### Nosferatu
 
----
+The most common bloodline, and the main reason humans treat vampires as kill-on-sight. Nosferatu are built to endure punishment that would destroy other vampires outright. Their flesh keeps functioning and regenerating even when charred, pierced, or shattered. They push through injury and fire with terrifying persistence, shrug off dismemberment, and reattach limbs at no cost. They also use Vitae with exceptional efficiency.
 
-### Tremere 
+**Weakness:** They cannot hide what they are. Pallid skin, glowing eyes, and warped features mark them as creatures of the night. Their bite also infects every victim with vampirism, an effect other bloodlines can control but the Nosferatu cannot. Holy weapons still harm them and slow their regeneration, though finishing the job takes sustained effort. Their one true weakness is sunlight, natural or artificial, which disintegrates flesh down to the bone and blocks regrowth of that part until the next nightfall. This confines them to a strictly nocturnal life.
 
-Tremere vampires are defined by their ability to feed on nearly anything that lives. Human blood, animal blood, monster ichor, and even corrupted or stagnant vitae can be consumed and refined into usable power, allowing them to survive where other vampires would starve. They're quite famous and lavish consumers of "blood wine", something repugnant for other vampires due to the lack of 'living' Vitae to be extracted from it, but a delicacy for this bloodline.
+### Malkavian
 
-Through this versatility, their blood becomes thick and volatile, answering their will and forming weapons, bindings, and unnatural techniques that resemble sorcery. 
+The Malkavians are feared as hunters of their own kind, so much so that many domains order their immediate execution on discovery. Their bloodline draws almost nothing from human prey. Partial feeding is nearly worthless to them, so they must drain victims completely and often consume the body to survive. That limitation drove a brutal adaptation: Malkavians can drain other vampires as easily as humans, tearing stolen Vitae from vampiric blood with unnatural efficiency and overpowering a target once they identify its bloodline.
 
-This refinement carries a severe flaw: Tremere blood behaves like napalm oil. Making even the fire of a candle cling to them, spreads rapidly, and resist extinguishing. Worse still, burns do not regenerate, resulting in any charred flesh to linger for weeks, months, or longer, making fire not only devastating in battle but a lasting mark of defeat.
-
----
-
-### Nosferatu 
-
-The most prominent form of a bloodline, due to how infectious they are by nature, and the main reason why humans see vampires as 'kill on sight'. Nosferatu bloodlines are built to endure punishment that would destroy other vampires outright. Their flesh continues to function and regenerate even while charred, pierced, or shattered, allowing them to advance through injury and fire with terrifying persistence, even resisting dismemberment with disturbing ease or reattaching limbs for no cost. Their use of Vitae is exceptionally efficient.
-
-However, this resilience comes at the cost of subtlety. Nosferatu cannot conceal their inhuman nature; pallid skin, glowing eyes, and warped features mark them unmistakably as creatures of the night, and on top of that, the moment their fangs sink on a prey, they will be 'infected' by vampirism, something other bloodlines have more control over is akin to spreading a disease for Nosferatu bloodlines.
-
-Holy weapons still harm them and significantly hinder their regenerative factor, but require sustained effort to finish the job. Their one true weakness is sunlight, be it artificial or natural. It will immediately disintegrate their flesh all the way to the bone and prevent said part from regenerating until the next night's eve.
-
-Obviously, it limits them to an exclusively nocturnal lifestyle.
-
----
-
-### Malkavian 
-
-Malkavians are infamous among vampires as hunters of their own kind, feared to the point that many domains enforce immediate execution upon discovery. Their bloodline draws little sustenance from human prey; partial feeding is nearly worthless, forcing them to drain victims completely and often consume the body itself to survive. 
-
-This limitation drove a brutal adaptation. Malkavians can drain other vampires as easily as humans, tearing stolen Vitae from vampiric blood with unnatural efficiency and overpowering them once their bloodline is identified. 
-
-The cost of this predation is absolute: Malkavians cannot be controlled through fear or mental domination and lack the restraint such mechanisms impose, leaving them dangerously vulnerable to reckless engagement and fatal misjudgment when facing organized or prepared opposition.
+**Weakness:** Fear and mental domination have no hold on them, but the same lack of restraint makes them reckless. Against organized or prepared opposition, they are prone to fatal misjudgment.

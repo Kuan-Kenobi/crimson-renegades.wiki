@@ -1,62 +1,55 @@
-# Power Players of Eurelia and Rivervale
-
-A rundown of the groups that shape the city and the continent around it.
-
----
-
 ## The Grand Corporations
 
-Four companies run most of Rivervale's economy. Each is publicly respectable and privately a little too well connected.
+Four companies hold more real power in Rivervale than the city council does. They own the towers in Uptown, the grid that lights the Slums, the debt on half of Downtown, and the networks that every citizen talks, shops, and gets treated through. Governments still hold elections, but the corporations hold the contracts.
+
+None of them are quite villains yet. Each has a clean public face, a charitable foundation, and a pleasant mascot. They are also all moving in the same direction: toward a city where citizenship matters less than a subscription, and where the only law that cannot be bought is the Cipher's.
+
+Together, they could rival the EDF in scale and power. The only thing stopping them is that they do not agree on who should be in charge.
 
 ### Nex-T (NexTech Innovations)
 
-Cybernetics and robotics. Nex-T makes neural interfaces, prosthetics, and wearable augmentation, plus factory automation and security drones. Its products are everywhere in hospitals, boardrooms, and private security, but the best hardware is priced out of reach for most people. Critics point to data privacy and the fact that your arm may technically be their property.
+**Cybernetics, robotics, and AI.** Nex-T sells the future in installments. Its neural interfaces, prosthetics, and wearable augmentation are standard in hospitals, boardrooms, and private security. Its robotics division automates factories and fields security drones that patrol Uptown's streets. Anyone who can afford the premium line is faster, stronger, and sharper than everyone else, and everyone else knows it.
+
+The catch is in the license agreements. Nex-T's hardware phones home, its software updates are mandatory, and the fine print makes it unclear who owns the arm attached to your shoulder. Missed payments have a way of becoming a technical problem.
+
+*Heading toward:* A society split into the augmented and the obsolete, with a corporate AI quietly running the infrastructure in between, and a growing underground of people who want their bodies back.
 
 ### L-Corp (Lambda Corporation)
 
-Energy and anomaly research. L-Corp powers much of the city with clean electricity from proprietary methods that even its own specialists admit they only partly understand. It also runs response teams for hazardous or unexplained incidents. The official line is that this is all residual physics, not magic. Its secrecy is blamed on patent protection, though few people believe that explains all of it.
+**Energy and anomaly research.** L-Corp keeps the lights on. Its proprietary reactors produce clean electricity from methods that even its own scientists describe only as "not fully characterized." Its monitoring networks cover the city's infrastructure, and its rapid response teams are first on the scene when something goes wrong in a way that physics should not allow.
+
+The public story is that this is all residual physics, nothing supernatural. L-Corp's secrecy is blamed on patent protection and regulation. Anyone who has seen a response team seal off a block at 3 a.m. knows there is more to it. Because it co-founded RAD, L-Corp also has a quiet hand in how the city handles what it cannot explain.
+
+*Heading toward:* A company that controls both the power supply and the anomaly containment, which is a hard thing to regulate. If Chroma is ever shown to be harnessable, L-Corp will be the first to try.
 
 ### A-Labs (Axis Biotech Labs)
 
-Biotech and pharmaceuticals. A-Labs develops gene therapies, vaccines, and climate-resilient crops, and runs subsidized treatment programs abroad. It is also known for aggressive patent enforcement and pricing that locks out poorer regions. Its research division is the one thing nobody outside the company gets to see.
+**Biotech and pharmaceuticals.** A-Labs cures diseases, and it owns the cures. Its gene therapies, vaccines, and climate-resilient crops keep entire regions fed and healthy, which gives it enormous quiet leverage. Subsidized programs abroad earn good press, while aggressive patents and pricing keep the best treatments behind a paywall at home.
+
+Its clinics are spotless and its research wing is sealed. Nobody outside the company knows what is being developed past the publicized trials, or who the volunteers are.
+
+*Heading toward:* A world where health is a tier of service, genetic traits are products, and the line between treating a patient and designing one disappears. Crimsons and their biology are a research prize A-Labs is surely already interested in.
 
 ### E-Holdings (Echelon Holdings Ltd.)
 
-Finance and city infrastructure. E-Holdings manages investment funds and the software that runs Rivervale's traffic, utilities, and resource distribution. Efficiency has gone up, and so has the city's dependence on Echelon's systems. Its influence over government policy is an open secret.
+**Finance and city infrastructure.** E-Holdings does not make anything people can hold. It owns the systems that decide where traffic flows, how utilities are distributed, and which neighborhoods get investment. Its investment funds sit behind half the scholarships, startups, and development projects in Eurelia, which means half the people who might criticize it are on its payroll.
 
----
+Efficiency has improved and so has the city's dependence on Echelon's platforms. Politicians who cross E-Holdings find that their funding, permits, and favorable coverage have a way of drying up together.
 
-## Minor Corporations
+*Heading toward:* A city that is technically public but practically leased, where E-Holdings can switch off a district's services without breaking a single law.
 
-### R-Corp (Reaver Corporation)
+### The Corporate Future
 
-A private military contractor that specializes in soldier augmentation and recovery. Its revival program uses stem-cell and cloning technology to bring operatives back from near-fatal injuries, with uneven results and side effects nobody has fully studied. R-Corp works mostly in urban settings, backed by equipment and logistics from the larger corporations. Hiring them is expensive, and so is the cleanup.
+Seen together, the pattern is clear. Nex-T will own the bodies, L-Corp will own the power, A-Labs will own the biology, and E-Holdings will own the money and the streets. They are not coordinating, but they are all fighting for the same prize: a city, and eventually a nation, that cannot function without them.
 
----
+Signs of where Rivervale is headed:
 
-## The Lawkeepers
+- **Uptown is becoming a private state.** Corporate security forces already outnumber the RPD in the spires.
+- **Citizenship is turning into a subscription.** Housing, healthcare, and mobility increasingly depend on which company's tier you belong to.
+- **The corporations are quietly preparing for each other.** Mercenary contracts, defensive drones, and corporate espionage are all up.
+- **Crimsons are a new resource.** Every corporation wants to study, own, or weaponize Chroma, and none of them are telling the public.
+- **Only the Cipher holds them back.** For now, anyone who crosses its law disappears, corporation or not.
 
-Local agencies that keep the city running on a day-to-day basis.
+### Minor Corporations
 
-### Rivervale Police Department (RPD)
-
-The city's main police force, split along the same lines as the city. Uptown is well funded, tech-equipped, and heavy on surveillance. Downtown is under-resourced, overstretched, and left with higher crime rates. The Slums mostly get whatever is left over.
-
-### Rivervale Anomaly Division (RAD)
-
-The city's quiet answer to things that should not exist. RAD began as a joint effort with L-Corp and now operates under the guise of emergency services, with scientists, engineers, and tactical teams. Officially it handles hazardous materials and technological malfunctions. Unofficially it contains anomalies, hunts Crimsons, and makes sure the public never learns about either.
-
-### Other Agencies
-
-- **Rivervale Judiciary Enforcement Unit (RJEU):** Carries out court orders, warrants, and asset seizures with non-lethal gear and strict procedure. Impartial to a fault, and not very forthcoming.
-- **Municipal Safety Inspection Agency (MSIA):** Enforces building, industrial, and environmental safety codes. Its inspectors are often the first to notice when a site is wrong in ways the paperwork cannot explain.
-- **Civil Arbitration and Mediation Service (CAMS):** Settles civil and corporate disputes outside court. Quiet, confidential, and busier than anyone admits.
-- **Rivervale Cybersecurity Authority (RCA):** Defends the city's networks against organized cybercrime and digital threats, often alongside private firms.
-
----
-
-## The Army
-
-### Eurelia Defense Force (EDF)
-
-The national military, with a presence near Rivervale. It handles border defense, counterterrorism, and classified operations, and trains for threats on the scale of Leviathans and Behemoths. It works closely with allied forces and answers to strict national and international oversight, at least on paper.
+**R-Corp (Reaver Corporation)** is a private military contractor that specializes in soldier augmentation and recovery. Its revival program uses stem-cell and cloning technology to bring operatives back from near-fatal injuries, with uneven results and psychological side effects nobody has fully studied. R-Corp works mostly in urban settings, backed by equipment and logistics from the Grand Corporations. They hire it when they want something done and do not want their own name on it.

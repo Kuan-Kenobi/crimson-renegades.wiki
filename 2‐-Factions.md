@@ -1,6 +1,6 @@
 ## The Grand Corporations
 
-Four companies (also called often as 'The LANE') hold more real power in Rivervale than the city council does. They own the towers in Uptown, the grid that lights the Slums, the debt on half of Downtown, and the networks that every citizen talks, shops, and gets treated through. Governments still hold elections, but the corporations hold the contracts.
+Four companies (also called often as 'The L.A.N.E.') hold more real power in Rivervale than the city council does. They own the towers in Uptown, the grid that lights the Slums, the debt on half of Downtown, and the networks that every citizen talks, shops, and gets treated through. Governments still hold elections, but the corporations hold the contracts.
 
 None of them are quite villains yet. Each has a clean public face, a charitable foundation, and a pleasant mascot. They are also all moving in the same direction: toward a city where citizenship matters less than a subscription, and where the only law that cannot be bought is the Cipher's.
 

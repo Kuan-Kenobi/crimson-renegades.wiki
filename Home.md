@@ -1,100 +1,94 @@
-# 🌆 Crimson Renegades
+# Crimson Renegades
 
-> "Hey you. You're finally awake… and in Rivervale, of all places?"
+> *"Hey you. You're finally awake... and in Rivervale, of all places?"*
 
-Welcome to **Crimson Renegades**, a chill post-by-post RP game set in the neon-soaked, glitch-haunted city of **Rivervale**, within Eurelia — part of the wider world of **Terra**.
-
-This game’s meant for a group of friends to write, explore, mess around, and occasionally get way too deep into their characters. There are no dice. No stat sheets. Just story, vibes, and a bit of chaos.
+A casual, post-by-post RP on Discord for a group of friends. No dice, no stat sheets. Just story, vibes, and a bit of chaos.
 
 ---
 
-## 🗺️ What's the Setting?
+## The Setting
 
-**Rivervale** is a modern-fantasy city where magic doesn’t *officially* exist — but everyone knows something’s off. There are heavy inspirations from universes such as Project Moon and Warhammer 40k, as many things will be cheekily referenced thorough the lore, but with a 'CR' twist to it.
+**Rivervale** is a neon-lit modern-fantasy city in Eurelia, on the world of Terra. Magic doesn't officially exist, but everyone knows something is off. The tone borrows cheekily from Project Moon and Warhammer 40k, with a CR twist.
 
-The city is split into three major districts:
+### Districts
 
-- **Uptown** – Towering spires, corporate power, white-collar secrets.
-- **Downtown** – Crowded, noisy, alive. Arts, tech, cafés, weirdos.
-- **The Slums** – Broken streets, broken rules, and things that shouldn’t exist.
+- **Uptown:** Gleaming spires, corporate power, white-collar secrets.
+- **Downtown:** Loud, crowded, alive. Arts, tech, cafés, weirdos.
+- **The Slums:** Broken streets, broken rules, and things that shouldn't exist.
 
-You can explore freely, make your own scenes, or hop into GM-led stuff when it pops up.
+### The Hidden Side of the City
 
----
+Most people live ordinary lives. Behind the scenes, anomalies and creatures are kept out of sight:
 
-## 🧬 Who Can You Play?
+- **RAD** contains anomalies.
+- **The EDF** handles nation-scale threats.
+- **Fixers** deal with monsters on the streets and outskirts.
+- **The Exalted** handle supernatural leftovers with divine help. It works about half the time.
 
-You’ve got five main playable races:
+For civilians, humans remain the bigger danger: pickpockets, syndicates, and uneven policing.
 
-- **Humans** – Normal folks with ambition or bad luck. Sometimes both. While naturally weak, the forgotten supernatural echoes favor their prominence, across beings known as 'Archons'.
-- **Thiren** – Humanoids with animal traits (tails, ears, claws, fangs, etc). Sharp instincts and generally more physically capable than humans.
-- **Augmented** - Either of the above, but cybernetically or chemically augmented to perform abnormal features. Power and fame walk side by side for those ones. The reason why they're distinctive from their original race is the fact that once you Augment yourself, there is no coming back.
-- **Androids** – Synthetic people. Some are corporate tools. Some broke free. Some don't know who built them, or if they're even technology from this realm or somewhere else!
-- **Crimsons** – Randomly occurring (or fated) anomalies that awaken to a corrupted energy called 'Chroma'. Warped in body or mind. Dangerous, tragic, or just different.
+**Crimsons** are a growing mystery. These are people transformed by a corrupted energy called Chroma. RAD can't track them well, and hunts them out of interest, not prejudice.
 
-💬 Creatures exist too — weird monsters, anomalies, or haunted concepts.  
-Most are NPCs, and you will never have much a chance to befriend those, but you'll definitely not want to give them a chance! Because they do love taking anything given (**especially** your life).
+**Catastrophic anomalies** tend to vanish before they can destroy the city. Most suspect the Cipher, but no one can confirm it.
 
 ---
 
-## 🎭 How Do You Play?
+## Playable Races
 
-- This is a **post-by-post** RP game on Discord.
-- We write out scenes like collaborative storytelling.
-- If characters clash? We settle it with **rock-paper-scissors**. Seriously.
+| Race | Description |
+|---|---|
+| **Human** | Ordinary people driven by ambition or bad luck. Physically weak, but the echoes of the old supernatural world favor them, through beings called Archons. |
+| **Thiren** | Humanoids with animal traits (ears, tails, claws, fangs). Sharper instincts and stronger bodies than humans. |
+| **Augmented** | Humans or Thiren altered with cybernetics or chemicals. Power and fame come easily, but augmentation is permanent. |
+| **Android** | Synthetic people. Some are corporate tools, some broke free, and some don't know who built them, or whether they're even from this realm. |
+| **Crimson** | Anomalies awakened to Chroma, whether by chance or fate. Warped in body or mind: dangerous, tragic, or simply different. |
 
-### Conflict Rules (Simple & Chill)
-- **Best of 1**: For quick decisions (e.g., who grabs the phone first).
-- **Best of 3**: For real conflict (fights, arguments, chases).
-- Use common sense. If you can talk it out instead of RPSing, go for it.
-
-There’s no levels or XP. Your character grows through story. If you feel like you've achieved a milestone for your own growth, feel free to grow. But beware! As you grow, so too will your opposition.
-
----
-
-## 🧠 What’s the Weirdness?
-
-Rivervale looks like any modern city. People go to work, ride the subway, and complain about traffic. But underneath, the city is full of anomalies, creatures, and strange forces carefully hidden from public view.
-
-- The common folk are mostly safe. RAD keeps any and every few anomalies contained, EDF slays the massive nation-wide threats, and Fixers handle monsters that roam the streets or outskirts as routine. Ordinary people in the city don’t have to worry about Creatures—just pickpockets, Syndicates, and uneven policing. Mankind is more a threat to themselves than the supernatural is, as a general rule.
-- The supernatural forces persist, but not in a 'in-your-face' manner; as it is not something accessible for humans. Citizens may notice ghosts, odd creatures, or unexplainable events, and if the RAD Ops don't take care of it, the Exalted are the ones whom deal with those things with some divine intervention. Suffice to say, it works half of the time.
-- Crimsons are starting to appear: humans transformed by anomalous energies in ways that RAD can’t quite track nor monitor, only try to cover their tracks and hunt these relentlessly. Not with prejudice, but interest.
-- Catastrophic anomalies—things powerful enough to end the city overnight—disappear mysteriously, likely the work of the Cipher, though no one can confirm it nor deny.
-
-In Rivervale, the extraordinary is always present—but for most people, life goes on as if it isn’t. The city functions because someone, somewhere, is keeping the impossible from breaking into the ordinary.
+**Creatures** (monsters, anomalies, haunted concepts) are NPCs only. Don't expect to befriend them. They'll happily take whatever you offer, especially your life.
 
 ---
 
-## 🧪 Factions (Optional)
+## How to Play
 
-Some examples you’ll hear about:
+- Scenes are written post-by-post, as collaborative storytelling.
+- Explore freely, start your own scenes, or join GM-led events when they appear.
+- There are no levels or XP. Your character grows through story, and you decide when a milestone has been reached. As you grow, so will your opposition.
 
-- **The Cipher** – The secret absolute command guiding a specific nation’s security, intelligence, and ongoings. Each Cipher circle harbors a dormant Archon, a being of immense power ready to awaken in crises. The Cipher quietly directs RAD, EDF, corporations, and Fixers, ensuring survival where ordinary institutions fail. They are the equivalent of a 'living, organic constitution law' with no buts or ifs. If whatever is happening, is happening, it is because they are permitting it to happen. But when something breaks their law, they're gone before they know it.
-- **Eurelia Defense Force (EDF)** – The nation’s armed forces, forged by centuries of war and preparation against Leviathans, Behemoths, and other existential threats. Discipline, strategy, and firepower make them the first line of offense and last line of defense.
-- **Grand Corporations** – The pinnacle of human specialization. Lambda Corp leads energy, A-Labs biotech, Nex-T cybernetics and AI, E-Holdings finance. United, they could rival even the EDF in scale and power.
-- **Rivervale Police Department (RPD)** – The city’s police, stretched between mundane crime and the strange. Quality varies by district—Uptown sees highly competent officers, Downtown gets the scraps.
-- **Rivervale Anomaly Division (RAD)** – Shadowy, government-adjacent operatives, mostly augmented humans, trained to neutralize Anomalies and Mythos before the city notices.
-- **The Exalted** – A catch-all term for devout fanatics and guardians of faith, dedicated to protecting humanity from Mythos spawned by Archons—vampires, werewolves, and other unnatural horrors. They preserve the relics and lore of the old world, knowing that magic and divine power have never truly vanished. Even in an age of skepticism, they act as the vigilant hands of the one true god Vaeus, still watching over the world.
-- **Fixer Associations** – Different factions that harbor and shape up modern adventurers into taking dangerous contracts across the world. Style, fame and skill matter, but only completing impossible missions earns them promotions, and even few can reach the status of a legendary "Color Fixer", such as the Red Mist, or Ebon Renegade. Both housed in Eurelia.
-- **Rogues, Freelancers, and Citizens** – Outlaws, opportunists, and ordinary people navigating a city of secrets and danger. Some seek fortune, some stumble into adventure—but all shape Rivervale’s story.
+### Conflict Rules
 
-You can work for a faction, be hunted by one, or ignore them completely.
+Characters in conflict settle it with **rock-paper-scissors**:
+
+- **Best of 1:** Quick decisions, like who grabs the phone first.
+- **Best of 3:** Real conflict, like fights, arguments, and chases.
+
+If you can talk it out instead, do that.
 
 ---
 
-## ✅ Quick Start
+## Factions (Optional)
+
+Work for one, get hunted by one, or ignore them all.
+
+- **The Cipher:** The secret authority behind the nation's security and intelligence. Each Cipher circle holds a dormant Archon, ready to awaken in a crisis. They quietly direct RAD, the EDF, corporations, and Fixers. Whatever is happening, it's because they allow it, and those who break their law disappear.
+- **Eurelia Defense Force (EDF):** The national military, built over centuries to face Leviathans, Behemoths, and other existential threats.
+- **Grand Corporations:** Lambda Corp (energy), A-Labs (biotech), Nex-T (cybernetics and AI), and E-Holdings (finance). Combined, they could rival the EDF.
+- **Rivervale Police Department (RPD):** Stretched between mundane crime and the strange. Uptown gets skilled officers, Downtown gets the scraps.
+- **Rivervale Anomaly Division (RAD):** Shadowy, government-adjacent, mostly augmented operatives who neutralize anomalies and Mythos before anyone notices.
+- **The Exalted:** Devout guardians who protect humanity from Mythos born of Archons, such as vampires and werewolves. They preserve the relics and lore of the old world and serve the god Vaeus.
+- **Fixer Associations:** Groups that train adventurers to take dangerous contracts worldwide. Only impossible missions earn promotions, and the rare few become legendary "Color Fixers," like the Red Mist or the Ebon Renegade, both based in Eurelia.
+- **Rogues, Freelancers, and Citizens:** Outlaws, opportunists, and everyday people who shape the city's story.
+
+---
+
+## Quick Start
 
 1. Pick a race.
-2. Come up with your character concept, etc.
-3. Write a short backstory and some personal vibes using the given template.
-4. Toss it in the character channel (or DM Kunai).
+2. Come up with a character concept.
+3. Write a short backstory and personality notes using the template.
+4. Post it in the character channel, or DM Kunai.
 5. Jump into RP whenever you're ready.
 
-Optional: Read the other wiki pages, but honestly? You’ll pick it up as you go.
+The other wiki pages are optional. You'll pick things up as you go.
 
 ---
 
-> "Rivervale doesn’t care who you are.  
-> But the weirdness? It notices."
-
-See you in the city.
+> *"Rivervale doesn't care who you are. But the weirdness? It notices."*

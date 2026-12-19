@@ -10,16 +10,16 @@ Magic has faded from public life across most of the world. It still exists, but 
 
 ## Continents at a Glance
 
-| Region | Government | Strength | Magic / Supernatural |
-|---|---|---|---|
-| **Eurelia** | Progressive coalition of nations | Clean energy, diplomacy, culture | Faded from public life |
-| **Ameria** | Decentralized federation | Consumer economy, entertainment | None noted |
-| **Ruskov** | Militarized machine state | Logistics, heavy industry | None noted |
-| **Kochina** | Technocratic council, symbolic emperor | Civil engineering, mass production | Chi (Liu Association) |
-| **Belarzil** | Tribal | Behemoth slaying, bio-tech | Never needed it |
-| **Balstia** | Brutal authoritarian empire | Military, secret Magitech | Dragons, Magitech, no Archon |
-| **Horitsu** | Matriarchal stewardship | Kensei warrior-monks | Ki and Chakra |
-| **Antarctica** | Uninhabited | None | Unknown |
+| Region | Government | Strength | Magic / Supernatural | Threats It Faces |
+|---|---|---|---|---|
+| **Eurelia** | Progressive coalition of nations | Clean energy, diplomacy, culture | Faded from public life | Vampires and werewolves hiding in old castles and ruins, Chroma-born anomalies in dense cities, relics no one remembers how to handle, corporate overreach |
+| **Ameria** | Decentralized federation | Oil, arms, consumer economy, entertainment | None noted | Leviathans off the coasts, cryptids and frontier beasts in the empty territories, oil-tainted creatures from deep drilling, armed cults |
+| **Ruskov** | Militarized machine state | Steam-powered logistics, heavy industry | None noted | Behemoths roaming the tundra, frost wraiths in blizzards, things stirring in abandoned mines and deep boreholes, famine and unrest |
+| **Kochina** | Technocratic council, symbolic emperor | Civil engineering, mass production | Chi (Liu Association) | Restless ancestral spirits, hauntings in megacities, rogue Chroma users, suppressed anomalies that leak through state censorship |
+| **Belarzil** | Tribal | Behemoth slaying, bio-tech | Never needed it | Behemoths, apex predators, parasitic and bio-reactive jungle horrors, unstable bio-tech failing |
+| **Balstia** | Brutal authoritarian empire | Military, secret Magitech | Dragons, Magitech, no Archon | Dragons turning on their allies, machine spirits and corrupted Magitech, forbidden arcane entities, rebellion, the Emperor's return |
+| **Horitsu** | Matriarchal stewardship | Kensei warrior-monks | Ki and Chakra | Spirits and horrors slipping through the veil, cursed blades, fallen Kensei, outside powers who want its secrets |
+| **Antarctica** | Uninhabited | None | Unknown | Ancient things buried in the ice, massive predators, awakening machines and relics |
 
 ---
 
@@ -45,17 +45,17 @@ Eurelia is the global leader in clean energy, infrastructure, and environmental 
 
 ## Ameria
 
-Ameria is a land of freedom, speed, and excess, running on three symbols: **rails, guns, and burgers**. It is a proudly decentralized federation, with power spread across territories that fiercely guard their independence. Civilian firearm ownership is tied to national identity as both a cultural right and a defense philosophy, while the fast food economy acts as a social equalizer, uniting a fractured populace through comfort food. Its cities are either ultra-modern tech havens or nostalgic rural towns with bulletproof diners and chrome rail stations.
+Ameria is a land of freedom, speed, and excess, running on **guns, oil, rails, and burgers**. It is a proudly decentralized federation, with power spread across territories that fiercely guard their independence. Civilian firearm ownership is tied to national identity as both a cultural right and a defense philosophy, while the fast food economy acts as a social equalizer, uniting a fractured populace through comfort food. Its cities are either ultra-modern tech havens or nostalgic rural towns with bulletproof diners and chrome rail stations.
 
-Ameria dominates the global consumer economy through free enterprise, digital entrepreneurship, and mass entertainment, and spiderweb rail networks carry commerce, culture, and arms across its vast territories. Technology is cutting edge in the cities, while infrastructure elsewhere is inconsistent but dynamic. It has no notable magical tradition. The nation moves fast, thinks faster, and shoots first, metaphorically and sometimes literally.
+Oil is the lifeblood of the nation. Derricks and refineries dot the plains and coasts, and oil barons wield as much influence as any politician. Ameria dominates the global consumer economy through free enterprise, digital entrepreneurship, and mass entertainment, and its gun manufacturers arm half the world. Spiderweb rail networks carry commerce, culture, oil, and arms across its vast territories. Technology is cutting edge in the cities, while infrastructure elsewhere is inconsistent but dynamic. It has no notable magical tradition. The nation moves fast, thinks faster, and shoots first, metaphorically and sometimes literally.
 
 ---
 
 ## Ruskov
 
-Ruskov is a cold, militarized land shaped by endurance and control. Its central government runs on a strict hierarchy of command and obedience, holding together a territory that would otherwise splinter under its own climate. The culture glorifies sacrifice and the communal good, often at the expense of individuality, and independence from foreign influence is a point of pride.
+Ruskov is a cold, militarized land shaped by endurance and control, and it runs on **steam**. Its central government operates on a strict hierarchy of command and obedience, holding together a territory that would otherwise splinter under its own climate. The culture glorifies sacrifice and the communal good, often at the expense of individuality, and independence from foreign influence is a point of pride.
 
-It excels in logistics, trans-continental rail networks, and heavy industry, supported by huge labor collectives. Underground reactors and fortified cities stretch across the tundra. Ruskov is not innovative, but it is unbreakable, built to survive siege, winter, and collapse alike. It has no notable magical tradition.
+Coal-fired boilers, brass pipework, and clockwork machinery power everything from factories to armored trains. It excels in logistics, trans-continental steam rail networks, and heavy industry, supported by huge labor collectives. Fortified boiler-cities belch smoke across the tundra, and steam-driven walkers and armored locomotives patrol its borders. Ruskov is not innovative, but it is unbreakable, built to survive siege, winter, and collapse alike. It has no notable magical tradition.
 
 ---
 

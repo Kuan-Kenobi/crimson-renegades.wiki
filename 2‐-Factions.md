@@ -6,6 +6,8 @@ None of them are quite villains yet. Each has a clean public face, a charitable 
 
 Together, they could rival the EDF in scale and power. The only thing stopping them is that they do not agree on who should be in charge.
 
+---
+
 ### L-Corp (Lambda Corporation)
 
 **Energy and anomaly research.** L-Corp keeps the lights on. Its proprietary reactors produce clean electricity from methods that even its own scientists describe only as "not fully characterized." Its monitoring networks cover the city's infrastructure, and its rapid response teams are first on the scene when something goes wrong in a way that physics should not allow.
@@ -13,6 +15,8 @@ Together, they could rival the EDF in scale and power. The only thing stopping t
 The public story is that this is all residual physics, nothing supernatural. L-Corp's secrecy is blamed on patent protection and regulation. Anyone who has seen a response team seal off a block at 3 a.m. knows there is more to it. Because it co-founded RAD, L-Corp also has a quiet hand in how the city handles what it cannot explain.
 
 *Heading toward:* A company that controls both the power supply and the anomaly containment, which is a hard thing to regulate. If Chroma is ever shown to be harnessable, L-Corp will be the first to try.
+
+---
 
 ### A-Labs (Axis Biotech Labs)
 
@@ -22,6 +26,8 @@ Its clinics are spotless and its research wing is sealed. Nobody outside the com
 
 *Heading toward:* A world where health is a tier of service, genetic traits are products, and the line between treating a patient and designing one disappears. Crimsons and their biology are a research prize A-Labs is surely already interested in.
 
+---
+
 ### Nex-T (NexTech Innovations)
 
 **Cybernetics, robotics, and AI.** Nex-T sells the future in installments. Its neural interfaces, prosthetics, and wearable augmentation are standard in hospitals, boardrooms, and private security. Its robotics division automates factories and fields security drones that patrol Uptown's streets. Anyone who can afford the premium line is faster, stronger, and sharper than everyone else, and everyone else knows it.
@@ -30,6 +36,8 @@ The catch is in the license agreements. Nex-T's hardware phones home, its softwa
 
 *Heading toward:* A society split into the augmented and the obsolete, with a corporate AI quietly running the infrastructure in between, and a growing underground of people who want their bodies back.
 
+---
+
 ### E-Holdings (Echelon Holdings Ltd.)
 
 **Finance and city infrastructure.** E-Holdings does not make anything people can hold. It owns the systems that decide where traffic flows, how utilities are distributed, and which neighborhoods get investment. Its investment funds sit behind half the scholarships, startups, and development projects in Eurelia, which means half the people who might criticize it are on its payroll.
@@ -37,6 +45,8 @@ The catch is in the license agreements. Nex-T's hardware phones home, its softwa
 Efficiency has improved and so has the city's dependence on Echelon's platforms. Politicians who cross E-Holdings find that their funding, permits, and favorable coverage have a way of drying up together.
 
 *Heading toward:* A city that is technically public but practically leased, where E-Holdings can switch off a district's services without breaking a single law.
+
+---
 
 ### The Corporate Future
 

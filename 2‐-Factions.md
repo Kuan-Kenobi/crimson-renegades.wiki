@@ -1,18 +1,10 @@
 ## The Grand Corporations
 
-Four companies hold more real power in Rivervale than the city council does. They own the towers in Uptown, the grid that lights the Slums, the debt on half of Downtown, and the networks that every citizen talks, shops, and gets treated through. Governments still hold elections, but the corporations hold the contracts.
+Four companies (also called often as 'The LANE') hold more real power in Rivervale than the city council does. They own the towers in Uptown, the grid that lights the Slums, the debt on half of Downtown, and the networks that every citizen talks, shops, and gets treated through. Governments still hold elections, but the corporations hold the contracts.
 
 None of them are quite villains yet. Each has a clean public face, a charitable foundation, and a pleasant mascot. They are also all moving in the same direction: toward a city where citizenship matters less than a subscription, and where the only law that cannot be bought is the Cipher's.
 
 Together, they could rival the EDF in scale and power. The only thing stopping them is that they do not agree on who should be in charge.
-
-### Nex-T (NexTech Innovations)
-
-**Cybernetics, robotics, and AI.** Nex-T sells the future in installments. Its neural interfaces, prosthetics, and wearable augmentation are standard in hospitals, boardrooms, and private security. Its robotics division automates factories and fields security drones that patrol Uptown's streets. Anyone who can afford the premium line is faster, stronger, and sharper than everyone else, and everyone else knows it.
-
-The catch is in the license agreements. Nex-T's hardware phones home, its software updates are mandatory, and the fine print makes it unclear who owns the arm attached to your shoulder. Missed payments have a way of becoming a technical problem.
-
-*Heading toward:* A society split into the augmented and the obsolete, with a corporate AI quietly running the infrastructure in between, and a growing underground of people who want their bodies back.
 
 ### L-Corp (Lambda Corporation)
 
@@ -29,6 +21,14 @@ The public story is that this is all residual physics, nothing supernatural. L-C
 Its clinics are spotless and its research wing is sealed. Nobody outside the company knows what is being developed past the publicized trials, or who the volunteers are.
 
 *Heading toward:* A world where health is a tier of service, genetic traits are products, and the line between treating a patient and designing one disappears. Crimsons and their biology are a research prize A-Labs is surely already interested in.
+
+### Nex-T (NexTech Innovations)
+
+**Cybernetics, robotics, and AI.** Nex-T sells the future in installments. Its neural interfaces, prosthetics, and wearable augmentation are standard in hospitals, boardrooms, and private security. Its robotics division automates factories and fields security drones that patrol Uptown's streets. Anyone who can afford the premium line is faster, stronger, and sharper than everyone else, and everyone else knows it.
+
+The catch is in the license agreements. Nex-T's hardware phones home, its software updates are mandatory, and the fine print makes it unclear who owns the arm attached to your shoulder. Missed payments have a way of becoming a technical problem.
+
+*Heading toward:* A society split into the augmented and the obsolete, with a corporate AI quietly running the infrastructure in between, and a growing underground of people who want their bodies back.
 
 ### E-Holdings (Echelon Holdings Ltd.)
 
